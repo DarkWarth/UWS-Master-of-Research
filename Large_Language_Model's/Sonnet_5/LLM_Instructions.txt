@@ -1,0 +1,10 @@
+For the all text files in the following directory: "\Text_Files\N2C2_2018_txt". Complete the following list of instructions without any other changes to the document:
+Add xml tags to any medication within the text <drug> </drug>
+Add xml tags to any frequency for medication being given within the text <frequency> </frequency>
+Add xml tags to medication form in the text: <form> </form>Add xml tags to strength of the medication in the text: <strength> </strength>
+Add xml tags to route the medication is to be delivered in the text: <route> </route>
+Add xml tags to medications dosage in the text: <dosage> </dosage>
+Add xml tags to route of the medication in the text: <route> </route>
+Add xml tags to reason for coming to hospital in the text: <reason> </reason>
+
+Once this has been complete store the results in a text file using the same name as the original text document within the following directory location: "\Outputs\Run_1".

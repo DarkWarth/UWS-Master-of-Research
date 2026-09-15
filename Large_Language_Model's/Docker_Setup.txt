@@ -1,0 +1,23 @@
+To make sure Ollama is installed and models run:
+
+# Pulls Ollama setup
+docker pull ollama/ollama
+
+# Makes sure Ollama container work's and run's with GPU.
+docker run -d --gpus=all -v ollama:/root/.ollama -p 11434:11434 --name ollama ollama/ollama
+
+# Run's container and get a model to load within it.
+docker exec -it ollama ollama run llama3.1 (Change last part based on model you want to use)
+
+How to build a docker image:
+docker build -t docker_image .
+
+How to build a container with the image: (local)
+docker run --name docker_container_name -e PYTHONUNBUFFERED=1 docker_image
+
+How to run claude:
+docker run --name docker_container_name -it docker_image
+
+How to get the content out of a docker file:
+docker cp docker_container_name:/Folder_Location_Name/ .
+docker cp llama3.3_run_1:/text_extractor/outputs . (example)
