@@ -1,5 +1,8 @@
 # Master of Research
 
+## Content
+This repository contain's all the information relating to the research I conducted, with regard's to what I can release to the public under the license used to access information from the i2b2 National Center for Biomedical Computing, Harvad University.
+
 ## Abstract
 There has been a vast expansion in the use of electronic health records since the start of the 21st century, and the data contained within those records have been greatly expanded as well. Researchers, governments, and companies wish to explore this information without the need to spend hundreds of hours doing so, in order to gather valuable insight into a patient and what their potential health outcomes could be. Through this, computer automation has greatly accelerated this process, as it can process vast amounts of this information and reduce the amount of useless information an individual has to go through in order to get these valuable insights. With much of this information being stored within an unstructured record format, natural language processing (NLP) is the tool best suited to analysing this vast amount of information and gathering meaningful insights.
 
@@ -8,6 +11,3 @@ This research will focus upon one aspect of NLP: Named Entity Recognition (NER),
 Over the course of the experiment, what we can see is that LLMs, as they exist now, do not have the capacity to be consistent and accurate at annotating medical discharge summaries. The best F1 score for the overall performance of the model at annotating the prescribed categories was 1.63\% from Llama 3.3, with some models not producing any legible outputs; this is contrasted with the NLP models for which training was available, ranging from $\approx$ 46\% and above for their F1 scores.
 
 The principal take away from this experiment while limited in terms of it's scope we can see LLM's as they are currently require more development before they should be used to analysis actual patient medical records. Secondly, this principal takeaway is that there are still areas where NLP techniques could use development to improve their accuracy to assist in successfully identifying and categorising these medical entities.
-
-## Content
-This repository contain's all the information relating to the research I conducted, with regard's to what I can release to the public under the license used to access information from the i2b2 National Center for Biomedical Computing, Harvad University.
