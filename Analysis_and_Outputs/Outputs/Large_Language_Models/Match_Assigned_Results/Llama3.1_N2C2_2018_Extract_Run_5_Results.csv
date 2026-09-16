@@ -1,0 +1,30 @@
+Text_Document,Category,Entity,Start Character,Stop Character,Run,Match Type
+100187.txt,drug,vanco,740.0,745.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+100759.txt,drug,amlodipine,7744.0,7754.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+100847.txt,drug,senna,10345.0,10350.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+102136.txt,drug,magnesium oxide,6480.0,6495.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+103926.txt,drug,cortisporin,111.0,122.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+103930.txt,drug,nifidipine xl,4995.0,5008.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+106015.txt,drug,panitumumab,5478.0,5489.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+108343.txt,drug,acetaminophen,8930.0,8943.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+108754.txt,strength,20mg,6535.0,6541.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+111447.txt,form,tablet,6943.0,6949.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+112368.txt,strength,0.5-0.5 %,8713.0,8722.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+114248.txt,strength,20 mg,3327.0,3332.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+114248.txt,form,"tablet, chewable",3529.0,3545.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+115191.txt,drug,morphine,11529.0,11537.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+115191.txt,route,po,12226.0,12228.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+115667.txt,drug,ferrous sulfate,7487.0,7503.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+116451.txt,route,po,7939.0,7941.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+116451.txt,form,tablet,7932.0,7938.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+116451.txt,form,solution,8667.0,8675.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+116451.txt,frequency,daily,7816.0,7821.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+116451.txt,frequency,daily,7942.0,7947.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+133235.txt,drug,flumazenil,1000.0,1010.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+147292.txt,drug,vancomycin,2431.0,2441.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+150990.txt,drug,vicodin,211.0,218.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+150990.txt,route,iv,1321.0,1323.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+164366.txt,drug,levofloxacin,8343.0,8355.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+164366.txt,frequency,q24h,8390.0,8394.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+183331.txt,strength,40 mg,6414.0,6420.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive
+187736.txt,form,solution,8618.0,8626.0,Llama3.1_N2C2_2018_Extract_Run_5.csv,True Positive

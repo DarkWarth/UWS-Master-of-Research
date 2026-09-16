@@ -1,0 +1,25 @@
+Run,Category,Evaluation Type,Mean,Variance
+Deepseek,All,Recall,2.238,2.542435053
+Deepseek,All,Precision,6.806,4.884410302
+Deepseek,All,F1 Score,1.956,1.903466312
+Deepseek,drug,Recall,4.532,5.463549762
+Deepseek,drug,Precision,10.25,6.948786944
+Deepseek,drug,F1 Score,3.48,3.559230254
+Deepseek,route,Recall,4.202,4.772929499
+Deepseek,route,Precision,9.398,6.418406033
+Deepseek,route,F1 Score,3.556,3.646656551
+Deepseek,strength,Recall,0.798,0.733577535
+Deepseek,strength,Precision,7.566,7.02776949
+Deepseek,strength,F1 Score,0.978,0.664
+Deepseek,dosage,Recall,0.162,0.201434853
+Deepseek,dosage,Precision,0.062,0.077562878
+Deepseek,dosage,F1 Score,0.09,0.112427755
+Deepseek,reason,Recall,0.11,0.113666178
+Deepseek,reason,Precision,5.388,5.821018468
+Deepseek,reason,F1 Score,0.174,0.14416657
+Deepseek,form,Recall,1.636,1.837885742
+Deepseek,form,Precision,3.512,1.049540852
+Deepseek,form,F1 Score,1.506,1.545206782
+Deepseek,frequency,Recall,1.308,1.514957425
+Deepseek,frequency,Precision,3.15,4.001494721
+Deepseek,frequency,F1 Score,0.864,0.850002353

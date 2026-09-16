@@ -1,0 +1,315 @@
+Text_Document,Category,Entity,Start Character,Stop Character,Run,Match Type
+100187.txt,drug,vanco,740.0,745.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+100759.txt,drug,amlodipine,7744.0,7754.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+100847.txt,drug,senna,10345.0,10350.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+102136.txt,drug,magnesium oxide,6480.0,6495.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+103926.txt,drug,cortisporin,111.0,122.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+103930.txt,drug,nifidipine xl,4995.0,5008.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+106015.txt,drug,panitumumab,5478.0,5489.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+108343.txt,drug,acetaminophen,8930.0,8943.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+108754.txt,strength,20mg,6535.0,6541.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+111447.txt,form,tablet,6943.0,6949.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+112368.txt,strength,0.5-0.5 %,8713.0,8722.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+114248.txt,strength,20 mg,3327.0,3332.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+114248.txt,form,"tablet, chewable",3529.0,3545.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+115191.txt,drug,morphine,11529.0,11537.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+115191.txt,route,po,12226.0,12228.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+115667.txt,drug,ferrous sulfate,7487.0,7503.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+116451.txt,route,po,7939.0,7941.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+116451.txt,form,tablet,7932.0,7938.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+116451.txt,form,solution,8667.0,8675.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+116451.txt,frequency,daily,7816.0,7821.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+116451.txt,frequency,daily,7942.0,7947.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+133235.txt,drug,flumazenil,1000.0,1010.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+147292.txt,drug,vancomycin,2431.0,2441.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+150990.txt,drug,vicodin,211.0,218.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+150990.txt,route,iv,1321.0,1323.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+164366.txt,drug,levofloxacin,8343.0,8355.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+164366.txt,frequency,q24h,8390.0,8394.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+183331.txt,strength,40 mg,6414.0,6420.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+187736.txt,form,solution,8618.0,8626.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,True Positive
+100039.txt,reason,abdominal pain,611.0,625.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,zofran,1322.0,1328.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,as needed,1329.0,1338.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,oral,1339.0,1343.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,4mg,1344.0,1347.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,route,iv,1348.0,1350.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,dosage,1 dose,1351.0,1357.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,morphine,1362.0,1370.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,as needed,1371.0,1380.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,oral,1381.0,1385.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,4mg,1386.0,1389.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,dosage,1 dose,1393.0,1399.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,milrinone,4170.0,4179.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,reason,"abdominal pain, acute on chronic renal failure and new hyperbilirubinemia",6027.0,6100.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,bentyl,6534.0,6540.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,ms contin,6601.0,6610.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,morphine,6618.0,6626.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,zosyn,7114.0,7119.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,ms contin,7289.0,7298.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,morphine ir,7303.0,7314.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,"solumedrol 30mg iv
+due to a concern for gvhd directed towards myocardium.after
+further discussion between cardiology and her oncology team she
+was also started on",7789.0,7952.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,"cellcept for further management of her gvhd.
+ she did well on milrinone and lasix drip, but the drip was
+stopped when her creatinine bumped to 3.0 and it was felt her
+volume status was near maximization.her milrinone was then
+discontiued and she was then transferred back to [**hospital1 3242**] for further
+management of her abdominal pain and gvhd.she was continued on",7952.0,8323.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,"torsemide for diuresis with close follow-up with her outpatient
+cardiologist.of note, she had frequent alarms on telemetry for
+tachycardia that cardiologist felt was mostly due to artifact;
+her",8323.0,8517.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,"beta blocker was uptitrated.repeat tte prior to discharge
+showed an ef of 35-40%.she was discharged home on",8517.0,8625.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,cellcept and,8625.0,8638.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,"prednisone for possible gvhd.
+
+# acute renal failure:on admission cr was 2.7 (recent baseline
+was 2), but at last discharge cr was 2.3.renal saw the patient
+who thought this was likely from overdiuresis (home",8638.0,8847.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,"torsemide
+regimen of",8847.0,8868.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,dosage,"20mg [**hospital1 **]) in conjunction with her [**last name (lf) **], [**first name3 (lf) **] recommended
+holding diuresis. her cr subsequently improved, but in the
+setting of her worsening [**first name3 (lf) 4394**] and her cardiomyopathy,
+decision was made to slowly add back diuresis, and eventually
+she was up titrated to",8868.0,9195.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,dosage,"40mg [**hospital1 **] and her [**last name (un) **] was
+restarted.with this, however, her cr began to climb again to
+3.0.given the delicate balance between her renal failure
+cardiomyopathy, cardiology/renal were consulted. given her
+depressed ef, her rising cr was thought to be [**3-9**] volume
+overload. she was sent to the cath lab and started on a
+milrinone/lasix gtt and transfered to the ccu with a goal
+diuresis of 1l per day. she was actively diuresed on her
+milrinone and lasix drip with a total net negative of close to
+9l.her cr then returned to baseline by time of discharge and
+she was discharged home on",9195.0,9813.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,"torsemide.
+
+# hyperbilirubinemia:unclear cause, could have been related to
+a viral infection but no transaminitis to support this.ruq u/s
+without cause for pain. this trended down to normal values and
+remained stable by time of discharge
+
+# leukocytosis: patient had uptrending wbc in setting of
+starting",9813.0,10118.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,"solumedrol, clutures were sent which revealed no
+growth.
+# h/o embolic stroke:has new opening of pfo based on most
+recent echo which likely contributed to her recent stroke.she
+was maintained on",10118.0,10313.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,"coumadin 4mg daily, but anticoagulation was
+held on day of paracentesis and remained subtherapeutic for
+several days, so she was maintained on a heparin drip to bridge
+her to a therapeutic inr [**3-10**]. she was maintained on a decreased
+dose of",10313.0,10560.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,"coumadin throughout hospital admission with inr within
+goal between 2 and 3. she was arranged with follow-up at
+outpatient [**hospital3 **].
+
+medications on admission:",10560.0,10728.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,carvedilol,10728.0,10739.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,dosage,25 mg [**hospital1 **],10739.0,10762.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,fluticasone-salmeterol [**hospital1 **],10762.0,10802.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,morphine,10802.0,10811.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,q6h prn pain,10811.0,10824.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,valsartan,10824.0,10834.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,dosage,40 mg qd,10834.0,10843.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,torsemide,10843.0,10853.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,dosage,20 mg [**hospital1 **],10853.0,10876.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,multivitamin,10876.0,10889.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,qd,10889.0,10892.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,albuterol,10892.0,10902.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,prn,10902.0,10906.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,lorazepam,10906.0,10916.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,dosage,0.5 mg q6h prn nausea,10916.0,10938.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,warfarin,10938.0,10947.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,dosage,4 mg qd,10947.0,10955.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,ondansetron,10955.0,10967.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,dosage,8 mg tid prn,10967.0,10980.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,pentamidine 300mg inhalation,10980.0,11009.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,qmonth,11009.0,11016.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,colace,11016.0,11023.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,dosage,"100 mg qd prndischarge medications:
+1.",11023.0,11062.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,fluticasone-salmeterol,11062.0,11085.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,250-50 mcg/dose,11085.0,11101.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,disk with device sig: one (1) disk with device inhalation [**hospital1 **] (,11101.0,11177.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"2 times a day).
+2.",11177.0,11196.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,docusate sodium,11196.0,11212.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,100 mg,11212.0,11219.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,capsule sig: one (1) capsule po (,11219.0,11252.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"bid (2 times a day)).
+3.",11252.0,11277.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,lorazepam,11277.0,11287.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,0.5 mg,11287.0,11294.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet sig: one (1) tablet po (,11294.0,11325.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"every six (6) hours as needed for nausea).
+disp:*60 tablet(s)* refills:*0*
+4.",11325.0,11403.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,albuterol sulfate,11403.0,11421.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,90 mcg/actuation,11421.0,11438.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,hfa aerosol inhaler sig: two (2) puff inhalation (,11438.0,11488.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"q4h (every 4 hours) as needed for sob or wheeze).
+5.",11488.0,11541.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,zofran,11541.0,11548.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,8 mg,11548.0,11553.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet sig: one (1) tablet po (,11553.0,11584.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"every eight (8) hours as needed for nausea).
+6.",11584.0,11632.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,multivitamin,11632.0,11645.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet sig: one (1) tablet po (,11646.0,11677.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"once a day).
+7.",11677.0,11693.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,metoprolol succinate,11693.0,11714.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,100 mg,11714.0,11721.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet extended release 24 hr sig: one (1) tablet extended release 24 hr po (,11721.0,11798.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"daily (daily)).
+disp:*30 tablet extended release 24 hr(s)* refills:*0*
+8.",11798.0,11872.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,morphine,11872.0,11881.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,15 mg,11881.0,11887.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet extended release sig: one (1) tablet extended release po (,11887.0,11952.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"q12h (every 12 hours)).
+disp:*60 tablet extended release(s)* refills:*0*
+9.",11952.0,12028.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,dicyclomine,12028.0,12040.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,20 mg,12040.0,12046.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet sig: one (1) tablet po (,12046.0,12077.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"four times a day).
+disp:*120 tablet(s)* refills:*0*
+10.",12077.0,12133.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,allopurinol,12133.0,12145.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,100 mg,12145.0,12152.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet sig: one (1) tablet po (,12152.0,12183.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"daily (daily)).
+disp:*30 tablet(s)* refills:*0*
+11.",12183.0,12235.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,sulfamethoxazole-trimethoprim,12235.0,12265.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,400-80 mg,12265.0,12275.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet sig: one (1) tablet po (,12275.0,12306.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"daily (daily)).
+disp:*30 tablet(s)* refills:*0*
+12.",12306.0,12358.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,acyclovir,12358.0,12368.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,400 mg,12368.0,12375.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet sig: one (1) tablet po (,12375.0,12406.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"q12h (every 12 hours)).
+disp:*60 tablet(s)* refills:*0*
+13.",12406.0,12466.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,torsemide,12466.0,12476.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,20 mg,12476.0,12482.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet sig: two (2) tablet po (,12482.0,12513.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"daily (daily)).
+disp:*60 tablet(s)* refills:*0*
+14.",12513.0,12565.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,simethicone,12565.0,12577.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,80 mg,12577.0,12583.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,"tablet, chewable sig: one (1) tablet, chewable po (",12583.0,12634.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"qid (4 times a day) as needed for abdominal pain or gas).
+disp:*120 tablet, chewable(s)* refills:*0*
+15.",12634.0,12739.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,mycophenolate mofetil,12739.0,12761.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,500 mg,12761.0,12768.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet sig: two (2) tablet po (,12768.0,12799.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"bid (2 times a day)).
+disp:*120 tablet(s)* refills:*0*
+16.",12799.0,12858.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,prednisone,12858.0,12869.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,20 mg,12869.0,12875.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet sig: three (3) tablet po (,12875.0,12908.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"daily (daily)).
+disp:*90 tablet(s)* refills:*0*
+17.",12908.0,12960.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,magnesium hydroxide,12960.0,12980.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,400 mg/5 ml,12980.0,12992.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,suspension sig: thirty (30) ml po (,12992.0,13027.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"q6h (every 6 hours) as needed for constipation).
+disp:*500 ml(s)* refills:*0*
+18.",13027.0,13109.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,morphine,13109.0,13118.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,15 mg,13118.0,13124.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet sig: one (1) tablet po (,13124.0,13155.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"every twelve (12) hours as needed for pain).
+19.",13155.0,13204.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,warfarin,13204.0,13213.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,2 mg,13213.0,13218.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet sig: one (1) tablet po (,13218.0,13249.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"once a day).
+disp:*30 tablet(s)* refills:*0*
+
+discharge disposition:
+home
+
+discharge diagnosis:
+primary:
+-",13249.0,13355.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,reason,"abdominal pain
+-",13355.0,13371.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,reason,"acutely on chronic renal failure
+-",13371.0,13405.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,reason,"systolic heart failure
+
+secondary:
+-",13405.0,13441.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,reason,"all
+-",13441.0,13446.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,reason,"history of embolic stroke
+
+discharge condition:
+mental status: clear and coherent.
+level of consciousness: alert and interactive.
+activity status: ambulatory - independent.
+
+discharge instructions:
+ms. [**known lastname **],
+
+you were admitted to the hospital for",13446.0,13710.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,reason,"abdominal pain.your pain was treated with pain medications, and a new medication called",13710.0,13798.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,bentyl (dicyclomine).you were also switched to a longer acting form of your,13798.0,13874.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,"morphine.we did a test to look at your small bowel which was negative.at this point we are not sure what is causing your pain, but you had increased swelling of your abdomen which likely contributed to your pain.
+
+you underwent a right heart catheterization and [**known lastname 461**]
+to assess your heart function because worsening heart failure can cause fluid in your belly and worsening kidney disease.you were at the cardiac intensive care unit and placed on a medication that improved your heart function.a repeat
+[**known lastname 461**] prior to your discharge showed that your heart function has improved somewhat and is stable.you will follow up closely with your cardiologist as several of your heart medications have changed.you were started on steroids and",13874.0,14646.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,"mycophenolate mofetil because it was felt that you heart problems may be due to your leukemia.
+
+you also had some worsening of your renal failure.you were followed by our kidney consult team while you were in the hospital.your kidney function was stable prior to discharge.-",14646.0,14920.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,mycophenolate mofetil,14920.0,14942.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,1000mg,14942.0,14949.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet (,14949.0,14957.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"bid (2 times a day))
+-",14957.0,14979.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,prednisone,14979.0,14990.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,60mg,14990.0,14995.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet (,14995.0,15003.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"daily (daily))
+-",15003.0,15019.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,coumadin,15019.0,15028.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,2mg,15028.0,15032.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet (,15032.0,15040.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"once a day)
+-please hold your valsartan until you see your cardiologist
+-",15040.0,15113.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,metoprolol succinate,15113.0,15134.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,100mg,15134.0,15140.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet extended release 24 hr (,15140.0,15171.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"daily (daily); please stop carvedilol)
+-",15171.0,15211.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,bentyl (dicyclomine),15211.0,15232.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,20 mg,15232.0,15238.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,tablet (,15238.0,15246.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"four times a day)
+-",15246.0,15265.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,simethicone,15265.0,15277.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,80 mg,15277.0,15283.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,form,"tablet, chewable (",15283.0,15301.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,frequency,"qid (4 times a day) as needed for abdominal discomfort/gas)
+-your morphine was switched to long-acting",15301.0,15404.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,drug,morphine,15404.0,15413.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive
+100039.txt,strength,15mg,15413.0,15418.0,Llama3.1_N2C2_2018_Extract_Run_2.csv,False Positive

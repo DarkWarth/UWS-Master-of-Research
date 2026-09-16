@@ -1,0 +1,9 @@
+Run,Category,Recall,Precision,F1_Score
+Deepseek_N2C2_2018_Extract_Run_4_Matrix.csv,All,0.26,15.65,0.51
+Deepseek_N2C2_2018_Extract_Run_4_Matrix.csv,drug,0.46,23.21,0.9
+Deepseek_N2C2_2018_Extract_Run_4_Matrix.csv,route,0.41,21.95,0.8
+Deepseek_N2C2_2018_Extract_Run_4_Matrix.csv,strength,0.24,18.75,0.47
+Deepseek_N2C2_2018_Extract_Run_4_Matrix.csv,dosage,0.0,0.0,0.0
+Deepseek_N2C2_2018_Extract_Run_4_Matrix.csv,reason,0.07,12.5,0.14
+Deepseek_N2C2_2018_Extract_Run_4_Matrix.csv,form,0.07,4.0,0.14
+Deepseek_N2C2_2018_Extract_Run_4_Matrix.csv,frequency,0.21,11.11,0.41

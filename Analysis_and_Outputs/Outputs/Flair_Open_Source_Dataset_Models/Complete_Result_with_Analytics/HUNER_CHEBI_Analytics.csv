@@ -1,0 +1,25 @@
+Run,Category,Evaluation Type,Mean,Variance
+HUNER_CHEBI,All,Recall,20.08,0.00
+HUNER_CHEBI,All,Precision,46.97,0.00
+HUNER_CHEBI,All,F1 Score,28.13,0.00
+HUNER_CHEBI,drug,Recall,98.67,0.00
+HUNER_CHEBI,drug,Precision,46.97,0.00
+HUNER_CHEBI,drug,F1 Score,63.64,0.00
+HUNER_CHEBI,strength,Recall,0.00,0.00
+HUNER_CHEBI,strength,Precision,0.00,0.00
+HUNER_CHEBI,strength,F1 Score,0.00,0.00
+HUNER_CHEBI,dosage,Recall,0.00,0.00
+HUNER_CHEBI,dosage,Precision,0.00,0.00
+HUNER_CHEBI,dosage,F1 Score,0.00,0.00
+HUNER_CHEBI,reason,Recall,0.00,0.00
+HUNER_CHEBI,reason,Precision,0.00,0.00
+HUNER_CHEBI,reason,F1 Score,0.00,0.00
+HUNER_CHEBI,route,Recall,0.00,0.00
+HUNER_CHEBI,route,Precision,0.00,0.00
+HUNER_CHEBI,route,F1 Score,0.00,0.00
+HUNER_CHEBI,frequency,Recall,0.00,0.00
+HUNER_CHEBI,frequency,Precision,0.00,0.00
+HUNER_CHEBI,frequency,F1 Score,0.00,0.00
+HUNER_CHEBI,form,Recall,0.00,0.00
+HUNER_CHEBI,form,Precision,0.00,0.00
+HUNER_CHEBI,form,F1 Score,0.00,0.00

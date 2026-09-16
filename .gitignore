@@ -1,0 +1,5 @@
+# This is set up to ignore the trained flair model's as they are several gb's in size and can not be stored within Github without using Git LFS. They really dont take to long to train on a HPC.
+*.pt
+*.sif
+
+

@@ -1,0 +1,9 @@
+Run,Category,Recall,Precision,F1_Score
+Flair_NCBI_Disease_Run_5_Matrix.csv,All,0,0,0
+Flair_NCBI_Disease_Run_5_Matrix.csv,drug,0,0,0
+Flair_NCBI_Disease_Run_5_Matrix.csv,strength,0,0,0
+Flair_NCBI_Disease_Run_5_Matrix.csv,dosage,0,0,0
+Flair_NCBI_Disease_Run_5_Matrix.csv,reason,0,0,0
+Flair_NCBI_Disease_Run_5_Matrix.csv,route,0,0,0
+Flair_NCBI_Disease_Run_5_Matrix.csv,frequency,0,0,0
+Flair_NCBI_Disease_Run_5_Matrix.csv,form,0,0,0

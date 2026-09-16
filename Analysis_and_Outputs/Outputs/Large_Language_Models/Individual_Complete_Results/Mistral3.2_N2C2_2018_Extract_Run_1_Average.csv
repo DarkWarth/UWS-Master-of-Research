@@ -1,0 +1,9 @@
+Run,Category,Recall,Precision,F1_Score
+Mistral3.2_N2C2_2018_Extract_Run_1_Matrix.csv,All,0.6,1.36,0.83
+Mistral3.2_N2C2_2018_Extract_Run_1_Matrix.csv,drug,1.01,2.9,1.5
+Mistral3.2_N2C2_2018_Extract_Run_1_Matrix.csv,route,0.49,2.5,0.82
+Mistral3.2_N2C2_2018_Extract_Run_1_Matrix.csv,strength,0.75,1.06,0.88
+Mistral3.2_N2C2_2018_Extract_Run_1_Matrix.csv,dosage,0.18,1.6,0.32
+Mistral3.2_N2C2_2018_Extract_Run_1_Matrix.csv,reason,0.0,0.0,0.0
+Mistral3.2_N2C2_2018_Extract_Run_1_Matrix.csv,form,0.38,2.23,0.65
+Mistral3.2_N2C2_2018_Extract_Run_1_Matrix.csv,frequency,0.5,0.68,0.58

@@ -1,0 +1,428 @@
+Text_Document,Category,Entity,Start Character,Stop Character,Run,Match Type
+100187.txt,drug,nicotine,17403.0,17411.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+100187.txt,strength,7 mg/24 hr,17412.0,17422.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+100549.txt,drug,clindamycin,191.0,202.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+102967.txt,route,topical,1587.0,1594.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+104107.txt,strength,20 mg,6408.0,6413.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+106015.txt,drug,simvastatin,12870.0,12881.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+106015.txt,drug,epogen,14554.0,14560.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+107421.txt,drug,clopidogrel,14462.0,14473.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+107421.txt,strength,75 mg,13370.0,13376.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+109566.txt,drug,celebrex,9215.0,9223.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+110335.txt,drug,levofloxacin,621.0,633.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+110727.txt,drug,dilaudid,2257.0,2265.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+110727.txt,drug,omeprazole,14218.0,14228.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+111160.txt,reason,hypertension,16520.0,16532.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+111447.txt,frequency,daily,4333.0,4338.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+112445.txt,drug,flagyl,1280.0,1286.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+112747.txt,form,tablet,6338.0,6344.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+113963.txt,drug,levofloxacin,1076.0,1088.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+113963.txt,drug,digibind,1190.0,1198.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+113963.txt,drug,digibind,1624.0,1632.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+118694.txt,strength,18-103 mcg/actuation,5633.0,5653.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+121467.txt,drug,cyanocobalamin (vitamin b-12),7951.0,7980.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+121467.txt,route,po,8417.0,8419.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+125206.txt,drug,nafcillin,173.0,182.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+127263.txt,drug,carboplatin,3656.0,3667.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+147292.txt,drug,ceftazidime,165.0,176.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+147292.txt,strength,10 g,9221.0,9225.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+157284.txt,drug,verapamil,10937.0,10946.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+166237.txt,drug,lithium carbonate,15564.0,15581.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+166237.txt,drug,celexa,16799.0,16805.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+166237.txt,strength,200 mg,15634.0,15640.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+187736.txt,drug,colace,6900.0,6906.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+187736.txt,strength,10 mg,7260.0,7265.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+187736.txt,form,suppository,7266.0,7277.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+196798.txt,drug,insulin,1328.0,1335.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+196798.txt,drug,lansoprazole,18386.0,18398.0,Deepseek_N2C2_2018_Extract_Run_3.csv,True Positive
+100922.txt,drug,"lactulose,",3854.0,3865.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"30cc,",3865.0,3871.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,tid,3871.0,3875.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"rifaximin,",3875.0,3886.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"550 mg,",3886.0,3894.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,daily,3894.0,3901.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"nitrofurantoin,",3902.0,3918.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"not specified,",3918.0,3933.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,discontinued,3933.0,3946.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"amikacin,",3946.0,3956.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"not specified,",3956.0,3971.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,initially used,3971.0,3986.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"colistin,",3986.0,3996.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"not specified,",3996.0,4011.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,subsequently used,4011.0,4029.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"tetracycline,",4029.0,4043.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"not specified,",4043.0,4058.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,ultimately used,4058.0,4075.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"octreotide,",4076.0,4088.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,iv,4088.0,4091.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"midodrine,",4091.0,4102.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,oral,4102.0,4107.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"albumin,",4107.0,4116.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,iv,4116.0,4121.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,reason,worsening encephalopathy and labs consistent with low-grade dic,4133.0,4198.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"lactulose,",4387.0,4398.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"30cc,",4398.0,4404.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,tid,4404.0,4408.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,form,oral,4408.0,4413.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,not specified,4413.0,4427.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,oral,4427.0,4432.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"atovaquone,",4432.0,4444.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"750 mg/5 ml,",4444.0,4457.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,10cc daily,4457.0,4468.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,form,liquid,4468.0,4475.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,750 mg/5 ml,4475.0,4487.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"citalopram,",4492.0,4504.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"20 mg,",4504.0,4511.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,daily,4511.0,4517.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,20 mg,4524.0,4530.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,oral,4530.0,4535.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"montelukast,",4535.0,4548.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"10 mg,",4548.0,4555.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,daily,4555.0,4561.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,form,tablet,4561.0,4568.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,10 mg,4568.0,4574.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,oral,4574.0,4579.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"mycophenolate mofetil,",4579.0,4602.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"500 mg,",4602.0,4610.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,daily,4610.0,4616.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,form,tablet,4616.0,4623.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,500 mg,4623.0,4630.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"omeprazole,",4635.0,4647.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"20 mg,",4647.0,4654.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,daily,4654.0,4660.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,form,tablet,4660.0,4667.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,20 mg,4667.0,4673.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,oral,4673.0,4678.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"rifaximin,",4678.0,4689.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"550 mg,",4689.0,4697.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,daily,4697.0,4703.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,form,tablet,4703.0,4710.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,550 mg,4710.0,4717.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,oral,4717.0,4722.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"spironolactone,",4722.0,4738.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"50mg,",4738.0,4744.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,daily,4744.0,4750.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,form,tablet,4750.0,4757.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,50 mg,4757.0,4763.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,oral,4763.0,4768.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"prednisone,",4768.0,4780.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"10 mg,",4780.0,4787.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,daily,4787.0,4793.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,10 mg,4800.0,4806.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,oral,4806.0,4811.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"sucralfate,",4811.0,4823.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"1 gram,",4823.0,4831.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,qid,4831.0,4835.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,form,tablet,4835.0,4842.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,1 gram,4842.0,4849.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,oral,4849.0,4854.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"tacrolimus,",4854.0,4866.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"0.5 mg,",4866.0,4874.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,daily,4874.0,4880.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,form,tablet,4880.0,4887.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,0.5 mg,4887.0,4894.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,oral,4894.0,4899.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"torsemide,",4899.0,4910.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"15 mg,",4910.0,4917.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,daily,4917.0,4923.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,form,tablet,4923.0,4930.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,15 mg,4930.0,4936.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,oral,4936.0,4941.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"calcium with vitamin d3,",4941.0,4966.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"600 mg,",4966.0,4974.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,twice a day,4974.0,4986.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,form,tablet,4986.0,4993.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,"600 mg calcium, 400 units vitamin d3",4993.0,5030.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,route,oral,5030.0,5035.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,drug,"ursodiol,",5035.0,5045.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,dosage,"600 mg,",5045.0,5053.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,frequency,daily,5053.0,5059.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,form,tablet,5059.0,5066.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+100922.txt,strength,600 mg,5066.0,5073.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,reason,"ams, low urine output",218.0,239.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,dilaudid,723.0,731.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,1.5mg,732.0,737.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,tylenol,771.0,778.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,form,po,779.0,781.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,insulin sc,786.0,796.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,dosage,4u,797.0,799.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,dosage,1u,1118.0,1120.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,furosemide (lasix),1133.0,1151.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,dosage,20mg,1152.0,1156.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,carbidopa/levodopa,1833.0,1851.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,bells' palsy ([**2-1**] htn) [**6-8**],1854.0,1892.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,valtrex,1897.0,1904.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,iv antibiotics,3347.0,3361.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,perioperative,3362.0,3375.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,form,intravenous,3376.0,3387.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,lovenox,3388.0,3395.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,daily,3396.0,3401.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,form,subcutaneous,3402.0,3414.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,dosage,weight-based dose,3415.0,3432.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,route,subcutaneous,3433.0,3445.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,bactrim,3446.0,3453.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,daily,3454.0,3459.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,form,oral,3460.0,3464.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,strength,15mg,3465.0,3469.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,route,oral,3470.0,3474.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,reason,"ams likely secondary to narcotics, low urine output secondary to under-rescuscitation.",3474.0,3562.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,reason,somnolent,3582.0,3591.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,reason,parkinson's disease,3678.0,3697.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,lovenox,4148.0,4155.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,lasix,4443.0,4448.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,metoprolol,4660.0,4670.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,valsartan,4686.0,4695.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,hctz,4700.0,4704.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,carbidopa-levodopa,4837.0,4855.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,finasteride,4878.0,4889.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,terazosin,4894.0,4903.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,hospital1,4993.0,5002.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,diovan,5004.0,5010.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,hctz,5012.0,5016.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,insulin,5018.0,5025.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,carbidopa,5027.0,5036.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,levodopa,5038.0,5046.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,finasteride,5048.0,5059.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,mirtazapine,5061.0,5072.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,clopidogrel,5074.0,5085.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,pravachol,5087.0,5096.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,hytrin,5098.0,5104.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,metoprolol,5106.0,5116.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,carbidopa-levodopa,5144.0,5162.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,3 times a day,5208.0,5221.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,pravastatin,5228.0,5239.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,daily,5288.0,5293.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,metoprolol succinate,5300.0,5320.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,daily,5416.0,5421.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,clopidogrel,5428.0,5439.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,daily,5488.0,5493.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,omeprazole,5500.0,5510.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,acetaminophen,5619.0,5632.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,every 8 hours,5675.0,5688.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,docusate sodium,5713.0,5728.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,2 times a day,5773.0,5786.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,senna,5793.0,5798.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,2 times a day,5841.0,5854.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,bisacodyl,5861.0,5870.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,route,at bedtime,5925.0,5935.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,finasteride,5969.0,5980.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,daily,6028.0,6033.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,mirtazapine,6041.0,6052.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,route,as needed,6102.0,6111.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,polyethylene glycol,6131.0,6150.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,enoxaparin,6257.0,6267.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,daily,6335.0,6340.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,aspirin,6413.0,6420.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,oxycodone,6560.0,6569.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,frequency,every 6 hours,6610.0,6623.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,insulin,6713.0,6720.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,terazosin,6894.0,6903.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,route,at bedtime,6947.0,6957.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,colace,8295.0,8301.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,nsaids,9200.0,9206.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,ibuprofen,9225.0,9234.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,advil,9236.0,9241.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,aleve,9243.0,9248.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,motrin,9250.0,9256.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,lovenox,9301.0,9308.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+109566.txt,drug,"` tags for specific medications like ""lovenox,"" ""celebrex,"" ""ibuprofen,"" ""advil,"" ""aleve,"" and ""motrin.""",11188.0,11293.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,reason,altered mental status,559.0,580.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,ativan,950.0,956.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,2,966.0,967.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,500cc ns,1577.0,1585.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digibind,1700.0,1708.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,500cc ns,4275.0,4283.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,reason,"confusion and found to have digoxin toxicity, pneumonia and acute renal failure",4356.0,4435.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin,4437.0,4444.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,propanolol,4683.0,4693.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,clonidine,4698.0,4707.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin,4751.0,4758.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin,5089.0,5096.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin,5214.0,5221.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metoprolol,5274.0,5284.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,po,5328.0,5330.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,0.1 mg,5332.0,5338.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,route,oral,5340.0,5344.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,dosage,0.1 mg po daily,5346.0,5361.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,dosage,25 mg iv once daily,5363.0,5382.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin,5419.0,5426.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,3-5,5427.0,5430.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin,5784.0,5791.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,ni,6056.0,6058.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,levofloxacin,6147.0,6159.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,vanco,6164.0,6169.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin,6211.0,6218.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,azithromycin,6276.0,6288.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,clindamycin,6289.0,6300.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,pcn,6310.0,6313.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,7-21,6498.0,6502.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,ceftriaxone,6555.0,6566.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,7-23,6588.0,6592.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,cefipime,6647.0,6655.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,vancomycin,6660.0,6670.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,dosage,8 day,6695.0,6700.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,vancomycin,6744.0,6754.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,q24 hours,6770.0,6779.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,route,ivf,7059.0,7062.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,7-23,7099.0,7103.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,n-acetylcysteine,7406.0,7422.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,lisinopril,7490.0,7500.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin,8146.0,8153.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metoprolol,8155.0,8165.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin,8195.0,8202.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,7-22,8362.0,8366.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metoprolol,8397.0,8407.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,amiodarone,8489.0,8499.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin,8504.0,8511.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metoprolol,8554.0,8564.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,lisinopril,8569.0,8579.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,amlodipine,8600.0,8610.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metoprolol,8637.0,8647.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,lisinopril,8670.0,8680.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,indomethacin,9145.0,9157.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,colchicine,9162.0,9172.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,indomethacin,9174.0,9186.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,7-24,9297.0,9301.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,colchicine,9303.0,9313.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,7-27,9330.0,9334.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,allopurinol,9359.0,9370.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,detrol,9397.0,9403.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,oxybutynin,9408.0,9418.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,asa,9705.0,9708.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,supplemental,9996.0,10008.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,basal glarignite,10239.0,10255.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metformin,10281.0,10290.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,asa,10629.0,10632.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,10633.0,10638.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,allopurinol,10639.0,10650.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,100mg,10651.0,10656.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,10657.0,10662.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,amiodarone,10663.0,10673.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,200mg,10674.0,10679.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,10680.0,10685.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,amlodipine,10686.0,10696.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,10mg,10697.0,10701.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,10702.0,10707.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,atorvastatin,10708.0,10720.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,5mg,10721.0,10724.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,10725.0,10730.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,darvocet,10731.0,10739.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,route,prn pain,10740.0,10748.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,detrol la,10749.0,10758.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,2 mg,10759.0,10763.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,10764.0,10769.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin,10770.0,10777.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,125 mcg,10778.0,10785.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,tablet,10786.0,10792.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,10793.0,10798.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,diphenoxylate,10799.0,10812.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,route,as needed,10813.0,10822.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,fish oil,10823.0,10831.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,1g,10832.0,10834.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,10835.0,10840.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,furosemide,10841.0,10851.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,80mg,10852.0,10856.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,10857.0,10862.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,lisinopril,10863.0,10873.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,40mg,10874.0,10878.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,10879.0,10884.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metformin,10885.0,10894.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,500mg,10895.0,10900.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metoprolol,10911.0,10921.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,100mg,10922.0,10927.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,10928.0,10933.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,oxybutynin,10934.0,10944.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,5mg,10945.0,10948.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,zaroulyn,10959.0,10967.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,5mg,10968.0,10971.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,route,30 min before lasix,10972.0,10991.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,warfarin,10992.0,11000.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,2mg,11001.0,11004.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,qhs,11005.0,11008.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,aspirin,11036.0,11043.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,81 mg,11044.0,11049.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,tablet,11050.0,11056.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,11100.0,11105.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,allopurinol,11110.0,11121.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,100 mg,11122.0,11128.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,tablet,11129.0,11135.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,11159.0,11164.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,atorvastatin,11169.0,11181.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,10 mg,11182.0,11187.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,tablet,11188.0,11194.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,11214.0,11219.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,amlodipine,11224.0,11234.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,5 mg,11235.0,11239.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,tablet,11240.0,11246.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,11270.0,11275.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,acetaminophen,11281.0,11294.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,325 mg,11295.0,11301.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,tablet,11302.0,11308.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,warfarin,11423.0,11431.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,2 mg,11432.0,11436.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,tablet,11437.0,11443.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metoprolol tartrate,11490.0,11509.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,50 mg,11510.0,11515.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,tablet,11516.0,11522.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metoprolol succinate,11661.0,11681.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,100mg,11682.0,11687.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,hydrocortisone,11698.0,11712.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,1 %,11713.0,11716.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,ointment,11717.0,11725.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,miconazole nitrate,11841.0,11859.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,2 %,11860.0,11863.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,powder,11864.0,11870.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,furosemide,12002.0,12012.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,80 mg,12013.0,12018.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,tablet,12019.0,12025.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,12049.0,12054.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,fexofenadine,12060.0,12072.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,60 mg,12073.0,12078.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,tablet,12079.0,12085.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,12109.0,12114.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,heparin flush,12184.0,12197.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,cefepime,12354.0,12362.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,2 gram,12363.0,12369.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,recon soln,12370.0,12380.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,vancomycin,12447.0,12457.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,"1,000 mg",12458.0,12466.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,recon soln,12467.0,12477.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metoprolol succinate,12547.0,12567.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,100 mg,12568.0,12574.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,tablet,12575.0,12581.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,12654.0,12659.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metformin,12691.0,12700.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,500 mg,12701.0,12707.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,tablet,12708.0,12714.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,fish oil,12763.0,12771.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,strength,"1,000 mg",12772.0,12780.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,form,capsule,12781.0,12788.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,frequency,daily,12813.0,12818.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,insulin,12824.0,12831.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,supplemental oxygen,13105.0,13124.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin toxicity,13384.0,13400.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,atrial fibrillation,13583.0,13602.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin,13815.0,13822.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,digoxin,13989.0,13996.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,amiodarone,14005.0,14015.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metformin,14020.0,14029.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metoprolol,14034.0,14044.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,warfarin,14049.0,14057.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,detrol la,14062.0,14071.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,zaroulyn,14076.0,14084.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,diphenoxylate,14089.0,14102.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,lisinopril,14107.0,14117.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,insulin,14127.0,14134.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,cefepime,14151.0,14159.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,vancomycin,14164.0,14174.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,hydrocortisone,14204.0,14218.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,furosemide,14250.0,14260.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,warfarin,14298.0,14306.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,metoprolol succinate,14342.0,14362.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,aspirin,14404.0,14411.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,atorvastatin,14453.0,14465.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,fish oil,14509.0,14517.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,acetaminophen,14562.0,14575.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,fexofenadine,14610.0,14622.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,supplemental oxygen,14658.0,14677.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive
+113963.txt,drug,insulin,14821.0,14828.0,Deepseek_N2C2_2018_Extract_Run_3.csv,False Positive

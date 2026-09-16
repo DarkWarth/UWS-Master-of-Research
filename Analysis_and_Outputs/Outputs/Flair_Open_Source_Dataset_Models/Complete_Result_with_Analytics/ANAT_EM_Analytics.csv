@@ -1,0 +1,25 @@
+Run,Category,Evaluation Type,Mean,Variance
+ANAT_EM,All,Recall,0,0
+ANAT_EM,All,Precision,0,0
+ANAT_EM,All,F1 Score,0,0
+ANAT_EM,drug,Recall,0,0
+ANAT_EM,drug,Precision,0,0
+ANAT_EM,drug,F1 Score,0,0
+ANAT_EM,strength,Recall,0,0
+ANAT_EM,strength,Precision,0,0
+ANAT_EM,strength,F1 Score,0,0
+ANAT_EM,dosage,Recall,0,0
+ANAT_EM,dosage,Precision,0,0
+ANAT_EM,dosage,F1 Score,0,0
+ANAT_EM,reason,Recall,0,0
+ANAT_EM,reason,Precision,0,0
+ANAT_EM,reason,F1 Score,0,0
+ANAT_EM,route,Recall,0,0
+ANAT_EM,route,Precision,0,0
+ANAT_EM,route,F1 Score,0,0
+ANAT_EM,frequency,Recall,0,0
+ANAT_EM,frequency,Precision,0,0
+ANAT_EM,frequency,F1 Score,0,0
+ANAT_EM,form,Recall,0,0
+ANAT_EM,form,Precision,0,0
+ANAT_EM,form,F1 Score,0,0

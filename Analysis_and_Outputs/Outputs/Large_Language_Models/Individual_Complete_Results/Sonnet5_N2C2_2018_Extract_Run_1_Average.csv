@@ -1,0 +1,9 @@
+Run,Category,Recall,Precision,F1_Score
+Sonnet5_N2C2_2018_Extract_Run_1_Matrix.csv,All,4.45,1.21,1.9
+Sonnet5_N2C2_2018_Extract_Run_1_Matrix.csv,drug,6.06,1.62,2.56
+Sonnet5_N2C2_2018_Extract_Run_1_Matrix.csv,route,2.7,1.65,2.05
+Sonnet5_N2C2_2018_Extract_Run_1_Matrix.csv,strength,5.82,0.96,1.65
+Sonnet5_N2C2_2018_Extract_Run_1_Matrix.csv,dosage,4.04,0.67,1.15
+Sonnet5_N2C2_2018_Extract_Run_1_Matrix.csv,reason,0.87,0.37,0.52
+Sonnet5_N2C2_2018_Extract_Run_1_Matrix.csv,form,3.94,1.66,2.34
+Sonnet5_N2C2_2018_Extract_Run_1_Matrix.csv,frequency,13.14,0.75,1.42

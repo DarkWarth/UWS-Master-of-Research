@@ -1,0 +1,26 @@
+Source,Start,Text,Tag,Score,Run,Match Type
+100039.txt,24234,leukemia,reason,0.989584505558014,Run_4_Flair_ANAT_EM.csv,True Positive
+100549.txt,10983,aml,reason,0.9998506307601928,Run_4_Flair_ANAT_EM.csv,True Positive
+100847.txt,10599,foot ulcer,reason,0.9513148367404938,Run_4_Flair_ANAT_EM.csv,True Positive
+100847.txt,12565,skin lesions,reason,0.9910103380680084,Run_4_Flair_ANAT_EM.csv,True Positive
+101161.txt,5493,metastatic disease,reason,0.9405637383461,Run_4_Flair_ANAT_EM.csv,True Positive
+101276.txt,1257,rectal metastatic adenocarcinoma,reason,0.9532732963562012,Run_4_Flair_ANAT_EM.csv,True Positive
+101276.txt,8002,rectal cancer,reason,0.9882439970970154,Run_4_Flair_ANAT_EM.csv,True Positive
+101779.txt,438,all,reason,0.5442235469818115,Run_4_Flair_ANAT_EM.csv,True Positive
+101779.txt,2348,lymphoblastic lymphoma,reason,0.8096806108951569,Run_4_Flair_ANAT_EM.csv,True Positive
+101779.txt,5119,acute lymphoblastic leukemia,reason,0.8353889385859171,Run_4_Flair_ANAT_EM.csv,True Positive
+101779.txt,5148,lymphoma,reason,0.989636242389679,Run_4_Flair_ANAT_EM.csv,True Positive
+104948.txt,5892,brain tumor,reason,0.9912374317646028,Run_4_Flair_ANAT_EM.csv,True Positive
+104948.txt,11473,chest wound,reason,0.697589099407196,Run_4_Flair_ANAT_EM.csv,True Positive
+105027.txt,12642,pyelonephritis,reason,0.5775380730628967,Run_4_Flair_ANAT_EM.csv,True Positive
+106015.txt,20646,colon cancer,reason,0.9907533228397368,Run_4_Flair_ANAT_EM.csv,True Positive
+112368.txt,5810,flat lesions,reason,0.8754255175590515,Run_4_Flair_ANAT_EM.csv,True Positive
+112368.txt,10326,bleeding ulcer,reason,0.8717606365680695,Run_4_Flair_ANAT_EM.csv,True Positive
+115191.txt,2327,aml,reason,0.8868255615234375,Run_4_Flair_ANAT_EM.csv,True Positive
+118694.txt,4108,glaucoma,reason,0.9861887097358704,Run_4_Flair_ANAT_EM.csv,True Positive
+125206.txt,14413,perianal ulcers,reason,0.7496488392353058,Run_4_Flair_ANAT_EM.csv,True Positive
+127263.txt,11975,metastatic breast cancer,reason,0.8264475663503011,Run_4_Flair_ANAT_EM.csv,True Positive
+127263.txt,13799,glaucoma,reason,0.9906574487686156,Run_4_Flair_ANAT_EM.csv,True Positive
+127263.txt,18369,glaucoma,reason,0.9936739206314088,Run_4_Flair_ANAT_EM.csv,True Positive
+157284.txt,9511,uterine & ovarian cancer,reason,0.9581911712884904,Run_4_Flair_ANAT_EM.csv,True Positive
+196798.txt,25444,sattelite lesions,reason,0.8803707659244537,Run_4_Flair_ANAT_EM.csv,True Positive

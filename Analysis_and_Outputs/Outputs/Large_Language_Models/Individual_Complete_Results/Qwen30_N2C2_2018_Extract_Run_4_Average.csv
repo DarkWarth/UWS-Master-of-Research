@@ -1,0 +1,9 @@
+Run,Category,Recall,Precision,F1_Score
+Qwen30_N2C2_2018_Extract_Run_4_Matrix.csv,All,0.02,0.15,0.04
+Qwen30_N2C2_2018_Extract_Run_4_Matrix.csv,drug,0.07,0.29,0.11
+Qwen30_N2C2_2018_Extract_Run_4_Matrix.csv,route,0.0,0.0,0.0
+Qwen30_N2C2_2018_Extract_Run_4_Matrix.csv,strength,0.0,0.0,0.0
+Qwen30_N2C2_2018_Extract_Run_4_Matrix.csv,dosage,0.0,0.0,0.0
+Qwen30_N2C2_2018_Extract_Run_4_Matrix.csv,reason,0.0,0.0,0.0
+Qwen30_N2C2_2018_Extract_Run_4_Matrix.csv,form,0.0,0.0,0.0
+Qwen30_N2C2_2018_Extract_Run_4_Matrix.csv,frequency,0.0,0.0,0.0

@@ -1,0 +1,9 @@
+Run,Category,Recall,Precision,F1_Score
+Llama3.1_N2C2_2018_Extract_Run_1_Matrix.csv,All,1.6,2.15,1.83
+Llama3.1_N2C2_2018_Extract_Run_1_Matrix.csv,drug,2.85,3.91,3.3
+Llama3.1_N2C2_2018_Extract_Run_1_Matrix.csv,route,2.19,2.19,2.19
+Llama3.1_N2C2_2018_Extract_Run_1_Matrix.csv,strength,0.91,1.3,1.07
+Llama3.1_N2C2_2018_Extract_Run_1_Matrix.csv,dosage,0.27,0.3,0.28
+Llama3.1_N2C2_2018_Extract_Run_1_Matrix.csv,reason,0.09,0.41,0.15
+Llama3.1_N2C2_2018_Extract_Run_1_Matrix.csv,form,1.54,1.88,1.69
+Llama3.1_N2C2_2018_Extract_Run_1_Matrix.csv,frequency,1.07,1.35,1.19

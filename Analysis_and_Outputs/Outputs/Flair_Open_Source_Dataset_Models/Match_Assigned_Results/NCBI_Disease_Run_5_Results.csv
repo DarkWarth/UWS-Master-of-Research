@@ -1,0 +1,409 @@
+Source,Start,Text,Tag,Score,Run,Match Type
+100039.txt,17130,peripheral edema,reason,0.745663195848465,Run_5_Flair_NCBI_Disease.csv,True Positive
+100039.txt,17147,ascites,reason,0.3356425166130066,Run_5_Flair_NCBI_Disease.csv,True Positive
+100039.txt,17309,gvhd,reason,0.6793133616447449,Run_5_Flair_NCBI_Disease.csv,True Positive
+100039.txt,17473,gvhd,reason,0.4986582100391388,Run_5_Flair_NCBI_Disease.csv,True Positive
+100039.txt,17938,tachycardia,reason,0.8587892651557922,Run_5_Flair_NCBI_Disease.csv,True Positive
+100039.txt,18154,gvhd,reason,0.7106529474258423,Run_5_Flair_NCBI_Disease.csv,True Positive
+100039.txt,20889,nausea,reason,0.9412065744400024,Run_5_Flair_NCBI_Disease.csv,True Positive
+100039.txt,21146,nausea,reason,0.9597611427307128,Run_5_Flair_NCBI_Disease.csv,True Positive
+100039.txt,22566,constipation,reason,0.373426228761673,Run_5_Flair_NCBI_Disease.csv,True Positive
+100039.txt,24234,leukemia,reason,0.9923539161682128,Run_5_Flair_NCBI_Disease.csv,True Positive
+100039.txt,24861,abdominal discomfort,reason,0.6318842470645905,Run_5_Flair_NCBI_Disease.csv,True Positive
+100187.txt,7425,multifocal pneumonia,reason,0.9108800888061525,Run_5_Flair_NCBI_Disease.csv,True Positive
+100187.txt,9067,pulmonary embolism,reason,0.8415632247924805,Run_5_Flair_NCBI_Disease.csv,True Positive
+100187.txt,9086,dvts,reason,0.4381004869937897,Run_5_Flair_NCBI_Disease.csv,True Positive
+100187.txt,13326,candidal vaginitis,reason,0.95839461684227,Run_5_Flair_NCBI_Disease.csv,True Positive
+100187.txt,13801,hyperlipidemia,reason,0.9856570959091188,Run_5_Flair_NCBI_Disease.csv,True Positive
+100187.txt,13920,ulcerative colitis,reason,0.9587936997413636,Run_5_Flair_NCBI_Disease.csv,True Positive
+100187.txt,13999,orthostatic hypotension,reason,0.9582004249095916,Run_5_Flair_NCBI_Disease.csv,True Positive
+100549.txt,10983,aml,reason,0.6482236385345459,Run_5_Flair_NCBI_Disease.csv,True Positive
+100549.txt,16813,constipation,reason,0.4917671382427215,Run_5_Flair_NCBI_Disease.csv,True Positive
+100549.txt,16918,constipation,reason,0.4914811551570892,Run_5_Flair_NCBI_Disease.csv,True Positive
+100759.txt,7767,hyperlipidemia,reason,0.972040355205536,Run_5_Flair_NCBI_Disease.csv,True Positive
+100759.txt,8437,insomnia,reason,0.9091336727142334,Run_5_Flair_NCBI_Disease.csv,True Positive
+100759.txt,11569,shortness of breath,reason,0.6144687136014303,Run_5_Flair_NCBI_Disease.csv,True Positive
+100759.txt,11592,wheezing,reason,0.5148007869720459,Run_5_Flair_NCBI_Disease.csv,True Positive
+100847.txt,1504,diabetic ketoacidosis,reason,0.8683236539363861,Run_5_Flair_NCBI_Disease.csv,True Positive
+100847.txt,1611,cellulitis,reason,0.9599553346633912,Run_5_Flair_NCBI_Disease.csv,True Positive
+100847.txt,9141,cellulitis,reason,0.9705455899238586,Run_5_Flair_NCBI_Disease.csv,True Positive
+100847.txt,9579,cellulitis,reason,0.9245516657829284,Run_5_Flair_NCBI_Disease.csv,True Positive
+100847.txt,9713,cellulitis,reason,0.9550357460975648,Run_5_Flair_NCBI_Disease.csv,True Positive
+100847.txt,10599,foot ulcer,reason,0.7341296076774597,Run_5_Flair_NCBI_Disease.csv,True Positive
+100847.txt,11216,diabetic ketoacidosis,reason,0.8109371066093445,Run_5_Flair_NCBI_Disease.csv,True Positive
+100847.txt,12131,anemia,reason,0.3469801545143127,Run_5_Flair_NCBI_Disease.csv,True Positive
+100847.txt,12565,skin lesions,reason,0.7431631088256836,Run_5_Flair_NCBI_Disease.csv,True Positive
+100847.txt,15257,diabetic ketoacidosis,reason,0.969113826751709,Run_5_Flair_NCBI_Disease.csv,True Positive
+100847.txt,15505,foot infection,reason,0.7081891298294067,Run_5_Flair_NCBI_Disease.csv,True Positive
+100922.txt,9994,hepatic encephalopathy,reason,0.9904841184616088,Run_5_Flair_NCBI_Disease.csv,True Positive
+100922.txt,10606,hepatorenal syndrome,reason,0.8647473752498627,Run_5_Flair_NCBI_Disease.csv,True Positive
+100922.txt,10924,dic,reason,0.5846353769302368,Run_5_Flair_NCBI_Disease.csv,True Positive
+101092.txt,829,pneumonia,reason,0.987705647945404,Run_5_Flair_NCBI_Disease.csv,True Positive
+101092.txt,17991,schizophrenia,reason,0.7774577140808105,Run_5_Flair_NCBI_Disease.csv,True Positive
+101092.txt,18672,pneumonia,reason,0.8895915150642395,Run_5_Flair_NCBI_Disease.csv,True Positive
+101092.txt,19111,hypothyroidism,reason,0.7975215911865234,Run_5_Flair_NCBI_Disease.csv,True Positive
+101092.txt,22454,shortness of breath,reason,0.6266528566678365,Run_5_Flair_NCBI_Disease.csv,True Positive
+101092.txt,22801,pneumonia,reason,0.9715033769607544,Run_5_Flair_NCBI_Disease.csv,True Positive
+101161.txt,4656,pneumonia,reason,0.9718837738037108,Run_5_Flair_NCBI_Disease.csv,True Positive
+101161.txt,4998,l shoulder/humerus pain,reason,0.7077375054359436,Run_5_Flair_NCBI_Disease.csv,True Positive
+101276.txt,1257,rectal metastatic adenocarcinoma,reason,0.9633557796478271,Run_5_Flair_NCBI_Disease.csv,True Positive
+101276.txt,3074,diarrhea,reason,0.9928913116455078,Run_5_Flair_NCBI_Disease.csv,True Positive
+101276.txt,3087,fevers,reason,0.9870152473449708,Run_5_Flair_NCBI_Disease.csv,True Positive
+101276.txt,5313,neutropenic fever,reason,0.9009763300418854,Run_5_Flair_NCBI_Disease.csv,True Positive
+101276.txt,5548,diarrhea,reason,0.9827569723129272,Run_5_Flair_NCBI_Disease.csv,True Positive
+101276.txt,6688,neutropenic fever,reason,0.6837908625602722,Run_5_Flair_NCBI_Disease.csv,True Positive
+101276.txt,8002,rectal cancer,reason,0.8364634811878204,Run_5_Flair_NCBI_Disease.csv,True Positive
+101276.txt,8743,sbo,reason,0.6131221055984497,Run_5_Flair_NCBI_Disease.csv,True Positive
+101779.txt,386,hcv cirrhosis,reason,0.9403341114521028,Run_5_Flair_NCBI_Disease.csv,True Positive
+101779.txt,1041,strep viridans line infection,reason,0.8521842658519745,Run_5_Flair_NCBI_Disease.csv,True Positive
+101779.txt,2348,lymphoblastic lymphoma,reason,0.9870114326477052,Run_5_Flair_NCBI_Disease.csv,True Positive
+101779.txt,5148,lymphoma,reason,0.9650017619132996,Run_5_Flair_NCBI_Disease.csv,True Positive
+102365.txt,440,copd,reason,0.5880047678947449,Run_5_Flair_NCBI_Disease.csv,True Positive
+102365.txt,2416,idiopathic pulmonary fibrosis,reason,0.7214219371477762,Run_5_Flair_NCBI_Disease.csv,True Positive
+102365.txt,15279,hypertension,reason,0.7881342768669128,Run_5_Flair_NCBI_Disease.csv,True Positive
+102365.txt,17192,congestive heart failure,reason,0.7799760699272156,Run_5_Flair_NCBI_Disease.csv,True Positive
+102365.txt,24318,gastric varices,reason,0.5854952335357666,Run_5_Flair_NCBI_Disease.csv,True Positive
+102629.txt,628,dm,reason,0.6212469935417175,Run_5_Flair_NCBI_Disease.csv,True Positive
+102629.txt,9759,coronary artery disease,reason,0.7048401534557343,Run_5_Flair_NCBI_Disease.csv,True Positive
+102967.txt,2421,constipation,reason,0.3798386454582214,Run_5_Flair_NCBI_Disease.csv,True Positive
+103142.txt,7465,copd,reason,0.7301507592201233,Run_5_Flair_NCBI_Disease.csv,True Positive
+103142.txt,7830,copd,reason,0.8889249563217163,Run_5_Flair_NCBI_Disease.csv,True Positive
+103142.txt,10945,crohn's disease,reason,0.9524471759796144,Run_5_Flair_NCBI_Disease.csv,True Positive
+103722.txt,651,pneumonia,reason,0.9756080508232116,Run_5_Flair_NCBI_Disease.csv,True Positive
+103722.txt,679,mrsa,reason,0.5812300443649292,Run_5_Flair_NCBI_Disease.csv,True Positive
+103722.txt,1059,pneumonia,reason,0.9006486535072327,Run_5_Flair_NCBI_Disease.csv,True Positive
+103722.txt,8411,mrsa,reason,0.4590941071510315,Run_5_Flair_NCBI_Disease.csv,True Positive
+103722.txt,14501,nausea,reason,0.8036696314811707,Run_5_Flair_NCBI_Disease.csv,True Positive
+103926.txt,13584,diabetes mellitus,reason,0.8244388103485107,Run_5_Flair_NCBI_Disease.csv,True Positive
+103930.txt,2008,cad,reason,0.5096569657325745,Run_5_Flair_NCBI_Disease.csv,True Positive
+103930.txt,3374,atrial fibrillation,reason,0.9387015402317048,Run_5_Flair_NCBI_Disease.csv,True Positive
+104107.txt,5003,atrial fibrillation,reason,0.947414755821228,Run_5_Flair_NCBI_Disease.csv,True Positive
+104107.txt,6577,hyperglycemia,reason,0.924688160419464,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,520,glioblastoma multiforme,reason,0.706263393163681,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,1196,pneumonia,reason,0.9887502789497375,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,2859,rheumatoid arthritis,reason,0.9829553961753844,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,7064,staph infection,reason,0.7729659676551819,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,7261,pneumonia,reason,0.9543307423591614,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,7336,toxic shock syndrome,reason,0.7368707656860352,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,7360,aspiration pneumonia,reason,0.6527084112167358,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,8017,sepsis,reason,0.8243005871772766,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,8025,hypotension,reason,0.8196410536766052,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,8956,septic arthritis,reason,0.9640641808509828,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,11357,hyperglycemia,reason,0.932888388633728,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,12059,prophylaxis,reason,0.6637169122695923,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,15623,rheumatoid arthritis,reason,0.9839380383491516,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,15876,pneumonia,reason,0.9874776601791382,Run_5_Flair_NCBI_Disease.csv,True Positive
+104948.txt,15890,multiple infections,reason,0.6199050843715668,Run_5_Flair_NCBI_Disease.csv,True Positive
+105027.txt,571,ruptured ovarian cyst,reason,0.6600139141082764,Run_5_Flair_NCBI_Disease.csv,True Positive
+105027.txt,940,pyelonephritis,reason,0.9806204438209534,Run_5_Flair_NCBI_Disease.csv,True Positive
+105027.txt,11429,sirs,reason,0.9069256782531738,Run_5_Flair_NCBI_Disease.csv,True Positive
+105027.txt,11434,sepsis,reason,0.9660280346870422,Run_5_Flair_NCBI_Disease.csv,True Positive
+105027.txt,12642,pyelonephritis,reason,0.9814044833183287,Run_5_Flair_NCBI_Disease.csv,True Positive
+105027.txt,18479,fever,reason,0.5839023590087891,Run_5_Flair_NCBI_Disease.csv,True Positive
+105027.txt,18637,constipation,reason,0.4207572937011719,Run_5_Flair_NCBI_Disease.csv,True Positive
+105027.txt,19978,fevers,reason,0.5609408617019653,Run_5_Flair_NCBI_Disease.csv,True Positive
+105088.txt,22699,tachypnea,reason,0.4402606189250946,Run_5_Flair_NCBI_Disease.csv,True Positive
+105088.txt,22817,tachypnea,reason,0.4435764253139496,Run_5_Flair_NCBI_Disease.csv,True Positive
+105088.txt,22841,diuresis,reason,0.5987274646759033,Run_5_Flair_NCBI_Disease.csv,True Positive
+105088.txt,30769,constipation,reason,0.4809141159057617,Run_5_Flair_NCBI_Disease.csv,True Positive
+105088.txt,31819,nausea,reason,0.9716671109199524,Run_5_Flair_NCBI_Disease.csv,True Positive
+105088.txt,32042,constipation,reason,0.4057338833808899,Run_5_Flair_NCBI_Disease.csv,True Positive
+105088.txt,32185,constipation,reason,0.3969226479530334,Run_5_Flair_NCBI_Disease.csv,True Positive
+105446.txt,2254,insomnia,reason,0.6558890342712402,Run_5_Flair_NCBI_Disease.csv,True Positive
+105614.txt,1149,hypotension,reason,0.4730437695980072,Run_5_Flair_NCBI_Disease.csv,True Positive
+105614.txt,2912,septicemia,reason,0.9675706028938292,Run_5_Flair_NCBI_Disease.csv,True Positive
+105614.txt,10845,hypertension,reason,0.6056240797042847,Run_5_Flair_NCBI_Disease.csv,True Positive
+105614.txt,11078,dyslipidemia,reason,0.5331189036369324,Run_5_Flair_NCBI_Disease.csv,True Positive
+105614.txt,13482,pacemaker pocket infection,reason,0.7388000090916952,Run_5_Flair_NCBI_Disease.csv,True Positive
+106015.txt,5030,svc syndrome,reason,0.9755855202674866,Run_5_Flair_NCBI_Disease.csv,True Positive
+106015.txt,12047,svc syndrome,reason,0.9504772424697876,Run_5_Flair_NCBI_Disease.csv,True Positive
+106015.txt,12755,inflammation,reason,0.3584075570106506,Run_5_Flair_NCBI_Disease.csv,True Positive
+106015.txt,13474,bacteremia,reason,0.9749600291252136,Run_5_Flair_NCBI_Disease.csv,True Positive
+106015.txt,15355,diarrhea,reason,0.8582019209861755,Run_5_Flair_NCBI_Disease.csv,True Positive
+106015.txt,16399,diarrhea,reason,0.934289276599884,Run_5_Flair_NCBI_Disease.csv,True Positive
+106015.txt,17024,diarrhea,reason,0.8766195178031921,Run_5_Flair_NCBI_Disease.csv,True Positive
+106015.txt,17227,diarrhea,reason,0.9757109880447388,Run_5_Flair_NCBI_Disease.csv,True Positive
+106015.txt,17320,nausea,reason,0.9563297629356384,Run_5_Flair_NCBI_Disease.csv,True Positive
+106015.txt,17477,diarrhea,reason,0.9765121936798096,Run_5_Flair_NCBI_Disease.csv,True Positive
+106015.txt,18316,diarrhea,reason,0.9683589339256288,Run_5_Flair_NCBI_Disease.csv,True Positive
+106015.txt,20646,colon cancer,reason,0.9454318881034852,Run_5_Flair_NCBI_Disease.csv,True Positive
+106792.txt,12524,constipation,reason,0.3889676928520202,Run_5_Flair_NCBI_Disease.csv,True Positive
+106792.txt,12649,constipation,reason,0.4555231928825378,Run_5_Flair_NCBI_Disease.csv,True Positive
+106792.txt,13149,pain fever,reason,0.7317939102649689,Run_5_Flair_NCBI_Disease.csv,True Positive
+107421.txt,12151,hypothyroidism,reason,0.3890204727649688,Run_5_Flair_NCBI_Disease.csv,True Positive
+107872.txt,981,mssa bacteremia,reason,0.7631747126579285,Run_5_Flair_NCBI_Disease.csv,True Positive
+107872.txt,3321,deep vein thrombosis,reason,0.7724591692288717,Run_5_Flair_NCBI_Disease.csv,True Positive
+107872.txt,11741,uremia-related pruritus,reason,0.7063634693622589,Run_5_Flair_NCBI_Disease.csv,True Positive
+107872.txt,12435,chf,reason,0.7466675043106079,Run_5_Flair_NCBI_Disease.csv,True Positive
+107872.txt,13267,peripheral iv-associated mssa bacteremia,reason,0.6929155364632607,Run_5_Flair_NCBI_Disease.csv,True Positive
+107872.txt,14742,diabetes mellitus,reason,0.9323115050792694,Run_5_Flair_NCBI_Disease.csv,True Positive
+107872.txt,18724,heart failure,reason,0.8122037947177887,Run_5_Flair_NCBI_Disease.csv,True Positive
+108343.txt,1654,bacteremia,reason,0.4812350273132324,Run_5_Flair_NCBI_Disease.csv,True Positive
+108343.txt,12967,constipation,reason,0.4878517687320709,Run_5_Flair_NCBI_Disease.csv,True Positive
+108343.txt,13703,fever,reason,0.66826331615448,Run_5_Flair_NCBI_Disease.csv,True Positive
+108343.txt,13867,constipation,reason,0.4074546694755554,Run_5_Flair_NCBI_Disease.csv,True Positive
+108343.txt,13973,constipation,reason,0.4139298796653747,Run_5_Flair_NCBI_Disease.csv,True Positive
+108889.txt,3464,surgical antibiotic prophylaxis,reason,0.8078527251879374,Run_5_Flair_NCBI_Disease.csv,True Positive
+108889.txt,6021,constipation,reason,0.5700810551643372,Run_5_Flair_NCBI_Disease.csv,True Positive
+108889.txt,6513,sternal pain,reason,0.6236143112182617,Run_5_Flair_NCBI_Disease.csv,True Positive
+109566.txt,1793,parkinson's disease,reason,0.9697130918502808,Run_5_Flair_NCBI_Disease.csv,True Positive
+109566.txt,6831,dvt prophylaxis,reason,0.7091244161128998,Run_5_Flair_NCBI_Disease.csv,True Positive
+109566.txt,7871,anemia,reason,0.6429014205932617,Run_5_Flair_NCBI_Disease.csv,True Positive
+109566.txt,8715,dvt prophylaxis,reason,0.7192872762680054,Run_5_Flair_NCBI_Disease.csv,True Positive
+109566.txt,10475,constipation,reason,0.4403500258922577,Run_5_Flair_NCBI_Disease.csv,True Positive
+109566.txt,10630,insomnia,reason,0.8622865676879883,Run_5_Flair_NCBI_Disease.csv,True Positive
+109566.txt,10752,constipation,reason,0.4716510772705078,Run_5_Flair_NCBI_Disease.csv,True Positive
+109566.txt,12715,constipation,reason,0.8546119928359985,Run_5_Flair_NCBI_Disease.csv,True Positive
+109627.txt,421,copd,reason,0.5043848156929016,Run_5_Flair_NCBI_Disease.csv,True Positive
+109627.txt,628,copd,reason,0.6377401351928711,Run_5_Flair_NCBI_Disease.csv,True Positive
+109627.txt,2459,pneumonia,reason,0.5544758439064026,Run_5_Flair_NCBI_Disease.csv,True Positive
+109627.txt,5968,copd,reason,0.7557075023651123,Run_5_Flair_NCBI_Disease.csv,True Positive
+109627.txt,7766,fibromyalgia,reason,0.632976233959198,Run_5_Flair_NCBI_Disease.csv,True Positive
+109627.txt,9151,fever,reason,0.5668448209762573,Run_5_Flair_NCBI_Disease.csv,True Positive
+109697.txt,12862,sepsis,reason,0.874714732170105,Run_5_Flair_NCBI_Disease.csv,True Positive
+109697.txt,12873,cap,reason,0.7626286745071411,Run_5_Flair_NCBI_Disease.csv,True Positive
+109697.txt,14023,presumed aspiration pneumonia,reason,0.8410658240318298,Run_5_Flair_NCBI_Disease.csv,True Positive
+109697.txt,14439,adrenal insufficiency,reason,0.9604549407958984,Run_5_Flair_NCBI_Disease.csv,True Positive
+109697.txt,17236,diabetes,reason,0.5766478180885315,Run_5_Flair_NCBI_Disease.csv,True Positive
+109697.txt,17679,gi prophylaxis,reason,0.700145810842514,Run_5_Flair_NCBI_Disease.csv,True Positive
+109697.txt,17738,dvt prophylaxis,reason,0.7041329443454742,Run_5_Flair_NCBI_Disease.csv,True Positive
+109724.txt,1425,superimpsosed congestive heart failure,reason,0.7212304621934891,Run_5_Flair_NCBI_Disease.csv,True Positive
+109724.txt,5288,aspiration pneumonia,reason,0.8057744801044464,Run_5_Flair_NCBI_Disease.csv,True Positive
+109724.txt,6388,lymphadenopathy,reason,0.9426512122154236,Run_5_Flair_NCBI_Disease.csv,True Positive
+109724.txt,6658,lymphadenopathy,reason,0.6134836077690125,Run_5_Flair_NCBI_Disease.csv,True Positive
+109724.txt,8535,chronic pain syndrome,reason,0.876753548781077,Run_5_Flair_NCBI_Disease.csv,True Positive
+109724.txt,8557,le neuropathy,reason,0.8710956871509552,Run_5_Flair_NCBI_Disease.csv,True Positive
+109724.txt,8571,le ulcers,reason,0.7389842569828033,Run_5_Flair_NCBI_Disease.csv,True Positive
+109724.txt,8960,hypothyroidism,reason,0.945313274860382,Run_5_Flair_NCBI_Disease.csv,True Positive
+109724.txt,9191,diabetes,reason,0.4795420467853546,Run_5_Flair_NCBI_Disease.csv,True Positive
+109724.txt,12905,hypoglycemia,reason,0.9270046949386596,Run_5_Flair_NCBI_Disease.csv,True Positive
+110335.txt,12860,hypovolemia,reason,0.966563880443573,Run_5_Flair_NCBI_Disease.csv,True Positive
+110335.txt,13641,anemia,reason,0.3249783217906952,Run_5_Flair_NCBI_Disease.csv,True Positive
+110335.txt,14044,coagulopathy,reason,0.5932143330574036,Run_5_Flair_NCBI_Disease.csv,True Positive
+110335.txt,14493,hypernatremia,reason,0.7949312329292297,Run_5_Flair_NCBI_Disease.csv,True Positive
+110727.txt,1259,fibromyalgia,reason,0.564344048500061,Run_5_Flair_NCBI_Disease.csv,True Positive
+110727.txt,9990,psoriatic arthritis,reason,0.9826680421829224,Run_5_Flair_NCBI_Disease.csv,True Positive
+110727.txt,11328,folliculitis,reason,0.6087455749511719,Run_5_Flair_NCBI_Disease.csv,True Positive
+110727.txt,12936,psoriatic arthritis,reason,0.9895644783973694,Run_5_Flair_NCBI_Disease.csv,True Positive
+111160.txt,9875,hypoxemic/hypercarbic respiratory failure,reason,0.8641669869422912,Run_5_Flair_NCBI_Disease.csv,True Positive
+111160.txt,11523,laryngeal edema,reason,0.7569047510623932,Run_5_Flair_NCBI_Disease.csv,True Positive
+111160.txt,12058,vap,reason,0.6327716112136841,Run_5_Flair_NCBI_Disease.csv,True Positive
+111160.txt,12466,tachycardia,reason,0.3612021505832672,Run_5_Flair_NCBI_Disease.csv,True Positive
+111160.txt,12607,hypertension,reason,0.92745840549469,Run_5_Flair_NCBI_Disease.csv,True Positive
+111160.txt,12626,insomnia,reason,0.7909213304519653,Run_5_Flair_NCBI_Disease.csv,True Positive
+111160.txt,12763,insomnia,reason,0.7297570705413818,Run_5_Flair_NCBI_Disease.csv,True Positive
+111160.txt,12888,hyperglycemia,reason,0.7965216040611267,Run_5_Flair_NCBI_Disease.csv,True Positive
+111160.txt,12979,hypoglycemia,reason,0.6956644654273987,Run_5_Flair_NCBI_Disease.csv,True Positive
+111160.txt,13271,hypertension,reason,0.5121279954910278,Run_5_Flair_NCBI_Disease.csv,True Positive
+111160.txt,13414,peripheral vascular disease,reason,0.6503195365269979,Run_5_Flair_NCBI_Disease.csv,True Positive
+111160.txt,16040,insomnia,reason,0.8703111410140991,Run_5_Flair_NCBI_Disease.csv,True Positive
+111160.txt,16520,constipation,reason,0.435541421175003,Run_5_Flair_NCBI_Disease.csv,True Positive
+111341.txt,1427,copd,reason,0.4497538805007934,Run_5_Flair_NCBI_Disease.csv,True Positive
+111341.txt,9549,transient hypotension,reason,0.7404058575630188,Run_5_Flair_NCBI_Disease.csv,True Positive
+111341.txt,9789,copd,reason,0.7052828073501587,Run_5_Flair_NCBI_Disease.csv,True Positive
+111341.txt,9794,emphysema,reason,0.9652185440063475,Run_5_Flair_NCBI_Disease.csv,True Positive
+111341.txt,9941,pvd,reason,0.9060596227645874,Run_5_Flair_NCBI_Disease.csv,True Positive
+111341.txt,9980,seizure disorder,reason,0.8759846687316895,Run_5_Flair_NCBI_Disease.csv,True Positive
+111341.txt,10326,rheumatoid arthritis,reason,0.9844563007354736,Run_5_Flair_NCBI_Disease.csv,True Positive
+111341.txt,10435,osteopenia,reason,0.7785417437553406,Run_5_Flair_NCBI_Disease.csv,True Positive
+111447.txt,1163,respiratory fatigue,reason,0.7246860265731812,Run_5_Flair_NCBI_Disease.csv,True Positive
+111447.txt,1747,lumbar back pain,reason,0.7106787363688151,Run_5_Flair_NCBI_Disease.csv,True Positive
+111447.txt,1934,mrsa lung abscess,reason,0.6704964439074198,Run_5_Flair_NCBI_Disease.csv,True Positive
+111447.txt,4057,rsv,reason,0.8461044430732727,Run_5_Flair_NCBI_Disease.csv,True Positive
+111447.txt,6178,hypertension,reason,0.5550159215927124,Run_5_Flair_NCBI_Disease.csv,True Positive
+111542.txt,1174,nausea,reason,0.8774309754371643,Run_5_Flair_NCBI_Disease.csv,True Positive
+111542.txt,2264,constipation,reason,0.4723646640777588,Run_5_Flair_NCBI_Disease.csv,True Positive
+112368.txt,725,bright red emesis,reason,0.8340274095535278,Run_5_Flair_NCBI_Disease.csv,True Positive
+112368.txt,5810,flat lesions,reason,0.7669130563735962,Run_5_Flair_NCBI_Disease.csv,True Positive
+112368.txt,5830,ulcer in the cardia,reason,0.6258594393730164,Run_5_Flair_NCBI_Disease.csv,True Positive
+112368.txt,5923,esophagitis,reason,0.9734278321266174,Run_5_Flair_NCBI_Disease.csv,True Positive
+112368.txt,10326,bleeding ulcer,reason,0.7203271389007568,Run_5_Flair_NCBI_Disease.csv,True Positive
+112445.txt,13321,anemia,reason,0.7943114638328552,Run_5_Flair_NCBI_Disease.csv,True Positive
+112445.txt,13485,osteomyelitis,reason,0.880431056022644,Run_5_Flair_NCBI_Disease.csv,True Positive
+112445.txt,13819,nash cirrhosis,reason,0.599806398153305,Run_5_Flair_NCBI_Disease.csv,True Positive
+112445.txt,15741,skin irritation,reason,0.6396359503269196,Run_5_Flair_NCBI_Disease.csv,True Positive
+112445.txt,15838,constipation,reason,0.4978129863739013,Run_5_Flair_NCBI_Disease.csv,True Positive
+112445.txt,16737,fever,reason,0.6561433672904968,Run_5_Flair_NCBI_Disease.csv,True Positive
+112445.txt,18817,liver cirrhosis,reason,0.8643730878829956,Run_5_Flair_NCBI_Disease.csv,True Positive
+112747.txt,9456,sternal pain,reason,0.5888507664203644,Run_5_Flair_NCBI_Disease.csv,True Positive
+112832.txt,1636,chronic vaginal itching,reason,0.9454773863156636,Run_5_Flair_NCBI_Disease.csv,True Positive
+112832.txt,11572,fever,reason,0.6337932348251343,Run_5_Flair_NCBI_Disease.csv,True Positive
+112832.txt,11938,nausea,reason,0.9203997254371644,Run_5_Flair_NCBI_Disease.csv,True Positive
+113391.txt,2856,pruritus,reason,0.7516233325004578,Run_5_Flair_NCBI_Disease.csv,True Positive
+113391.txt,4295,nausea,reason,0.9415215849876404,Run_5_Flair_NCBI_Disease.csv,True Positive
+113963.txt,1022,rlq pneumonia,reason,0.9127064347267152,Run_5_Flair_NCBI_Disease.csv,True Positive
+113963.txt,8904,hypoxemia,reason,0.8562121391296387,Run_5_Flair_NCBI_Disease.csv,True Positive
+113963.txt,10017,pneumonia,reason,0.8931444883346558,Run_5_Flair_NCBI_Disease.csv,True Positive
+113963.txt,10856,ventilator associate pneumonia,reason,0.7878698309262594,Run_5_Flair_NCBI_Disease.csv,True Positive
+113963.txt,11032,acute renal failure,reason,0.7784996827443441,Run_5_Flair_NCBI_Disease.csv,True Positive
+113963.txt,13542,urinary incontinence,reason,0.8949034214019775,Run_5_Flair_NCBI_Disease.csv,True Positive
+113963.txt,14368,diabetes mellitus type 2,reason,0.8090533018112183,Run_5_Flair_NCBI_Disease.csv,True Positive
+113963.txt,15638,fever,reason,0.6549925804138184,Run_5_Flair_NCBI_Disease.csv,True Positive
+113963.txt,16059,pruritis,reason,0.4246385097503662,Run_5_Flair_NCBI_Disease.csv,True Positive
+113963.txt,16217,dermatitis,reason,0.7232794761657715,Run_5_Flair_NCBI_Disease.csv,True Positive
+115021.txt,1140,chest pain,reason,0.6858335137367249,Run_5_Flair_NCBI_Disease.csv,True Positive
+115021.txt,8712,constipation,reason,0.4829108715057373,Run_5_Flair_NCBI_Disease.csv,True Positive
+115191.txt,3290,acute appendicitis,reason,0.8017255961894989,Run_5_Flair_NCBI_Disease.csv,True Positive
+115191.txt,10827,congestive heart failure,reason,0.9236447811126708,Run_5_Flair_NCBI_Disease.csv,True Positive
+115191.txt,11138,epigastric discomfort,reason,0.8434355556964874,Run_5_Flair_NCBI_Disease.csv,True Positive
+115191.txt,11274,gastritis,reason,0.8146399855613708,Run_5_Flair_NCBI_Disease.csv,True Positive
+115191.txt,14762,nausea,reason,0.9451094269752502,Run_5_Flair_NCBI_Disease.csv,True Positive
+115667.txt,2295,atrial fibrillation,reason,0.8187362253665924,Run_5_Flair_NCBI_Disease.csv,True Positive
+115667.txt,5382,hypotension,reason,0.5411409735679626,Run_5_Flair_NCBI_Disease.csv,True Positive
+115667.txt,6155,hyperkalemia,reason,0.8192204236984253,Run_5_Flair_NCBI_Disease.csv,True Positive
+115667.txt,6460,urinary tract infection,reason,0.9122851888338724,Run_5_Flair_NCBI_Disease.csv,True Positive
+115667.txt,6848,atrial fibrillation,reason,0.9595645070075988,Run_5_Flair_NCBI_Disease.csv,True Positive
+115667.txt,9654,insomnia,reason,0.8515928983688354,Run_5_Flair_NCBI_Disease.csv,True Positive
+115667.txt,10051,pruritis,reason,0.4933412075042724,Run_5_Flair_NCBI_Disease.csv,True Positive
+115667.txt,10876,urinary tract infection,reason,0.8636214335759481,Run_5_Flair_NCBI_Disease.csv,True Positive
+117745.txt,550,ttp,reason,0.8897764682769775,Run_5_Flair_NCBI_Disease.csv,True Positive
+117745.txt,28815,pcp prophylaxis,reason,0.5961556732654572,Run_5_Flair_NCBI_Disease.csv,True Positive
+117745.txt,29009,prophylaxis,reason,0.5775391459465027,Run_5_Flair_NCBI_Disease.csv,True Positive
+117745.txt,29341,respiratory failure,reason,0.7244353592395782,Run_5_Flair_NCBI_Disease.csv,True Positive
+117745.txt,29728,asthma,reason,0.985675811767578,Run_5_Flair_NCBI_Disease.csv,True Positive
+117745.txt,31567,thrombocytopenia,reason,0.7497742176055908,Run_5_Flair_NCBI_Disease.csv,True Positive
+117745.txt,32702,coagulopathy,reason,0.8467372059822083,Run_5_Flair_NCBI_Disease.csv,True Positive
+117745.txt,34234,hyperglycemia,reason,0.817611575126648,Run_5_Flair_NCBI_Disease.csv,True Positive
+117745.txt,36577,insomnia,reason,0.892913281917572,Run_5_Flair_NCBI_Disease.csv,True Positive
+117745.txt,37231,constipation,reason,0.50499027967453,Run_5_Flair_NCBI_Disease.csv,True Positive
+117745.txt,40655,insomnia,reason,0.8636990785598755,Run_5_Flair_NCBI_Disease.csv,True Positive
+117745.txt,42267,hemophagocytic lymphohistiocytosis,reason,0.7171017527580261,Run_5_Flair_NCBI_Disease.csv,True Positive
+117745.txt,42716,cmv,reason,0.9516955614089966,Run_5_Flair_NCBI_Disease.csv,True Positive
+118694.txt,608,trabeculectomy,reason,0.7628554105758667,Run_5_Flair_NCBI_Disease.csv,True Positive
+118694.txt,690,respiratory distress,reason,0.8205206096172333,Run_5_Flair_NCBI_Disease.csv,True Positive
+118694.txt,1284,dry cough,reason,0.7007918059825897,Run_5_Flair_NCBI_Disease.csv,True Positive
+118694.txt,1319,tachypnea,reason,0.9233312010765076,Run_5_Flair_NCBI_Disease.csv,True Positive
+118694.txt,1333,dyspnea,reason,0.9020408987998962,Run_5_Flair_NCBI_Disease.csv,True Positive
+118694.txt,3332,respiratory distress,reason,0.7287858426570892,Run_5_Flair_NCBI_Disease.csv,True Positive
+118694.txt,4108,glaucoma,reason,0.6135284900665283,Run_5_Flair_NCBI_Disease.csv,True Positive
+118694.txt,4343,rheumatoid arthritis,reason,0.9840112626552582,Run_5_Flair_NCBI_Disease.csv,True Positive
+118694.txt,4460,coronary artery disease,reason,0.9618056217829386,Run_5_Flair_NCBI_Disease.csv,True Positive
+118694.txt,4550,diabetes type ii,reason,0.7758549451828003,Run_5_Flair_NCBI_Disease.csv,True Positive
+118694.txt,4718,anxiety,reason,0.5678521394729614,Run_5_Flair_NCBI_Disease.csv,True Positive
+118694.txt,4792,supraventricular tachycardia,reason,0.9401290118694304,Run_5_Flair_NCBI_Disease.csv,True Positive
+118694.txt,6976,insomnia,reason,0.7923994660377502,Run_5_Flair_NCBI_Disease.csv,True Positive
+121467.txt,4460,pneumonia,reason,0.9723899960517884,Run_5_Flair_NCBI_Disease.csv,True Positive
+121467.txt,5765,anemia,reason,0.5074959993362427,Run_5_Flair_NCBI_Disease.csv,True Positive
+121467.txt,6392,osteoporosis,reason,0.8971191644668579,Run_5_Flair_NCBI_Disease.csv,True Positive
+121467.txt,6437,peripheral neuropathy,reason,0.817254364490509,Run_5_Flair_NCBI_Disease.csv,True Positive
+121467.txt,10850,pneumonia,reason,0.9842814803123474,Run_5_Flair_NCBI_Disease.csv,True Positive
+123244.txt,21539,hypokalemia,reason,0.9750531911849976,Run_5_Flair_NCBI_Disease.csv,True Positive
+123807.txt,7924,paroxysmal atrial fibrillation,reason,0.941947360833486,Run_5_Flair_NCBI_Disease.csv,True Positive
+123807.txt,7996,coronary artery disease,reason,0.776985247929891,Run_5_Flair_NCBI_Disease.csv,True Positive
+123807.txt,8054,osteoporosis,reason,0.7278555631637573,Run_5_Flair_NCBI_Disease.csv,True Positive
+123807.txt,11513,pulmonary edema,reason,0.7590823173522949,Run_5_Flair_NCBI_Disease.csv,True Positive
+123807.txt,12312,hypothyroidism,reason,0.4550033211708069,Run_5_Flair_NCBI_Disease.csv,True Positive
+125206.txt,1299,pain of the left lower extremity,reason,0.7676895558834076,Run_5_Flair_NCBI_Disease.csv,True Positive
+125206.txt,9912,pain of the left lower extremity,reason,0.711651623249054,Run_5_Flair_NCBI_Disease.csv,True Positive
+125206.txt,13387,gi ulcer prophylaxis,reason,0.5997913380463918,Run_5_Flair_NCBI_Disease.csv,True Positive
+125206.txt,14264,mssa,reason,0.5888688564300537,Run_5_Flair_NCBI_Disease.csv,True Positive
+125206.txt,14413,perianal ulcers,reason,0.8859679996967316,Run_5_Flair_NCBI_Disease.csv,True Positive
+125206.txt,17157,adrenal insufficiency,reason,0.9147773087024688,Run_5_Flair_NCBI_Disease.csv,True Positive
+125206.txt,17313,myofascial pain syndrome,reason,0.9335542519887288,Run_5_Flair_NCBI_Disease.csv,True Positive
+125206.txt,18083,depression,reason,0.9415464997291564,Run_5_Flair_NCBI_Disease.csv,True Positive
+125206.txt,18362,dvt prophylaxis,reason,0.7969199120998383,Run_5_Flair_NCBI_Disease.csv,True Positive
+127263.txt,9225,hypotension,reason,0.4699860513210296,Run_5_Flair_NCBI_Disease.csv,True Positive
+127263.txt,11622,anemia,reason,0.5313668251037598,Run_5_Flair_NCBI_Disease.csv,True Positive
+127263.txt,11975,metastatic breast cancer,reason,0.8138584494590759,Run_5_Flair_NCBI_Disease.csv,True Positive
+127263.txt,13799,glaucoma,reason,0.997361958026886,Run_5_Flair_NCBI_Disease.csv,True Positive
+127263.txt,14288,constipation,reason,0.525250256061554,Run_5_Flair_NCBI_Disease.csv,True Positive
+127263.txt,14426,constipation,reason,0.3774842321872711,Run_5_Flair_NCBI_Disease.csv,True Positive
+127263.txt,14533,constipation,reason,0.3888843953609466,Run_5_Flair_NCBI_Disease.csv,True Positive
+127263.txt,15021,constipation,reason,0.5678638815879822,Run_5_Flair_NCBI_Disease.csv,True Positive
+127263.txt,15693,nausea,reason,0.9140456318855286,Run_5_Flair_NCBI_Disease.csv,True Positive
+127263.txt,18369,glaucoma,reason,0.9974555373191832,Run_5_Flair_NCBI_Disease.csv,True Positive
+127263.txt,18972,constipation,reason,0.4590316712856293,Run_5_Flair_NCBI_Disease.csv,True Positive
+127263.txt,19072,constipation,reason,0.3923237919807434,Run_5_Flair_NCBI_Disease.csv,True Positive
+127263.txt,20085,nausea,reason,0.965338170528412,Run_5_Flair_NCBI_Disease.csv,True Positive
+133235.txt,8885,hypotension,reason,0.523199737071991,Run_5_Flair_NCBI_Disease.csv,True Positive
+133235.txt,10725,hypotension,reason,0.5450223088264465,Run_5_Flair_NCBI_Disease.csv,True Positive
+133235.txt,10788,hypothyroidism,reason,0.8582503199577332,Run_5_Flair_NCBI_Disease.csv,True Positive
+133235.txt,12674,diarrhea,reason,0.8862206339836121,Run_5_Flair_NCBI_Disease.csv,True Positive
+133235.txt,13627,insomnia,reason,0.9409043192863464,Run_5_Flair_NCBI_Disease.csv,True Positive
+133235.txt,13731,constipation,reason,0.6093487739562988,Run_5_Flair_NCBI_Disease.csv,True Positive
+133235.txt,14217,constipation,reason,0.4353532791137695,Run_5_Flair_NCBI_Disease.csv,True Positive
+133235.txt,15941,constipation,reason,0.8976181745529175,Run_5_Flair_NCBI_Disease.csv,True Positive
+133235.txt,15975,diarrhea,reason,0.9960035681724548,Run_5_Flair_NCBI_Disease.csv,True Positive
+133235.txt,16140,shortness of breath,reason,0.6635494430859884,Run_5_Flair_NCBI_Disease.csv,True Positive
+133235.txt,16163,pain,reason,0.3710434138774872,Run_5_Flair_NCBI_Disease.csv,True Positive
+147292.txt,3441,chronic pain,reason,0.5795115530490875,Run_5_Flair_NCBI_Disease.csv,True Positive
+147292.txt,10996,cervical osteomyelitis,reason,0.934857040643692,Run_5_Flair_NCBI_Disease.csv,True Positive
+149614.txt,913,copd,reason,0.4275645017623901,Run_5_Flair_NCBI_Disease.csv,True Positive
+149614.txt,7917,bilateral expiratory wheezing,reason,0.7857177456219991,Run_5_Flair_NCBI_Disease.csv,True Positive
+149614.txt,8900,pneumonia,reason,0.9744898080825806,Run_5_Flair_NCBI_Disease.csv,True Positive
+149614.txt,9294,wheezing,reason,0.4622706472873688,Run_5_Flair_NCBI_Disease.csv,True Positive
+149614.txt,10535,mrsa bacteremia,reason,0.7620365619659424,Run_5_Flair_NCBI_Disease.csv,True Positive
+149614.txt,10703,hyperlipidemia,reason,0.9624541401863098,Run_5_Flair_NCBI_Disease.csv,True Positive
+149614.txt,13602,constipation,reason,0.442276120185852,Run_5_Flair_NCBI_Disease.csv,True Positive
+149614.txt,14361,constipation,reason,0.6432268619537354,Run_5_Flair_NCBI_Disease.csv,True Positive
+150097.txt,448,copd,reason,0.59340900182724,Run_5_Flair_NCBI_Disease.csv,True Positive
+150097.txt,642,gerd,reason,0.4813584089279175,Run_5_Flair_NCBI_Disease.csv,True Positive
+150097.txt,2017,pneumonia,reason,0.9564886093139648,Run_5_Flair_NCBI_Disease.csv,True Positive
+150097.txt,13000,heart failure,reason,0.7408787310123444,Run_5_Flair_NCBI_Disease.csv,True Positive
+150097.txt,16243,pneumonia,reason,0.9706337451934814,Run_5_Flair_NCBI_Disease.csv,True Positive
+150990.txt,2267,pvd,reason,0.9727875590324402,Run_5_Flair_NCBI_Disease.csv,True Positive
+150990.txt,9944,atrial fibrillation,reason,0.9372993409633636,Run_5_Flair_NCBI_Disease.csv,True Positive
+150990.txt,10594,in-stent thrombosis,reason,0.9206662178039552,Run_5_Flair_NCBI_Disease.csv,True Positive
+150990.txt,11008,chronic pain,reason,0.5825653225183487,Run_5_Flair_NCBI_Disease.csv,True Positive
+155980.txt,3024,pulmonary embolism,reason,0.830867350101471,Run_5_Flair_NCBI_Disease.csv,True Positive
+155980.txt,10083,zoster related ear pain,reason,0.7956603765487671,Run_5_Flair_NCBI_Disease.csv,True Positive
+155980.txt,10815,adrenal insufficiency,reason,0.6942512094974518,Run_5_Flair_NCBI_Disease.csv,True Positive
+155980.txt,12129,adrenal insufficiency,reason,0.8638295233249664,Run_5_Flair_NCBI_Disease.csv,True Positive
+155980.txt,12359,chronic anemia,reason,0.896099179983139,Run_5_Flair_NCBI_Disease.csv,True Positive
+155980.txt,13347,hyperlipidemia,reason,0.9899269342422484,Run_5_Flair_NCBI_Disease.csv,True Positive
+155980.txt,17205,cp,reason,0.8915431499481201,Run_5_Flair_NCBI_Disease.csv,True Positive
+157284.txt,2540,stage iiia carcinosarcoma of the uterus,reason,0.6608246813217798,Run_5_Flair_NCBI_Disease.csv,True Positive
+157284.txt,7081,chf,reason,0.5457326173782349,Run_5_Flair_NCBI_Disease.csv,True Positive
+157284.txt,7086,diuresis,reason,0.7779409885406494,Run_5_Flair_NCBI_Disease.csv,True Positive
+157284.txt,7132,cellulitis,reason,0.9468886852264404,Run_5_Flair_NCBI_Disease.csv,True Positive
+157284.txt,7407,hypotension,reason,0.5827736258506775,Run_5_Flair_NCBI_Disease.csv,True Positive
+157284.txt,9211,asthma,reason,0.629435122013092,Run_5_Flair_NCBI_Disease.csv,True Positive
+157284.txt,9333,hypercholesterolemia,reason,0.756179928779602,Run_5_Flair_NCBI_Disease.csv,True Positive
+157284.txt,9511,uterine & ovarian cancer,reason,0.8221286535263062,Run_5_Flair_NCBI_Disease.csv,True Positive
+157284.txt,12251,skin infection of the legs,reason,0.7589332938194275,Run_5_Flair_NCBI_Disease.csv,True Positive
+164366.txt,693,antibiotic prophylaxis,reason,0.7248551249504089,Run_5_Flair_NCBI_Disease.csv,True Positive
+164366.txt,6026,nausea,reason,0.953677237033844,Run_5_Flair_NCBI_Disease.csv,True Positive
+164366.txt,6691,hyperlipidemia,reason,0.9933637380599976,Run_5_Flair_NCBI_Disease.csv,True Positive
+164366.txt,7166,insomnia,reason,0.4781540334224701,Run_5_Flair_NCBI_Disease.csv,True Positive
+164366.txt,9043,nausea,reason,0.8996593952178955,Run_5_Flair_NCBI_Disease.csv,True Positive
+166237.txt,16323,renal insufficiency,reason,0.8974226713180542,Run_5_Flair_NCBI_Disease.csv,True Positive
+166237.txt,17063,hypothyroidism,reason,0.6211206316947937,Run_5_Flair_NCBI_Disease.csv,True Positive
+166237.txt,18639,bleeding duodenal ulcers,reason,0.6839543978373209,Run_5_Flair_NCBI_Disease.csv,True Positive
+166237.txt,20693,depression,reason,0.7201023101806641,Run_5_Flair_NCBI_Disease.csv,True Positive
+166237.txt,20989,bipolar disease,reason,0.6914817690849304,Run_5_Flair_NCBI_Disease.csv,True Positive
+166237.txt,21949,depression,reason,0.4961762726306915,Run_5_Flair_NCBI_Disease.csv,True Positive
+166237.txt,22257,depression,reason,0.5052830576896667,Run_5_Flair_NCBI_Disease.csv,True Positive
+166237.txt,23295,dementia,reason,0.7973886132240295,Run_5_Flair_NCBI_Disease.csv,True Positive
+166237.txt,23880,acalculus cholecystitis,reason,0.7790772020816803,Run_5_Flair_NCBI_Disease.csv,True Positive
+166237.txt,25057,conjunctivitis,reason,0.6678128242492676,Run_5_Flair_NCBI_Disease.csv,True Positive
+166237.txt,31858,depression,reason,0.6029732823371887,Run_5_Flair_NCBI_Disease.csv,True Positive
+179525.txt,404,ischemic cardiomyopathy,reason,0.9078057408332824,Run_5_Flair_NCBI_Disease.csv,True Positive
+179525.txt,436,atrial fibrillation,reason,0.98370298743248,Run_5_Flair_NCBI_Disease.csv,True Positive
+183331.txt,3865,dts,reason,0.7374315857887268,Run_5_Flair_NCBI_Disease.csv,True Positive
+187736.txt,4217,dyspnea,reason,0.4404217302799225,Run_5_Flair_NCBI_Disease.csv,True Positive
+187736.txt,4239,bronchospasm,reason,0.947108507156372,Run_5_Flair_NCBI_Disease.csv,True Positive
+187736.txt,4286,pneumonia,reason,0.9883488416671752,Run_5_Flair_NCBI_Disease.csv,True Positive
+187736.txt,4446,bronchospasm,reason,0.9718990921974182,Run_5_Flair_NCBI_Disease.csv,True Positive
+187736.txt,4813,hypovolemia,reason,0.9304268956184388,Run_5_Flair_NCBI_Disease.csv,True Positive
+187736.txt,9004,constipation,reason,0.4891538023948669,Run_5_Flair_NCBI_Disease.csv,True Positive
+187736.txt,9107,constipation,reason,0.5443549752235413,Run_5_Flair_NCBI_Disease.csv,True Positive
+187736.txt,9211,constipation,reason,0.4952997267246246,Run_5_Flair_NCBI_Disease.csv,True Positive
+187736.txt,9314,fever,reason,0.6049791574478149,Run_5_Flair_NCBI_Disease.csv,True Positive
+187736.txt,10482,asthma,reason,0.9621651768684388,Run_5_Flair_NCBI_Disease.csv,True Positive
+189637.txt,7147,chf,reason,0.6576316356658936,Run_5_Flair_NCBI_Disease.csv,True Positive
+189637.txt,7918,hypotension,reason,0.5653062462806702,Run_5_Flair_NCBI_Disease.csv,True Positive
+189637.txt,10985,constipation,reason,0.3934869766235351,Run_5_Flair_NCBI_Disease.csv,True Positive
+189637.txt,12186,fever,reason,0.6866769194602966,Run_5_Flair_NCBI_Disease.csv,True Positive
+189637.txt,12412,constipation,reason,0.521872341632843,Run_5_Flair_NCBI_Disease.csv,True Positive
+196798.txt,1574,hyperkalemia,reason,0.8583195209503174,Run_5_Flair_NCBI_Disease.csv,True Positive
+196798.txt,1652,uti,reason,0.5680391788482666,Run_5_Flair_NCBI_Disease.csv,True Positive
+196798.txt,2037,ethylene glycol intoxication,reason,0.8248233993848165,Run_5_Flair_NCBI_Disease.csv,True Positive
+196798.txt,15650,dyspnea,reason,0.7314788103103638,Run_5_Flair_NCBI_Disease.csv,True Positive
+196798.txt,19280,pulmonary edema,reason,0.7824587821960449,Run_5_Flair_NCBI_Disease.csv,True Positive
+196798.txt,21453,coronary artery disease,reason,0.8714365363121033,Run_5_Flair_NCBI_Disease.csv,True Positive
+196798.txt,21849,hypertension,reason,0.4288440942764282,Run_5_Flair_NCBI_Disease.csv,True Positive
+196798.txt,22882,uti,reason,0.5065168142318726,Run_5_Flair_NCBI_Disease.csv,True Positive
+196798.txt,23493,bacteremia,reason,0.9454182386398317,Run_5_Flair_NCBI_Disease.csv,True Positive
+196798.txt,24446,prophylaxis,reason,0.4591733813285827,Run_5_Flair_NCBI_Disease.csv,True Positive
+196798.txt,25444,sattelite lesions,reason,0.9120808243751526,Run_5_Flair_NCBI_Disease.csv,True Positive
+196798.txt,25470,yeast infection,reason,0.7339018881320953,Run_5_Flair_NCBI_Disease.csv,True Positive

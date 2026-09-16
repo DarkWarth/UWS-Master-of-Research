@@ -1,0 +1,25 @@
+Run,Category,Evaluation Type,Mean,Variance
+NCBI_Disease,All,Recall,0,0
+NCBI_Disease,All,Precision,0,0
+NCBI_Disease,All,F1 Score,0,0
+NCBI_Disease,drug,Recall,0,0
+NCBI_Disease,drug,Precision,0,0
+NCBI_Disease,drug,F1 Score,0,0
+NCBI_Disease,strength,Recall,0,0
+NCBI_Disease,strength,Precision,0,0
+NCBI_Disease,strength,F1 Score,0,0
+NCBI_Disease,dosage,Recall,0,0
+NCBI_Disease,dosage,Precision,0,0
+NCBI_Disease,dosage,F1 Score,0,0
+NCBI_Disease,reason,Recall,0,0
+NCBI_Disease,reason,Precision,0,0
+NCBI_Disease,reason,F1 Score,0,0
+NCBI_Disease,route,Recall,0,0
+NCBI_Disease,route,Precision,0,0
+NCBI_Disease,route,F1 Score,0,0
+NCBI_Disease,frequency,Recall,0,0
+NCBI_Disease,frequency,Precision,0,0
+NCBI_Disease,frequency,F1 Score,0,0
+NCBI_Disease,form,Recall,0,0
+NCBI_Disease,form,Precision,0,0
+NCBI_Disease,form,F1 Score,0,0

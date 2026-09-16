@@ -1,0 +1,25 @@
+Run,Category,Evaluation Type,Mean,Variance
+Phi,All,Recall,0,0
+Phi,All,Precision,0,0
+Phi,All,F1 Score,0,0
+Phi,drug,Recall,0,0
+Phi,drug,Precision,0,0
+Phi,drug,F1 Score,0,0
+Phi,route,Recall,0,0
+Phi,route,Precision,0,0
+Phi,route,F1 Score,0,0
+Phi,strength,Recall,0,0
+Phi,strength,Precision,0,0
+Phi,strength,F1 Score,0,0
+Phi,dosage,Recall,0,0
+Phi,dosage,Precision,0,0
+Phi,dosage,F1 Score,0,0
+Phi,reason,Recall,0,0
+Phi,reason,Precision,0,0
+Phi,reason,F1 Score,0,0
+Phi,form,Recall,0,0
+Phi,form,Precision,0,0
+Phi,form,F1 Score,0,0
+Phi,frequency,Recall,0,0
+Phi,frequency,Precision,0,0
+Phi,frequency,F1 Score,0,0

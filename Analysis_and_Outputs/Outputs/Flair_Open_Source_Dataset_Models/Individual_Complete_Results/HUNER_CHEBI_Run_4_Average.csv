@@ -1,0 +1,9 @@
+Run,Category,Recall,Precision,F1_Score
+Flair_HUNER_CHEBI_Run_4_Matrix.csv,All,20.07937939743821,46.968631312420875,28.13210885500042
+Flair_HUNER_CHEBI_Run_4_Matrix.csv,drug,98.67021276595744,46.968631312420875,63.642428285523685
+Flair_HUNER_CHEBI_Run_4_Matrix.csv,strength,0.0,0.0,0.0
+Flair_HUNER_CHEBI_Run_4_Matrix.csv,dosage,0.0,0.0,0.0
+Flair_HUNER_CHEBI_Run_4_Matrix.csv,reason,0.0,0.0,0.0
+Flair_HUNER_CHEBI_Run_4_Matrix.csv,route,0.0,0.0,0.0
+Flair_HUNER_CHEBI_Run_4_Matrix.csv,frequency,0.0,0.0,0.0
+Flair_HUNER_CHEBI_Run_4_Matrix.csv,form,0.0,0.0,0.0

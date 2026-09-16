@@ -1,0 +1,6822 @@
+[
+  {
+    "Id": 6,
+    "BeginOffset": 168,
+    "EndOffset": 178,
+    "Score": 0.7172441482543945,
+    "Text": "Bactrim Ds",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.7299559712409973
+      }
+    ]
+  },
+  {
+    "Id": 8,
+    "BeginOffset": 181,
+    "EndOffset": 188,
+    "Score": 0.7950295805931091,
+    "Text": "Dapsone",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.8203471899032593
+      }
+    ]
+  },
+  {
+    "Id": 10,
+    "BeginOffset": 191,
+    "EndOffset": 202,
+    "Score": 0.821601390838623,
+    "Text": "Delavirdine",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.8530592322349548
+      }
+    ]
+  },
+  {
+    "Id": 12,
+    "BeginOffset": 205,
+    "EndOffset": 221,
+    "Score": 0.8617406487464905,
+    "Text": "Abacavir Sulfate",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.8787732124328613
+      }
+    ]
+  },
+  {
+    "Id": 14,
+    "BeginOffset": 224,
+    "EndOffset": 235,
+    "Score": 0.90631103515625,
+    "Text": "Amoxicillin",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9214484095573425
+      }
+    ]
+  },
+  {
+    "Id": 15,
+    "BeginOffset": 292,
+    "EndOffset": 298,
+    "Score": 0.9584784507751465,
+    "Text": "Nausea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 16,
+    "BeginOffset": 300,
+    "EndOffset": 308,
+    "Score": 0.9584784507751465,
+    "Text": "vomiting",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 17,
+    "BeginOffset": 310,
+    "EndOffset": 315,
+    "Score": 0.9584784507751465,
+    "Text": "fever",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 18,
+    "BeginOffset": 317,
+    "EndOffset": 324,
+    "Score": 0.9584784507751465,
+    "Text": "fatigue",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 23,
+    "BeginOffset": 483,
+    "EndOffset": 486,
+    "Score": 0.9350614547729492,
+    "Text": "HIV",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.8203471899032593
+      }
+    ]
+  },
+  {
+    "Id": 28,
+    "BeginOffset": 535,
+    "EndOffset": 538,
+    "Score": 0.90631103515625,
+    "Text": "CAD",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.779019296169281
+      }
+    ]
+  },
+  {
+    "Id": 29,
+    "BeginOffset": 568,
+    "EndOffset": 574,
+    "Score": 0.877546489238739,
+    "Text": "nausea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9214484095573425
+      }
+    ]
+  },
+  {
+    "Id": 30,
+    "BeginOffset": 576,
+    "EndOffset": 584,
+    "Score": 0.9584784507751465,
+    "Text": "vomiting",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 31,
+    "BeginOffset": 586,
+    "EndOffset": 594,
+    "Score": 0.9584784507751465,
+    "Text": "diarrhea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 32,
+    "BeginOffset": 596,
+    "EndOffset": 604,
+    "Score": 0.9584784507751465,
+    "Text": "weakness",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 33,
+    "BeginOffset": 606,
+    "EndOffset": 612,
+    "Score": 0.9584784507751465,
+    "Text": "fevers",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 34,
+    "BeginOffset": 614,
+    "EndOffset": 620,
+    "Score": 0.9584784507751465,
+    "Text": "chills",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 35,
+    "BeginOffset": 622,
+    "EndOffset": 630,
+    "Score": 0.9350614547729492,
+    "Text": "pruritis",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9596198797225952
+      }
+    ]
+  },
+  {
+    "Id": 37,
+    "BeginOffset": 635,
+    "EndOffset": 649,
+    "Score": 0.9584784507751465,
+    "Text": "abdominal pain",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.9201511740684509,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 36,
+        "BeginOffset": 635,
+        "EndOffset": 644,
+        "Text": "abdominal",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 39,
+    "BeginOffset": 717,
+    "EndOffset": 728,
+    "Score": 0.7613970637321472,
+    "Text": "amoxicillin",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": []
+  },
+  {
+    "Id": 40,
+    "BeginOffset": 771,
+    "EndOffset": 777,
+    "Score": 0.7172441482543945,
+    "Text": "nausea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.7299559712409973
+      }
+    ]
+  },
+  {
+    "Id": 41,
+    "BeginOffset": 779,
+    "EndOffset": 787,
+    "Score": 0.9584784507751465,
+    "Text": "vomiting",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 42,
+    "BeginOffset": 789,
+    "EndOffset": 797,
+    "Score": 0.9584784507751465,
+    "Text": "diarrhea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 43,
+    "BeginOffset": 799,
+    "EndOffset": 804,
+    "Score": 0.9584784507751465,
+    "Text": "fever",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 44,
+    "BeginOffset": 806,
+    "EndOffset": 812,
+    "Score": 0.9584784507751465,
+    "Text": "chills",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 56,
+    "BeginOffset": 923,
+    "EndOffset": 937,
+    "Score": 0.9584784507751465,
+    "Text": "diverticulitis",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.8787732124328613
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.8530592322349548
+      }
+    ]
+  },
+  {
+    "Id": 57,
+    "BeginOffset": 941,
+    "EndOffset": 953,
+    "Score": 0.9584784507751465,
+    "Text": "appendicitis",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9214484095573425
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.9214484095573425
+      }
+    ]
+  },
+  {
+    "Id": 69,
+    "BeginOffset": 1080,
+    "EndOffset": 1091,
+    "Score": 0.877546489238739,
+    "Text": "ceftriaxone",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "DOSAGE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "DOSAGE",
+        "Id": 70,
+        "BeginOffset": 1092,
+        "EndOffset": 1096,
+        "Text": "2 gm",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 71,
+    "BeginOffset": 1098,
+    "EndOffset": 1108,
+    "Score": 0.8435389995574951,
+    "Text": "vancomycin",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": []
+  },
+  {
+    "Id": 72,
+    "BeginOffset": 1113,
+    "EndOffset": 1119,
+    "Score": 0.7950295805931091,
+    "Text": "flagyl",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": []
+  },
+  {
+    "Id": 74,
+    "BeginOffset": 1139,
+    "EndOffset": 1152,
+    "Score": 0.7950295805931091,
+    "Text": "normal saline",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": []
+  },
+  {
+    "Id": 83,
+    "BeginOffset": 1225,
+    "EndOffset": 1233,
+    "Score": 0.9584784507751465,
+    "Text": "diarrhea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "QUALITY",
+        "Score": 0.6603351831436157,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "QUALITY",
+        "Id": 81,
+        "BeginOffset": 1198,
+        "EndOffset": 1214,
+        "Text": "several episodes",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      },
+      {
+        "Type": "QUALITY",
+        "Score": 0.5971075296401978,
+        "RelationshipScore": 0.5692254304885864,
+        "RelationshipType": "QUALITY",
+        "Id": 82,
+        "BeginOffset": 1218,
+        "EndOffset": 1224,
+        "Text": "watery",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 85,
+    "BeginOffset": 1277,
+    "EndOffset": 1286,
+    "Score": 0.7613970637321472,
+    "Text": "infection",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.779019296169281
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.779019296169281
+      }
+    ]
+  },
+  {
+    "Id": 88,
+    "BeginOffset": 1356,
+    "EndOffset": 1358,
+    "Score": 0.821601390838623,
+    "Text": "NS",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": []
+  },
+  {
+    "Id": 93,
+    "BeginOffset": 1412,
+    "EndOffset": 1420,
+    "Score": 0.7613970637321472,
+    "Text": "levophed",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "RATE",
+        "Score": 0.6603351831436157,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "RATE",
+        "Id": 94,
+        "BeginOffset": 1444,
+        "EndOffset": 1459,
+        "Text": "0.05 mcg/kg/min",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 105,
+    "BeginOffset": 1597,
+    "EndOffset": 1628,
+    "Score": 0.5330596566200256,
+    "Text": "hemodynamics quickly stabilized",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.47435709834098816
+      }
+    ]
+  },
+  {
+    "Id": 108,
+    "BeginOffset": 1671,
+    "EndOffset": 1677,
+    "Score": 0.8617406487464905,
+    "Text": "fluids",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.6248409748077393
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 107,
+        "BeginOffset": 1668,
+        "EndOffset": 1670,
+        "Text": "IV",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 110,
+    "BeginOffset": 1702,
+    "EndOffset": 1710,
+    "Score": 0.8617406487464905,
+    "Text": "afebrile",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.8203471899032593
+      }
+    ]
+  },
+  {
+    "Id": 112,
+    "BeginOffset": 1716,
+    "EndOffset": 1729,
+    "Score": 0.8617406487464905,
+    "Text": "stable vitals",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.47435709834098816
+      }
+    ]
+  },
+  {
+    "Id": 115,
+    "BeginOffset": 1736,
+    "EndOffset": 1748,
+    "Score": 0.821601390838623,
+    "Text": "levofloxacin",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.8031880259513855,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 114,
+        "BeginOffset": 1733,
+        "EndOffset": 1735,
+        "Text": "po",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 117,
+    "BeginOffset": 1829,
+    "EndOffset": 1836,
+    "Score": 0.9201511740684509,
+    "Text": "fatigue",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9596198797225952
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "QUALITY",
+        "Score": 0.5330596566200256,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "QUALITY",
+        "Id": 116,
+        "BeginOffset": 1819,
+        "EndOffset": 1828,
+        "Text": "continued",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 118,
+    "BeginOffset": 1841,
+    "EndOffset": 1847,
+    "Score": 0.9584784507751465,
+    "Text": "nausea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "QUALITY",
+        "Score": 0.5330596566200256,
+        "RelationshipScore": 0.5692254304885864,
+        "RelationshipType": "QUALITY",
+        "Id": 116,
+        "BeginOffset": 1819,
+        "EndOffset": 1828,
+        "Text": "continued",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 119,
+    "BeginOffset": 1852,
+    "EndOffset": 1881,
+    "Score": 0.5330596566200256,
+    "Text": "felt subjectively much better",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.47435709834098816
+      }
+    ]
+  },
+  {
+    "Id": 120,
+    "BeginOffset": 1906,
+    "EndOffset": 1912,
+    "Score": 0.9584784507751465,
+    "Text": "fevers",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.8530592322349548
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 121,
+    "BeginOffset": 1914,
+    "EndOffset": 1920,
+    "Score": 0.9584784507751465,
+    "Text": "chills",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9596198797225952
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 122,
+    "BeginOffset": 1922,
+    "EndOffset": 1928,
+    "Score": 0.9584784507751465,
+    "Text": "sweats",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9596198797225952
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 124,
+    "BeginOffset": 1930,
+    "EndOffset": 1940,
+    "Score": 0.9584784507751465,
+    "Text": "chest pain",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9596198797225952
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.877546489238739,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 123,
+        "BeginOffset": 1930,
+        "EndOffset": 1935,
+        "Text": "chest",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 125,
+    "BeginOffset": 1942,
+    "EndOffset": 1949,
+    "Score": 0.9584784507751465,
+    "Text": "dyspnea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9013108015060425
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 127,
+    "BeginOffset": 1951,
+    "EndOffset": 1965,
+    "Score": 0.9350614547729492,
+    "Text": "abdominal\npain",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9405226111412048
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9596198797225952
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 126,
+        "BeginOffset": 1951,
+        "EndOffset": 1960,
+        "Text": "abdominal",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 128,
+    "BeginOffset": 1970,
+    "EndOffset": 1977,
+    "Score": 0.9584784507751465,
+    "Text": "dysuria",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9013108015060425
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 129,
+    "BeginOffset": 2006,
+    "EndOffset": 2009,
+    "Score": 0.9584784507751465,
+    "Text": "HIV",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.8530592322349548
+      }
+    ]
+  },
+  {
+    "Id": 134,
+    "BeginOffset": 2048,
+    "EndOffset": 2071,
+    "Score": 0.9584784507751465,
+    "Text": "Coronary artery disease",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.9214484095573425
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 133,
+        "BeginOffset": 2048,
+        "EndOffset": 2063,
+        "Text": "Coronary artery",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 136,
+    "BeginOffset": 2084,
+    "EndOffset": 2099,
+    "Score": 0.8617406487464905,
+    "Text": "ST elevation MI",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.7299559712409973
+      }
+    ]
+  },
+  {
+    "Id": 140,
+    "BeginOffset": 2148,
+    "EndOffset": 2160,
+    "Score": 0.90631103515625,
+    "Text": "Dyslipidemia",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.779019296169281
+      }
+    ]
+  },
+  {
+    "Id": 141,
+    "BeginOffset": 2165,
+    "EndOffset": 2185,
+    "Score": 0.9350614547729492,
+    "Text": "Peptic ulcer disease",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.47435709834098816
+      }
+    ]
+  },
+  {
+    "Id": 144,
+    "BeginOffset": 2190,
+    "EndOffset": 2203,
+    "Score": 0.9584784507751465,
+    "Text": "Low back pain",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "DIRECTION",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "DIRECTION",
+        "Id": 142,
+        "BeginOffset": 2190,
+        "EndOffset": 2193,
+        "Text": "Low",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.9201511740684509,
+        "RelationshipScore": 0.9234480857849121,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 143,
+        "BeginOffset": 2190,
+        "EndOffset": 2198,
+        "Text": "Low back",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 145,
+    "BeginOffset": 2208,
+    "EndOffset": 2217,
+    "Score": 0.9584784507751465,
+    "Text": "Gastritis",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.9013108015060425
+      }
+    ]
+  },
+  {
+    "Id": 147,
+    "BeginOffset": 2233,
+    "EndOffset": 2246,
+    "Score": 0.821601390838623,
+    "Text": "abnormal LFTs",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.5752319693565369
+      }
+    ]
+  },
+  {
+    "Id": 150,
+    "BeginOffset": 2259,
+    "EndOffset": 2270,
+    "Score": 0.821601390838623,
+    "Text": "normal LFTs",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.5752319693565369
+      }
+    ]
+  },
+  {
+    "Id": 152,
+    "BeginOffset": 2275,
+    "EndOffset": 2285,
+    "Score": 0.9201511740684509,
+    "Text": "Depression",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.8203471899032593
+      }
+    ]
+  },
+  {
+    "Id": 159,
+    "BeginOffset": 2359,
+    "EndOffset": 2393,
+    "Score": 0.9350614547729492,
+    "Text": "One vessel coronary artery disease",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.9013108015060425
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 158,
+        "BeginOffset": 2359,
+        "EndOffset": 2385,
+        "Text": "One vessel coronary artery",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 160,
+    "BeginOffset": 2398,
+    "EndOffset": 2425,
+    "Score": 0.9201511740684509,
+    "Text": "Normal ventricular function",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.6768204569816589
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 161,
+        "BeginOffset": 2405,
+        "EndOffset": 2416,
+        "Text": "ventricular",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 162,
+    "BeginOffset": 2430,
+    "EndOffset": 2446,
+    "Score": 0.7950295805931091,
+    "Text": "Patent LAD stent",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.6768204569816589
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 163,
+        "BeginOffset": 2437,
+        "EndOffset": 2440,
+        "Text": "LAD",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 166,
+    "BeginOffset": 2459,
+    "EndOffset": 2467,
+    "Score": 0.9201511740684509,
+    "Text": "stenosis",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.47435709834098816
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "QUALITY",
+        "Score": 0.6603351831436157,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "QUALITY",
+        "Id": 164,
+        "BeginOffset": 2449,
+        "EndOffset": 2454,
+        "Text": "focal",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      },
+      {
+        "Type": "QUALITY",
+        "Score": 0.7172441482543945,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "QUALITY",
+        "Id": 165,
+        "BeginOffset": 2455,
+        "EndOffset": 2458,
+        "Text": "80%",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      },
+      {
+        "Type": "DIRECTION",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "DIRECTION",
+        "Id": 167,
+        "BeginOffset": 2475,
+        "EndOffset": 2478,
+        "Text": "mid",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 168,
+        "BeginOffset": 2475,
+        "EndOffset": 2482,
+        "Text": "mid PDA",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "QUALITY",
+        "Score": 0.5330596566200256,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "QUALITY",
+        "Id": 169,
+        "BeginOffset": 2505,
+        "EndOffset": 2535,
+        "Text": "not\nappear significantly worse",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 180,
+    "BeginOffset": 2629,
+    "EndOffset": 2658,
+    "Score": 0.7172441482543945,
+    "Text": "left atrium is normal in size",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.779019296169281
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "DIRECTION",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "DIRECTION",
+        "Id": 178,
+        "BeginOffset": 2629,
+        "EndOffset": 2633,
+        "Text": "left",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 179,
+        "BeginOffset": 2629,
+        "EndOffset": 2640,
+        "Text": "left atrium",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 183,
+    "BeginOffset": 2660,
+    "EndOffset": 2720,
+    "Score": 0.6603351831436157,
+    "Text": "Left ventricular wall\nthicknesses and cavity size are normal",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.6768204569816589
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "DIRECTION",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "DIRECTION",
+        "Id": 181,
+        "BeginOffset": 2660,
+        "EndOffset": 2664,
+        "Text": "Left",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 182,
+        "BeginOffset": 2660,
+        "EndOffset": 2681,
+        "Text": "Left ventricular wall",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 184,
+        "BeginOffset": 2698,
+        "EndOffset": 2704,
+        "Text": "cavity",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 187,
+    "BeginOffset": 2736,
+    "EndOffset": 2782,
+    "Score": 0.8617406487464905,
+    "Text": "regional\nleft ventricular systolic dysfunction",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.8203471899032593
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "QUALITY",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "QUALITY",
+        "Id": 185,
+        "BeginOffset": 2731,
+        "EndOffset": 2735,
+        "Text": "mild",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.5330596566200256,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 186,
+        "BeginOffset": 2736,
+        "EndOffset": 2761,
+        "Text": "regional\nleft ventricular",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "DIRECTION",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "DIRECTION",
+        "Id": 188,
+        "BeginOffset": 2745,
+        "EndOffset": 2749,
+        "Text": "left",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 189,
+    "BeginOffset": 2788,
+    "EndOffset": 2805,
+    "Score": 0.8617406487464905,
+    "Text": "focal hypokinesis",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.5752319693565369
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "DIRECTION",
+        "Score": 0.7172441482543945,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "DIRECTION",
+        "Id": 190,
+        "BeginOffset": 2813,
+        "EndOffset": 2819,
+        "Text": "distal",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7172441482543945,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 191,
+        "BeginOffset": 2813,
+        "EndOffset": 2833,
+        "Text": "distal inferior wall",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "DIRECTION",
+        "Score": 0.5971075296401978,
+        "RelationshipScore": 0.5692254304885864,
+        "RelationshipType": "DIRECTION",
+        "Id": 192,
+        "BeginOffset": 2820,
+        "EndOffset": 2828,
+        "Text": "inferior",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.6603351831436157,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 193,
+        "BeginOffset": 2838,
+        "EndOffset": 2872,
+        "Text": "distal half of the anterior septum",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "DIRECTION",
+        "Score": 0.6603351831436157,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "DIRECTION",
+        "Id": 194,
+        "BeginOffset": 2857,
+        "EndOffset": 2865,
+        "Text": "anterior",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 195,
+        "BeginOffset": 2877,
+        "EndOffset": 2881,
+        "Text": "apex",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 196,
+    "BeginOffset": 2887,
+    "EndOffset": 2919,
+    "Score": 0.6603351831436157,
+    "Text": "remaining segments contract well",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.5296252369880676
+      }
+    ]
+  },
+  {
+    "Id": 199,
+    "BeginOffset": 2921,
+    "EndOffset": 2983,
+    "Score": 0.7172441482543945,
+    "Text": "Right\nventricular chamber size and free wall motion are normal",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.7299559712409973
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "DIRECTION",
+        "Score": 0.7172441482543945,
+        "RelationshipScore": 0.6795811653137207,
+        "RelationshipType": "DIRECTION",
+        "Id": 197,
+        "BeginOffset": 2921,
+        "EndOffset": 2926,
+        "Text": "Right",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 198,
+        "BeginOffset": 2921,
+        "EndOffset": 2946,
+        "Text": "Right\nventricular chamber",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.5330596566200256,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 200,
+        "BeginOffset": 2956,
+        "EndOffset": 2965,
+        "Text": "free wall",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 204,
+    "BeginOffset": 2956,
+    "EndOffset": 2983,
+    "Score": 0.7613970637321472,
+    "Text": "free wall motion are normal",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.779019296169281
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.5330596566200256,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 200,
+        "BeginOffset": 2956,
+        "EndOffset": 2965,
+        "Text": "free wall",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 203,
+    "BeginOffset": 3011,
+    "EndOffset": 3018,
+    "Score": 0.8617406487464905,
+    "Text": "dilated",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.8530592322349548
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 201,
+        "BeginOffset": 2989,
+        "EndOffset": 3000,
+        "Text": "aortic root",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "QUALITY",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "QUALITY",
+        "Id": 202,
+        "BeginOffset": 3004,
+        "EndOffset": 3010,
+        "Text": "mildly",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 207,
+    "BeginOffset": 3061,
+    "EndOffset": 3070,
+    "Score": 0.8921527862548828,
+    "Text": "thickened",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.8530592322349548
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.6603351831436157,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 205,
+        "BeginOffset": 3024,
+        "EndOffset": 3049,
+        "Text": "aortic valve leaflets (3)",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "QUALITY",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "QUALITY",
+        "Id": 206,
+        "BeginOffset": 3054,
+        "EndOffset": 3060,
+        "Text": "mildly",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 208,
+    "BeginOffset": 3079,
+    "EndOffset": 3087,
+    "Score": 0.90631103515625,
+    "Text": "stenotic",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.779019296169281
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.8203471899032593
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.6603351831436157,
+        "RelationshipScore": 0.5692254304885864,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 205,
+        "BeginOffset": 3024,
+        "EndOffset": 3049,
+        "Text": "aortic valve leaflets (3)",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 210,
+    "BeginOffset": 3101,
+    "EndOffset": 3121,
+    "Score": 0.9201511740684509,
+    "Text": "aortic\nregurgitation",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9013108015060425
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.6768204569816589
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 209,
+        "BeginOffset": 3101,
+        "EndOffset": 3107,
+        "Text": "aortic",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 212,
+    "BeginOffset": 3127,
+    "EndOffset": 3167,
+    "Score": 0.5971075296401978,
+    "Text": "mitral valve appears structurally normal",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.5752319693565369
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 211,
+        "BeginOffset": 3127,
+        "EndOffset": 3139,
+        "Text": "mitral valve",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 215,
+    "BeginOffset": 3181,
+    "EndOffset": 3201,
+    "Score": 0.9201511740684509,
+    "Text": "mitral regurgitation",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.779019296169281
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "QUALITY",
+        "Score": 0.5971075296401978,
+        "RelationshipScore": 0.5692254304885864,
+        "RelationshipType": "QUALITY",
+        "Id": 213,
+        "BeginOffset": 3173,
+        "EndOffset": 3180,
+        "Text": "trivial",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 214,
+        "BeginOffset": 3181,
+        "EndOffset": 3187,
+        "Text": "mitral",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 217,
+    "BeginOffset": 3215,
+    "EndOffset": 3236,
+    "Score": 0.9584784507751465,
+    "Text": "mitral valve prolapse",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.8787732124328613
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.8203471899032593
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8031880259513855,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 216,
+        "BeginOffset": 3215,
+        "EndOffset": 3227,
+        "Text": "mitral valve",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 222,
+    "BeginOffset": 3310,
+    "EndOffset": 3330,
+    "Score": 0.8921527862548828,
+    "Text": "pericardial effusion",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.8530592322349548
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.7299559712409973
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 221,
+        "BeginOffset": 3310,
+        "EndOffset": 3321,
+        "Text": "pericardial",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 227,
+    "BeginOffset": 3590,
+    "EndOffset": 3592,
+    "Score": 0.8435389995574951,
+    "Text": "MI",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "PERTAINS_TO_FAMILY",
+        "Score": 0.779019296169281
+      },
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.8787732124328613
+      }
+    ]
+  },
+  {
+    "Id": 228,
+    "BeginOffset": 3613,
+    "EndOffset": 3615,
+    "Score": 0.90631103515625,
+    "Text": "MI",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "PERTAINS_TO_FAMILY",
+        "Score": 0.9013108015060425
+      },
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.9405226111412048
+      }
+    ]
+  },
+  {
+    "Id": 230,
+    "BeginOffset": 3659,
+    "EndOffset": 3680,
+    "Score": 0.9350614547729492,
+    "Text": "myocardial infarction",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "PERTAINS_TO_FAMILY",
+        "Score": 0.8203471899032593
+      },
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.9405226111412048
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.5330596566200256,
+        "RelationshipScore": 0.5692254304885864,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 229,
+        "BeginOffset": 3659,
+        "EndOffset": 3669,
+        "Text": "myocardial",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 244,
+    "BeginOffset": 3748,
+    "EndOffset": 3761,
+    "Score": 0.7950295805931091,
+    "Text": "Ill appearing",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.7299559712409973
+      }
+    ]
+  },
+  {
+    "Id": 245,
+    "BeginOffset": 3776,
+    "EndOffset": 3788,
+    "Score": 0.8435389995574951,
+    "Text": "lying in bed",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.8203471899032593
+      }
+    ]
+  },
+  {
+    "Id": 246,
+    "BeginOffset": 3792,
+    "EndOffset": 3795,
+    "Score": 0.8921527862548828,
+    "Text": "NAD",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.8530592322349548
+      }
+    ]
+  },
+  {
+    "Id": 248,
+    "BeginOffset": 3804,
+    "EndOffset": 3809,
+    "Score": 0.9350614547729492,
+    "Text": "PERRL",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.9405226111412048
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 247,
+        "BeginOffset": 3797,
+        "EndOffset": 3802,
+        "Text": "HEENT",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 249,
+    "BeginOffset": 3811,
+    "EndOffset": 3815,
+    "Score": 0.9584784507751465,
+    "Text": "EOMI",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.9405226111412048
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8813977241516113,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 247,
+        "BeginOffset": 3797,
+        "EndOffset": 3802,
+        "Text": "HEENT",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 251,
+    "BeginOffset": 3817,
+    "EndOffset": 3833,
+    "Score": 0.8921527862548828,
+    "Text": "sclera anicteric",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.9013108015060425
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 247,
+        "BeginOffset": 3797,
+        "EndOffset": 3802,
+        "Text": "HEENT",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8813977241516113,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 250,
+        "BeginOffset": 3817,
+        "EndOffset": 3823,
+        "Text": "sclera",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 252,
+    "BeginOffset": 3835,
+    "EndOffset": 3838,
+    "Score": 0.9584784507751465,
+    "Text": "MMM",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.8787732124328613
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 247,
+        "BeginOffset": 3797,
+        "EndOffset": 3802,
+        "Text": "HEENT",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 254,
+    "BeginOffset": 3849,
+    "EndOffset": 3852,
+    "Score": 0.9350614547729492,
+    "Text": "LAD",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.8787732124328613
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.9405226111412048
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8813977241516113,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 253,
+        "BeginOffset": 3840,
+        "EndOffset": 3844,
+        "Text": "Neck",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 255,
+    "BeginOffset": 3854,
+    "EndOffset": 3857,
+    "Score": 0.9584784507751465,
+    "Text": "JVD",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9405226111412048
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.9596198797225952
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 253,
+        "BeginOffset": 3840,
+        "EndOffset": 3844,
+        "Text": "Neck",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 256,
+    "BeginOffset": 3861,
+    "EndOffset": 3871,
+    "Score": 0.9584784507751465,
+    "Text": "thyromegly",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9214484095573425
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.9596198797225952
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 253,
+        "BeginOffset": 3840,
+        "EndOffset": 3844,
+        "Text": "Neck",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 258,
+    "BeginOffset": 3877,
+    "EndOffset": 3880,
+    "Score": 0.9201511740684509,
+    "Text": "RRR",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.9013108015060425
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 257,
+        "BeginOffset": 3873,
+        "EndOffset": 3875,
+        "Text": "CV",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 260,
+    "BeginOffset": 3890,
+    "EndOffset": 3893,
+    "Score": 0.90631103515625,
+    "Text": "SEM",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.8530592322349548
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 257,
+        "BeginOffset": 3873,
+        "EndOffset": 3875,
+        "Text": "CV",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "QUALITY",
+        "Score": 0.7172441482543945,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "QUALITY",
+        "Id": 259,
+        "BeginOffset": 3886,
+        "EndOffset": 3889,
+        "Text": "2/6",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 261,
+        "BeginOffset": 3897,
+        "EndOffset": 3901,
+        "Text": "LUSB",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 263,
+    "BeginOffset": 3909,
+    "EndOffset": 3917,
+    "Score": 0.9350614547729492,
+    "Text": "Crackles",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.8787732124328613
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 262,
+        "BeginOffset": 3902,
+        "EndOffset": 3907,
+        "Text": "Lungs",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "DIRECTION",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "DIRECTION",
+        "Id": 264,
+        "BeginOffset": 3925,
+        "EndOffset": 3929,
+        "Text": "left",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 265,
+        "BeginOffset": 3925,
+        "EndOffset": 3934,
+        "Text": "left base",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 267,
+    "BeginOffset": 3947,
+    "EndOffset": 3956,
+    "Score": 0.9584784507751465,
+    "Text": "distended",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.9214484095573425
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.877546489238739,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 266,
+        "BeginOffset": 3936,
+        "EndOffset": 3939,
+        "Text": "Abd",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 268,
+    "BeginOffset": 3958,
+    "EndOffset": 3968,
+    "Score": 0.9584784507751465,
+    "Text": "non tender",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.9214484095573425
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.877546489238739,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 266,
+        "BeginOffset": 3936,
+        "EndOffset": 3939,
+        "Text": "Abd",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 269,
+    "BeginOffset": 3970,
+    "EndOffset": 3979,
+    "Score": 0.8921527862548828,
+    "Text": "active BS",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.6768204569816589
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.877546489238739,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 266,
+        "BeginOffset": 3936,
+        "EndOffset": 3939,
+        "Text": "Abd",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 270,
+    "BeginOffset": 3984,
+    "EndOffset": 4001,
+    "Score": 0.9584784507751465,
+    "Text": "hepatosplenomegly",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9013108015060425
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.9405226111412048
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.877546489238739,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 266,
+        "BeginOffset": 3936,
+        "EndOffset": 3939,
+        "Text": "Abd",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 273,
+    "BeginOffset": 4011,
+    "EndOffset": 4025,
+    "Score": 0.877546489238739,
+    "Text": "guaic negative",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.7299559712409973
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.5692254304885864,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 271,
+        "BeginOffset": 4003,
+        "EndOffset": 4009,
+        "Text": "Rectal",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 276,
+    "BeginOffset": 4042,
+    "EndOffset": 4050,
+    "Score": 0.9584784507751465,
+    "Text": "clubbing",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9013108015060425
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.9596198797225952
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 275,
+        "BeginOffset": 4034,
+        "EndOffset": 4037,
+        "Text": "ext",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 277,
+    "BeginOffset": 4052,
+    "EndOffset": 4060,
+    "Score": 0.9584784507751465,
+    "Text": "cyanosis",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9013108015060425
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.9596198797225952
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 275,
+        "BeginOffset": 4034,
+        "EndOffset": 4037,
+        "Text": "ext",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 278,
+    "BeginOffset": 4064,
+    "EndOffset": 4069,
+    "Score": 0.9584784507751465,
+    "Text": "edema",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9405226111412048
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.9596198797225952
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 275,
+        "BeginOffset": 4034,
+        "EndOffset": 4037,
+        "Text": "ext",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 279,
+    "BeginOffset": 4074,
+    "EndOffset": 4078,
+    "Score": 0.9584784507751465,
+    "Text": "rash",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.9013108015060425
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.9214484095573425
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 275,
+        "BeginOffset": 4034,
+        "EndOffset": 4037,
+        "Text": "ext",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 333,
+    "BeginOffset": 4377,
+    "EndOffset": 4383,
+    "Score": 0.877546489238739,
+    "Text": "growth",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.6248409748077393
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.9013108015060425
+      }
+    ]
+  },
+  {
+    "Id": 337,
+    "BeginOffset": 4405,
+    "EndOffset": 4420,
+    "Score": 0.877546489238739,
+    "Text": "micro-organisms",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.8203471899032593
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.779019296169281
+      }
+    ]
+  },
+  {
+    "Id": 339,
+    "BeginOffset": 4425,
+    "EndOffset": 4429,
+    "Score": 0.8921527862548828,
+    "Text": "PMNs",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.8530592322349548
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.779019296169281
+      }
+    ]
+  },
+  {
+    "Id": 344,
+    "BeginOffset": 4468,
+    "EndOffset": 4479,
+    "Score": 0.8435389995574951,
+    "Text": "C.difficile",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.7299559712409973
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.6248409748077393
+      }
+    ]
+  },
+  {
+    "Id": 346,
+    "BeginOffset": 4490,
+    "EndOffset": 4500,
+    "Score": 0.821601390838623,
+    "Text": "salmonella",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.6248409748077393
+      }
+    ]
+  },
+  {
+    "Id": 348,
+    "BeginOffset": 4502,
+    "EndOffset": 4510,
+    "Score": 0.877546489238739,
+    "Text": "shigella",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.8530592322349548
+      }
+    ]
+  },
+  {
+    "Id": 350,
+    "BeginOffset": 4512,
+    "EndOffset": 4525,
+    "Score": 0.8435389995574951,
+    "Text": "campylobacter",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.8530592322349548
+      }
+    ]
+  },
+  {
+    "Id": 363,
+    "BeginOffset": 4588,
+    "EndOffset": 4600,
+    "Score": 0.9201511740684509,
+    "Text": "appendicitis",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.7299559712409973
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.779019296169281
+      }
+    ]
+  },
+  {
+    "Id": 365,
+    "BeginOffset": 4602,
+    "EndOffset": 4619,
+    "Score": 0.5971075296401978,
+    "Text": "bowel obstruction",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.5752319693565369
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.5752319693565369
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.8031880259513855,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 364,
+        "BeginOffset": 4602,
+        "EndOffset": 4607,
+        "Text": "bowel",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 366,
+    "BeginOffset": 4623,
+    "EndOffset": 4631,
+    "Score": 0.9350614547729492,
+    "Text": "free air",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.8530592322349548
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.9214484095573425
+      }
+    ]
+  },
+  {
+    "Id": 367,
+    "BeginOffset": 4638,
+    "EndOffset": 4652,
+    "Score": 0.9584784507751465,
+    "Text": "Diverticulosis",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.6768204569816589
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 368,
+        "BeginOffset": 4660,
+        "EndOffset": 4667,
+        "Text": "sigmoid",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7172441482543945,
+        "RelationshipScore": 0.5692254304885864,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 369,
+        "BeginOffset": 4672,
+        "EndOffset": 4688,
+        "Text": "descending colon",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 370,
+    "BeginOffset": 4709,
+    "EndOffset": 4723,
+    "Score": 0.9350614547729492,
+    "Text": "diverticulitis",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.6248409748077393
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.7299559712409973
+      }
+    ]
+  },
+  {
+    "Id": 373,
+    "BeginOffset": 4743,
+    "EndOffset": 4750,
+    "Score": 0.9584784507751465,
+    "Text": "Opacity",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.8203471899032593
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "DIRECTION",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "DIRECTION",
+        "Id": 374,
+        "BeginOffset": 4758,
+        "EndOffset": 4762,
+        "Text": "left",
+        "Category": "ANATOMY",
+        "Traits": []
+      },
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 375,
+        "BeginOffset": 4758,
+        "EndOffset": 4772,
+        "Text": "left lung base",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 377,
+    "BeginOffset": 4854,
+    "EndOffset": 4857,
+    "Score": 0.9350614547729492,
+    "Text": "HIV",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.8530592322349548
+      }
+    ]
+  },
+  {
+    "Id": 378,
+    "BeginOffset": 4859,
+    "EndOffset": 4862,
+    "Score": 0.9584784507751465,
+    "Text": "CAD",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.9405226111412048
+      }
+    ]
+  },
+  {
+    "Id": 379,
+    "BeginOffset": 4868,
+    "EndOffset": 4871,
+    "Score": 0.9584784507751465,
+    "Text": "HTN",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.9405226111412048
+      }
+    ]
+  },
+  {
+    "Id": 380,
+    "BeginOffset": 4891,
+    "EndOffset": 4897,
+    "Score": 0.9584784507751465,
+    "Text": "nausea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 381,
+    "BeginOffset": 4899,
+    "EndOffset": 4906,
+    "Score": 0.9201511740684509,
+    "Text": "vomting",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9596198797225952
+      }
+    ]
+  },
+  {
+    "Id": 382,
+    "BeginOffset": 4908,
+    "EndOffset": 4916,
+    "Score": 0.9584784507751465,
+    "Text": "diarrhea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 383,
+    "BeginOffset": 4918,
+    "EndOffset": 4926,
+    "Score": 0.9584784507751465,
+    "Text": "weakness",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 384,
+    "BeginOffset": 4928,
+    "EndOffset": 4934,
+    "Score": 0.9584784507751465,
+    "Text": "fevers",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 385,
+    "BeginOffset": 4936,
+    "EndOffset": 4942,
+    "Score": 0.9584784507751465,
+    "Text": "chills",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 386,
+    "BeginOffset": 4944,
+    "EndOffset": 4952,
+    "Score": 0.9201511740684509,
+    "Text": "pruritis",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9596198797225952
+      }
+    ]
+  },
+  {
+    "Id": 388,
+    "BeginOffset": 4957,
+    "EndOffset": 4971,
+    "Score": 0.9584784507751465,
+    "Text": "abdominal pain",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.9201511740684509,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 387,
+        "BeginOffset": 4957,
+        "EndOffset": 4966,
+        "Text": "abdominal",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 391,
+    "BeginOffset": 5011,
+    "EndOffset": 5017,
+    "Score": 0.8921527862548828,
+    "Text": "fluids",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 390,
+        "BeginOffset": 5008,
+        "EndOffset": 5010,
+        "Text": "IV",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 392,
+    "BeginOffset": 5053,
+    "EndOffset": 5057,
+    "Score": 0.8921527862548828,
+    "Text": "SIRS",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.47435709834098816
+      }
+    ]
+  },
+  {
+    "Id": 393,
+    "BeginOffset": 5081,
+    "EndOffset": 5086,
+    "Score": 0.9350614547729492,
+    "Text": "fever",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9596198797225952
+      }
+    ]
+  },
+  {
+    "Id": 394,
+    "BeginOffset": 5088,
+    "EndOffset": 5099,
+    "Score": 0.8921527862548828,
+    "Text": "tachycardia",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.47435709834098816
+      }
+    ]
+  },
+  {
+    "Id": 395,
+    "BeginOffset": 5101,
+    "EndOffset": 5112,
+    "Score": 0.8435389995574951,
+    "Text": "hypotension",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.5752319693565369
+      }
+    ]
+  },
+  {
+    "Id": 397,
+    "BeginOffset": 5120,
+    "EndOffset": 5136,
+    "Score": 0.877546489238739,
+    "Text": "elevated lactate",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.6768204569816589
+      }
+    ]
+  },
+  {
+    "Id": 399,
+    "BeginOffset": 5171,
+    "EndOffset": 5175,
+    "Score": 0.90631103515625,
+    "Text": "SIRS",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.6248409748077393
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "QUALITY",
+        "Score": 0.5330596566200256,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "QUALITY",
+        "Id": 403,
+        "BeginOffset": 5155,
+        "EndOffset": 5165,
+        "Text": "consistent",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 400,
+    "BeginOffset": 5198,
+    "EndOffset": 5202,
+    "Score": 0.8921527862548828,
+    "Text": "SIRS",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.6768204569816589
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "QUALITY",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "QUALITY",
+        "Id": 401,
+        "BeginOffset": 5207,
+        "EndOffset": 5214,
+        "Text": "unclear",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 402,
+    "BeginOffset": 5222,
+    "EndOffset": 5232,
+    "Score": 0.8435389995574951,
+    "Text": "infectious",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.47435709834098816
+      }
+    ]
+  },
+  {
+    "Id": 407,
+    "BeginOffset": 5295,
+    "EndOffset": 5308,
+    "Score": 0.8435389995574951,
+    "Text": "LLL\npneumonia",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "LOW_CONFIDENCE",
+        "Score": 0.5296252369880676
+      },
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.5296252369880676
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.5330596566200256,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 406,
+        "BeginOffset": 5295,
+        "EndOffset": 5298,
+        "Text": "LLL",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 408,
+    "BeginOffset": 5362,
+    "EndOffset": 5398,
+    "Score": 0.5330596566200256,
+    "Text": "anaphylactic reaction to amoxicillin",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.47435709834098816
+      }
+    ]
+  },
+  {
+    "Id": 409,
+    "BeginOffset": 5387,
+    "EndOffset": 5398,
+    "Score": 0.6603351831436157,
+    "Text": "amoxicillin",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": []
+  },
+  {
+    "Id": 410,
+    "BeginOffset": 5437,
+    "EndOffset": 5445,
+    "Score": 0.7950295805931091,
+    "Text": "pruritis",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "LOW_CONFIDENCE",
+        "Score": 0.47435709834098816
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.8530592322349548
+      }
+    ]
+  },
+  {
+    "Id": 412,
+    "BeginOffset": 5454,
+    "EndOffset": 5468,
+    "Score": 0.6603351831436157,
+    "Text": "erythema/edema",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "LOW_CONFIDENCE",
+        "Score": 0.6768204569816589
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.6768204569816589
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 411,
+        "BeginOffset": 5447,
+        "EndOffset": 5453,
+        "Text": "facial",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 413,
+    "BeginOffset": 5485,
+    "EndOffset": 5493,
+    "Score": 0.5330596566200256,
+    "Text": "symptoms",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.47435709834098816
+      }
+    ]
+  },
+  {
+    "Id": 414,
+    "BeginOffset": 5519,
+    "EndOffset": 5551,
+    "Score": 0.5971075296401978,
+    "Text": "anaphylactic exposure to\nbactrim",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.5752319693565369
+      }
+    ]
+  },
+  {
+    "Id": 415,
+    "BeginOffset": 5544,
+    "EndOffset": 5551,
+    "Score": 0.6603351831436157,
+    "Text": "bactrim",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": []
+  },
+  {
+    "Id": 421,
+    "BeginOffset": 5609,
+    "EndOffset": 5625,
+    "Score": 0.6603351831436157,
+    "Text": "quickly improved",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.47435709834098816
+      }
+    ]
+  },
+  {
+    "Id": 418,
+    "BeginOffset": 5609,
+    "EndOffset": 5668,
+    "Score": 0.5330596566200256,
+    "Text": "quickly improved in terms of hemodynamics and lactate level",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.47435709834098816
+      }
+    ]
+  },
+  {
+    "Id": 422,
+    "BeginOffset": 5691,
+    "EndOffset": 5703,
+    "Score": 0.8435389995574951,
+    "Text": "levofloxacin",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "DURATION",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.6795811653137207,
+        "RelationshipType": "DURATION",
+        "Id": 423,
+        "BeginOffset": 5743,
+        "EndOffset": 5752,
+        "Text": "seven day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 426,
+    "BeginOffset": 5795,
+    "EndOffset": 5809,
+    "Score": 0.821601390838623,
+    "Text": "Abdominal pain",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.8530592322349548
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 425,
+        "BeginOffset": 5795,
+        "EndOffset": 5804,
+        "Text": "Abdominal",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 427,
+    "BeginOffset": 5810,
+    "EndOffset": 5818,
+    "Score": 0.9584784507751465,
+    "Text": "diarrhea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 428,
+    "BeginOffset": 5819,
+    "EndOffset": 5827,
+    "Score": 0.9350614547729492,
+    "Text": "vomiting",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9596198797225952
+      }
+    ]
+  },
+  {
+    "Id": 429,
+    "BeginOffset": 5864,
+    "EndOffset": 5868,
+    "Score": 0.8921527862548828,
+    "Text": "SIRS",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.6248409748077393
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "QUALITY",
+        "Score": 0.5971075296401978,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "QUALITY",
+        "Id": 430,
+        "BeginOffset": 5881,
+        "EndOffset": 5899,
+        "Text": "generally\nimproved",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 432,
+    "BeginOffset": 5959,
+    "EndOffset": 5969,
+    "Score": 0.90631103515625,
+    "Text": "infectious",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.8203471899032593
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.8203471899032593
+      }
+    ]
+  },
+  {
+    "Id": 433,
+    "BeginOffset": 5973,
+    "EndOffset": 5993,
+    "Score": 0.7950295805931091,
+    "Text": "inflammatory process",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "NEGATION",
+        "Score": 0.8203471899032593
+      },
+      {
+        "Name": "SIGN",
+        "Score": 0.8203471899032593
+      }
+    ]
+  },
+  {
+    "Id": 435,
+    "BeginOffset": 6026,
+    "EndOffset": 6032,
+    "Score": 0.9584784507751465,
+    "Text": "nausea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "QUALITY",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "QUALITY",
+        "Id": 434,
+        "BeginOffset": 6019,
+        "EndOffset": 6025,
+        "Text": "slight",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 436,
+    "BeginOffset": 6079,
+    "EndOffset": 6088,
+    "Score": 0.7613970637321472,
+    "Text": "compazine",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "FREQUENCY",
+        "Id": 437,
+        "BeginOffset": 6096,
+        "EndOffset": 6105,
+        "Text": "as needed",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 438,
+    "BeginOffset": 6111,
+    "EndOffset": 6114,
+    "Score": 0.9584784507751465,
+    "Text": "HIV",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.8203471899032593
+      }
+    ]
+  },
+  {
+    "Id": 440,
+    "BeginOffset": 6215,
+    "EndOffset": 6222,
+    "Score": 0.9201511740684509,
+    "Text": "CAD/HTN",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.8203471899032593
+      }
+    ]
+  },
+  {
+    "Id": 442,
+    "BeginOffset": 6278,
+    "EndOffset": 6289,
+    "Score": 0.877546489238739,
+    "Text": "hypotension",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.6768204569816589
+      }
+    ]
+  },
+  {
+    "Id": 446,
+    "BeginOffset": 6397,
+    "EndOffset": 6405,
+    "Score": 0.5971075296401978,
+    "Text": "atenolol",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "DOSAGE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "DOSAGE",
+        "Id": 447,
+        "BeginOffset": 6409,
+        "EndOffset": 6414,
+        "Text": "25 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.9201511740684509,
+        "RelationshipScore": 0.9234480857849121,
+        "RelationshipType": "FREQUENCY",
+        "Id": 448,
+        "BeginOffset": 6415,
+        "EndOffset": 6420,
+        "Text": "daily",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 454,
+    "BeginOffset": 6614,
+    "EndOffset": 6624,
+    "Score": 0.5330596566200256,
+    "Text": "metoprolol",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "DOSAGE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "DOSAGE",
+        "Id": 455,
+        "BeginOffset": 6625,
+        "EndOffset": 6630,
+        "Text": "50 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 456,
+    "BeginOffset": 6635,
+    "EndOffset": 6645,
+    "Score": 0.8435389995574951,
+    "Text": "lisinopril",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "DOSAGE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "DOSAGE",
+        "Id": 457,
+        "BeginOffset": 6646,
+        "EndOffset": 6650,
+        "Text": "5 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 458,
+    "BeginOffset": 6678,
+    "EndOffset": 6685,
+    "Score": 0.8617406487464905,
+    "Text": "aspirin",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": []
+  },
+  {
+    "Id": 459,
+    "BeginOffset": 6691,
+    "EndOffset": 6705,
+    "Score": 0.90631103515625,
+    "Text": "Hyperlipidemia",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.779019296169281
+      }
+    ]
+  },
+  {
+    "Id": 460,
+    "BeginOffset": 6731,
+    "EndOffset": 6742,
+    "Score": 0.8617406487464905,
+    "Text": "pravastatin",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": []
+  },
+  {
+    "Id": 462,
+    "BeginOffset": 6784,
+    "EndOffset": 6792,
+    "Score": 0.7950295805931091,
+    "Text": "ANDROGEL",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "STRENGTH",
+        "Id": 463,
+        "BeginOffset": 6793,
+        "EndOffset": 6795,
+        "Text": "1%",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "DOSAGE",
+        "Id": 464,
+        "BeginOffset": 6796,
+        "EndOffset": 6800,
+        "Text": "50MG",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.6603351831436157,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 466,
+        "BeginOffset": 6812,
+        "EndOffset": 6821,
+        "Text": "shoulders",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.5330596566200256,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "FREQUENCY",
+        "Id": 467,
+        "BeginOffset": 6822,
+        "EndOffset": 6845,
+        "Text": "every day as instructed",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 468,
+    "BeginOffset": 6846,
+    "EndOffset": 6853,
+    "Score": 0.8435389995574951,
+    "Text": "ASPIRIN",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "STRENGTH",
+        "Id": 469,
+        "BeginOffset": 6854,
+        "EndOffset": 6860,
+        "Text": "325 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.8031880259513855,
+        "RelationshipType": "DOSAGE",
+        "Id": 470,
+        "BeginOffset": 6862,
+        "EndOffset": 6865,
+        "Text": "one",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "FORM",
+        "Id": 471,
+        "BeginOffset": 6866,
+        "EndOffset": 6875,
+        "Text": "tablet(s)",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 472,
+        "BeginOffset": 6876,
+        "EndOffset": 6884,
+        "Text": "by mouth",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "FREQUENCY",
+        "Id": 474,
+        "BeginOffset": 6885,
+        "EndOffset": 6890,
+        "Text": "daily",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 475,
+    "BeginOffset": 6891,
+    "EndOffset": 6901,
+    "Score": 0.8617406487464905,
+    "Text": "FOLIC ACID",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.8031880259513855,
+        "RelationshipType": "STRENGTH",
+        "Id": 476,
+        "BeginOffset": 6902,
+        "EndOffset": 6905,
+        "Text": "1MG",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "DOSAGE",
+        "Id": 477,
+        "BeginOffset": 6907,
+        "EndOffset": 6913,
+        "Text": "One mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8921527862548828,
+        "RelationshipScore": 0.8813977241516113,
+        "RelationshipType": "FREQUENCY",
+        "Id": 478,
+        "BeginOffset": 6914,
+        "EndOffset": 6923,
+        "Text": "every day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 479,
+    "BeginOffset": 6924,
+    "EndOffset": 6937,
+    "Score": 0.821601390838623,
+    "Text": "FOSAMPRENAVIR",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "STRENGTH",
+        "Id": 480,
+        "BeginOffset": 6938,
+        "EndOffset": 6943,
+        "Text": "700MG",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "DOSAGE",
+        "Id": 481,
+        "BeginOffset": 6950,
+        "EndOffset": 6953,
+        "Text": "two",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "FORM",
+        "Id": 482,
+        "BeginOffset": 6954,
+        "EndOffset": 6959,
+        "Text": "pills",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.6603351831436157,
+        "RelationshipScore": 0.6795811653137207,
+        "RelationshipType": "FREQUENCY",
+        "Id": 483,
+        "BeginOffset": 6960,
+        "EndOffset": 6981,
+        "Text": "twice a day with food",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 484,
+    "BeginOffset": 6982,
+    "EndOffset": 6989,
+    "Score": 0.7613970637321472,
+    "Text": "KALETRA",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.6603351831436157,
+        "RelationshipScore": 0.6795811653137207,
+        "RelationshipType": "STRENGTH",
+        "Id": 485,
+        "BeginOffset": 6990,
+        "EndOffset": 7000,
+        "Text": "33.3-133.3",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.8031880259513855,
+        "RelationshipType": "DOSAGE",
+        "Id": 486,
+        "BeginOffset": 7002,
+        "EndOffset": 7003,
+        "Text": "4",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "FORM",
+        "Id": 487,
+        "BeginOffset": 7004,
+        "EndOffset": 7012,
+        "Text": "capsules",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "FREQUENCY",
+        "Id": 488,
+        "BeginOffset": 7013,
+        "EndOffset": 7034,
+        "Text": "twice a day with food",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 489,
+    "BeginOffset": 7035,
+    "EndOffset": 7045,
+    "Score": 0.8617406487464905,
+    "Text": "LISINOPRIL",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "STRENGTH",
+        "Id": 490,
+        "BeginOffset": 7046,
+        "EndOffset": 7049,
+        "Text": "5MG",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "DOSAGE",
+        "Id": 491,
+        "BeginOffset": 7051,
+        "EndOffset": 7055,
+        "Text": "5 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.90631103515625,
+        "RelationshipScore": 0.8970123529434204,
+        "RelationshipType": "FREQUENCY",
+        "Id": 492,
+        "BeginOffset": 7056,
+        "EndOffset": 7065,
+        "Text": "every day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 493,
+    "BeginOffset": 7066,
+    "EndOffset": 7076,
+    "Score": 0.8435389995574951,
+    "Text": "LORATADINE",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "STRENGTH",
+        "Id": 494,
+        "BeginOffset": 7077,
+        "EndOffset": 7082,
+        "Text": "10 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "DOSAGE",
+        "Id": 495,
+        "BeginOffset": 7084,
+        "EndOffset": 7085,
+        "Text": "1",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "FORM",
+        "Id": 496,
+        "BeginOffset": 7086,
+        "EndOffset": 7095,
+        "Text": "tablet(s)",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 497,
+        "BeginOffset": 7096,
+        "EndOffset": 7104,
+        "Text": "by mouth",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "FREQUENCY",
+        "Id": 499,
+        "BeginOffset": 7105,
+        "EndOffset": 7115,
+        "Text": "once a day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 500,
+    "BeginOffset": 7116,
+    "EndOffset": 7125,
+    "Score": 0.8617406487464905,
+    "Text": "LORAZEPAM",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "DOSAGE",
+        "Score": 0.5971075296401978,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "DOSAGE",
+        "Id": 501,
+        "BeginOffset": 7126,
+        "EndOffset": 7129,
+        "Text": "1MG",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.7172441482543945,
+        "RelationshipScore": 0.6795811653137207,
+        "RelationshipType": "FORM",
+        "Id": 503,
+        "BeginOffset": 7147,
+        "EndOffset": 7151,
+        "Text": "pill",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "FREQUENCY",
+        "Id": 504,
+        "BeginOffset": 7152,
+        "EndOffset": 7161,
+        "Text": "as needed",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 505,
+    "BeginOffset": 7166,
+    "EndOffset": 7174,
+    "Score": 0.8921527862548828,
+    "Text": "insomnia",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.5296252369880676
+      }
+    ]
+  },
+  {
+    "Id": 506,
+    "BeginOffset": 7175,
+    "EndOffset": 7194,
+    "Score": 0.877546489238739,
+    "Text": "METOPROLOL TARTRATE",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "STRENGTH",
+        "Id": 507,
+        "BeginOffset": 7195,
+        "EndOffset": 7199,
+        "Text": "50MG",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "DOSAGE",
+        "Id": 508,
+        "BeginOffset": 7201,
+        "EndOffset": 7206,
+        "Text": "50 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.90631103515625,
+        "RelationshipScore": 0.8970123529434204,
+        "RelationshipType": "FREQUENCY",
+        "Id": 509,
+        "BeginOffset": 7207,
+        "EndOffset": 7216,
+        "Text": "every day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 510,
+    "BeginOffset": 7217,
+    "EndOffset": 7224,
+    "Score": 0.7172441482543945,
+    "Text": "PATANOL",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "STRENGTH",
+        "Id": 511,
+        "BeginOffset": 7225,
+        "EndOffset": 7230,
+        "Text": "0.1 %",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7172441482543945,
+        "RelationshipScore": 0.6795811653137207,
+        "RelationshipType": "DOSAGE",
+        "Id": 512,
+        "BeginOffset": 7232,
+        "EndOffset": 7235,
+        "Text": "1-2",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.6795811653137207,
+        "RelationshipType": "FORM",
+        "Id": 513,
+        "BeginOffset": 7236,
+        "EndOffset": 7241,
+        "Text": "drops",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.5330596566200256,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 514,
+        "BeginOffset": 7245,
+        "EndOffset": 7253,
+        "Text": "each eye",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.877546489238739,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "FREQUENCY",
+        "Id": 516,
+        "BeginOffset": 7254,
+        "EndOffset": 7265,
+        "Text": "twice a day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 517,
+    "BeginOffset": 7266,
+    "EndOffset": 7284,
+    "Score": 0.8435389995574951,
+    "Text": "PRAVASTATIN SODIUM",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "STRENGTH",
+        "Id": 518,
+        "BeginOffset": 7285,
+        "EndOffset": 7289,
+        "Text": "20MG",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "DOSAGE",
+        "Id": 519,
+        "BeginOffset": 7296,
+        "EndOffset": 7299,
+        "Text": "one",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "FORM",
+        "Id": 520,
+        "BeginOffset": 7300,
+        "EndOffset": 7304,
+        "Text": "pill",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "FREQUENCY",
+        "Id": 521,
+        "BeginOffset": 7305,
+        "EndOffset": 7313,
+        "Text": "at night",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 522,
+    "BeginOffset": 7314,
+    "EndOffset": 7328,
+    "Score": 0.6603351831436157,
+    "Text": "RHINOCORT AQUA",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.6603351831436157,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "STRENGTH",
+        "Id": 523,
+        "BeginOffset": 7329,
+        "EndOffset": 7331,
+        "Text": "32",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 524,
+    "BeginOffset": 7314,
+    "EndOffset": 7331,
+    "Score": 0.5971075296401978,
+    "Text": "RHINOCORT AQUA 32",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "FORM",
+        "Score": 0.5971075296401978,
+        "RelationshipScore": 0.5692254304885864,
+        "RelationshipType": "FORM",
+        "Id": 526,
+        "BeginOffset": 7345,
+        "EndOffset": 7351,
+        "Text": "sprays",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.5971075296401978,
+        "RelationshipScore": 0.5692254304885864,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 527,
+        "BeginOffset": 7355,
+        "EndOffset": 7367,
+        "Text": "each nostril",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "FREQUENCY",
+        "Id": 529,
+        "BeginOffset": 7368,
+        "EndOffset": 7378,
+        "Text": "once a day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 530,
+    "BeginOffset": 7379,
+    "EndOffset": 7388,
+    "Score": 0.5971075296401978,
+    "Text": "TENOFOVIR",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "STRENGTH",
+        "Id": 531,
+        "BeginOffset": 7389,
+        "EndOffset": 7395,
+        "Text": "300 MG",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "DOSAGE",
+        "Id": 532,
+        "BeginOffset": 7402,
+        "EndOffset": 7405,
+        "Text": "one",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "FORM",
+        "Id": 533,
+        "BeginOffset": 7406,
+        "EndOffset": 7410,
+        "Text": "pill",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.7172441482543945,
+        "RelationshipScore": 0.6795811653137207,
+        "RelationshipType": "FREQUENCY",
+        "Id": 534,
+        "BeginOffset": 7411,
+        "EndOffset": 7426,
+        "Text": "a day with food",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 535,
+    "BeginOffset": 7427,
+    "EndOffset": 7433,
+    "Score": 0.7172441482543945,
+    "Text": "TRICOR",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "STRENGTH",
+        "Id": 536,
+        "BeginOffset": 7434,
+        "EndOffset": 7439,
+        "Text": "145MG",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.8031880259513855,
+        "RelationshipType": "DOSAGE",
+        "Id": 537,
+        "BeginOffset": 7441,
+        "EndOffset": 7444,
+        "Text": "One",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.6795811653137207,
+        "RelationshipType": "FORM",
+        "Id": 538,
+        "BeginOffset": 7445,
+        "EndOffset": 7451,
+        "Text": "tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 539,
+        "BeginOffset": 7452,
+        "EndOffset": 7460,
+        "Text": "by mouth",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "FREQUENCY",
+        "Id": 541,
+        "BeginOffset": 7461,
+        "EndOffset": 7470,
+        "Text": "every day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 542,
+    "BeginOffset": 7471,
+    "EndOffset": 7477,
+    "Score": 0.7613970637321472,
+    "Text": "ZANTAC",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "STRENGTH",
+        "Id": 543,
+        "BeginOffset": 7478,
+        "EndOffset": 7483,
+        "Text": "300MG",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "DOSAGE",
+        "Id": 544,
+        "BeginOffset": 7485,
+        "EndOffset": 7488,
+        "Text": "One",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.877546489238739,
+        "RelationshipScore": 0.8031880259513855,
+        "RelationshipType": "FORM",
+        "Id": 545,
+        "BeginOffset": 7489,
+        "EndOffset": 7495,
+        "Text": "tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "FREQUENCY",
+        "Id": 546,
+        "BeginOffset": 7496,
+        "EndOffset": 7506,
+        "Text": "at bedtime",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 548,
+    "BeginOffset": 7534,
+    "EndOffset": 7541,
+    "Score": 0.90631103515625,
+    "Text": "Aspirin",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "STRENGTH",
+        "Id": 549,
+        "BeginOffset": 7542,
+        "EndOffset": 7548,
+        "Text": "325 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "FORM",
+        "Id": 550,
+        "BeginOffset": 7549,
+        "EndOffset": 7555,
+        "Text": "Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "DOSAGE",
+        "Id": 551,
+        "BeginOffset": 7561,
+        "EndOffset": 7575,
+        "Text": "One (1) Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 552,
+        "BeginOffset": 7576,
+        "EndOffset": 7578,
+        "Text": "PO",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "FREQUENCY",
+        "Id": 553,
+        "BeginOffset": 7579,
+        "EndOffset": 7584,
+        "Text": "DAILY",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8921527862548828,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "FREQUENCY",
+        "Id": 554,
+        "BeginOffset": 7586,
+        "EndOffset": 7591,
+        "Text": "Daily",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 556,
+    "BeginOffset": 7629,
+    "EndOffset": 7642,
+    "Score": 0.8921527862548828,
+    "Text": "Fosamprenavir",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "STRENGTH",
+        "Id": 557,
+        "BeginOffset": 7643,
+        "EndOffset": 7649,
+        "Text": "700 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "FORM",
+        "Id": 558,
+        "BeginOffset": 7650,
+        "EndOffset": 7656,
+        "Text": "Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "DOSAGE",
+        "Id": 559,
+        "BeginOffset": 7662,
+        "EndOffset": 7676,
+        "Text": "Two (2) Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 560,
+        "BeginOffset": 7677,
+        "EndOffset": 7679,
+        "Text": "PO",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.877546489238739,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "FREQUENCY",
+        "Id": 561,
+        "BeginOffset": 7680,
+        "EndOffset": 7684,
+        "Text": "Q12H",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "FREQUENCY",
+        "Id": 562,
+        "BeginOffset": 7686,
+        "EndOffset": 7700,
+        "Text": "every 12 hours",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 564,
+    "BeginOffset": 7739,
+    "EndOffset": 7758,
+    "Score": 0.90631103515625,
+    "Text": "Lopinavir-Ritonavir",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "STRENGTH",
+        "Id": 565,
+        "BeginOffset": 7759,
+        "EndOffset": 7772,
+        "Text": "133.3-33.3 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "FORM",
+        "Id": 566,
+        "BeginOffset": 7773,
+        "EndOffset": 7780,
+        "Text": "Capsule",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "DOSAGE",
+        "Id": 567,
+        "BeginOffset": 7786,
+        "EndOffset": 7798,
+        "Text": "Four (4) Cap",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 568,
+        "BeginOffset": 7799,
+        "EndOffset": 7801,
+        "Text": "PO",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "FREQUENCY",
+        "Id": 569,
+        "BeginOffset": 7802,
+        "EndOffset": 7805,
+        "Text": "BID",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "FREQUENCY",
+        "Id": 570,
+        "BeginOffset": 7807,
+        "EndOffset": 7820,
+        "Text": "2 times a day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 572,
+    "BeginOffset": 7856,
+    "EndOffset": 7885,
+    "Score": 0.8435389995574951,
+    "Text": "Tenofovir Disoproxil Fumarate",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "STRENGTH",
+        "Id": 573,
+        "BeginOffset": 7886,
+        "EndOffset": 7892,
+        "Text": "300 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "FORM",
+        "Id": 574,
+        "BeginOffset": 7893,
+        "EndOffset": 7899,
+        "Text": "Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "DOSAGE",
+        "Id": 575,
+        "BeginOffset": 7905,
+        "EndOffset": 7919,
+        "Text": "One (1)\nTablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 576,
+        "BeginOffset": 7920,
+        "EndOffset": 7922,
+        "Text": "PO",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8031880259513855,
+        "RelationshipType": "FREQUENCY",
+        "Id": 577,
+        "BeginOffset": 7923,
+        "EndOffset": 7928,
+        "Text": "DAILY",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.877546489238739,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "FREQUENCY",
+        "Id": 578,
+        "BeginOffset": 7930,
+        "EndOffset": 7935,
+        "Text": "Daily",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 580,
+    "BeginOffset": 7973,
+    "EndOffset": 7985,
+    "Score": 0.9201511740684509,
+    "Text": "Levofloxacin",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.877546489238739,
+        "RelationshipScore": 0.8813977241516113,
+        "RelationshipType": "STRENGTH",
+        "Id": 581,
+        "BeginOffset": 7986,
+        "EndOffset": 7992,
+        "Text": "500 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "FORM",
+        "Id": 582,
+        "BeginOffset": 7993,
+        "EndOffset": 7999,
+        "Text": "Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "DOSAGE",
+        "Id": 583,
+        "BeginOffset": 8005,
+        "EndOffset": 8019,
+        "Text": "One (1) Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 584,
+        "BeginOffset": 8020,
+        "EndOffset": 8022,
+        "Text": "PO",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "FREQUENCY",
+        "Id": 585,
+        "BeginOffset": 8023,
+        "EndOffset": 8027,
+        "Text": "Q24H",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.6795811653137207,
+        "RelationshipType": "FREQUENCY",
+        "Id": 586,
+        "BeginOffset": 8029,
+        "EndOffset": 8043,
+        "Text": "every\n24 hours",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DURATION",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "DURATION",
+        "Id": 587,
+        "BeginOffset": 8049,
+        "EndOffset": 8055,
+        "Text": "3 days",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 589,
+    "BeginOffset": 8091,
+    "EndOffset": 8114,
+    "Score": 0.877546489238739,
+    "Text": "Oxycodone-Acetaminophen",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "STRENGTH",
+        "Id": 590,
+        "BeginOffset": 8115,
+        "EndOffset": 8123,
+        "Text": "5-325 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "FORM",
+        "Id": 591,
+        "BeginOffset": 8124,
+        "EndOffset": 8130,
+        "Text": "Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "DOSAGE",
+        "Id": 592,
+        "BeginOffset": 8136,
+        "EndOffset": 8147,
+        "Text": "1-2 Tablets",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 593,
+        "BeginOffset": 8148,
+        "EndOffset": 8150,
+        "Text": "PO",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "FREQUENCY",
+        "Id": 594,
+        "BeginOffset": 8151,
+        "EndOffset": 8187,
+        "Text": "Q4-6H (every 4 to 6 hours) as needed",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DURATION",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "DURATION",
+        "Id": 596,
+        "BeginOffset": 8205,
+        "EndOffset": 8211,
+        "Text": "3 days",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 595,
+    "BeginOffset": 8192,
+    "EndOffset": 8200,
+    "Score": 0.9584784507751465,
+    "Text": "headache",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 598,
+    "BeginOffset": 8248,
+    "EndOffset": 8259,
+    "Score": 0.90631103515625,
+    "Text": "Pravastatin",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "STRENGTH",
+        "Id": 599,
+        "BeginOffset": 8260,
+        "EndOffset": 8265,
+        "Text": "20 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "FORM",
+        "Id": 600,
+        "BeginOffset": 8266,
+        "EndOffset": 8272,
+        "Text": "Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.8031880259513855,
+        "RelationshipType": "DOSAGE",
+        "Id": 601,
+        "BeginOffset": 8278,
+        "EndOffset": 8292,
+        "Text": "One (1) Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 602,
+        "BeginOffset": 8293,
+        "EndOffset": 8295,
+        "Text": "PO",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8921527862548828,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "FREQUENCY",
+        "Id": 603,
+        "BeginOffset": 8296,
+        "EndOffset": 8306,
+        "Text": "once a day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 605,
+    "BeginOffset": 8343,
+    "EndOffset": 8350,
+    "Score": 0.5330596566200256,
+    "Text": "Patanol",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "STRENGTH",
+        "Id": 606,
+        "BeginOffset": 8351,
+        "EndOffset": 8356,
+        "Text": "0.1 %",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.8031880259513855,
+        "RelationshipType": "FORM",
+        "Id": 607,
+        "BeginOffset": 8357,
+        "EndOffset": 8362,
+        "Text": "Drops",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7172441482543945,
+        "RelationshipScore": 0.7223333120346069,
+        "RelationshipType": "DOSAGE",
+        "Id": 608,
+        "BeginOffset": 8368,
+        "EndOffset": 8377,
+        "Text": "1-2 drops",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7552722692489624,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 609,
+        "BeginOffset": 8378,
+        "EndOffset": 8388,
+        "Text": "Ophthalmic",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "FREQUENCY",
+        "Id": 610,
+        "BeginOffset": 8390,
+        "EndOffset": 8401,
+        "Text": "twice a day",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.6603351831436157,
+        "RelationshipScore": 0.6270833611488342,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 611,
+        "BeginOffset": 8416,
+        "EndOffset": 8424,
+        "Text": "each eye",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 614,
+    "BeginOffset": 8474,
+    "EndOffset": 8482,
+    "Score": 0.821601390838623,
+    "Text": "Atenolol",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "STRENGTH",
+        "Id": 615,
+        "BeginOffset": 8483,
+        "EndOffset": 8488,
+        "Text": "25 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "FORM",
+        "Id": 616,
+        "BeginOffset": 8489,
+        "EndOffset": 8495,
+        "Text": "Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.8031880259513855,
+        "RelationshipType": "DOSAGE",
+        "Id": 617,
+        "BeginOffset": 8501,
+        "EndOffset": 8515,
+        "Text": "One (1) Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 618,
+        "BeginOffset": 8516,
+        "EndOffset": 8518,
+        "Text": "PO",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.90631103515625,
+        "RelationshipScore": 0.8813977241516113,
+        "RelationshipType": "FREQUENCY",
+        "Id": 619,
+        "BeginOffset": 8519,
+        "EndOffset": 8529,
+        "Text": "once a day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 621,
+    "BeginOffset": 8567,
+    "EndOffset": 8575,
+    "Score": 0.7172441482543945,
+    "Text": "AndroGel",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.8031880259513855,
+        "RelationshipType": "STRENGTH",
+        "Id": 622,
+        "BeginOffset": 8576,
+        "EndOffset": 8579,
+        "Text": "1 %",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "STRENGTH",
+        "Score": 0.5330596566200256,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "STRENGTH",
+        "Id": 623,
+        "BeginOffset": 8581,
+        "EndOffset": 8586,
+        "Text": "50 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.6603351831436157,
+        "RelationshipScore": 0.6795811653137207,
+        "RelationshipType": "FORM",
+        "Id": 624,
+        "BeginOffset": 8588,
+        "EndOffset": 8601,
+        "Text": "Gel in Packet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7172441482543945,
+        "RelationshipScore": 0.6795811653137207,
+        "RelationshipType": "DOSAGE",
+        "Id": 625,
+        "BeginOffset": 8607,
+        "EndOffset": 8621,
+        "Text": "One (1) packet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.7613970637321472,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 626,
+        "BeginOffset": 8622,
+        "EndOffset": 8633,
+        "Text": "Transdermal",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8921527862548828,
+        "RelationshipScore": 0.8813977241516113,
+        "RelationshipType": "FREQUENCY",
+        "Id": 627,
+        "BeginOffset": 8634,
+        "EndOffset": 8644,
+        "Text": "once a day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 629,
+    "BeginOffset": 8680,
+    "EndOffset": 8690,
+    "Score": 0.8921527862548828,
+    "Text": "Folic Acid",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8386837244033813,
+        "RelationshipType": "STRENGTH",
+        "Id": 630,
+        "BeginOffset": 8691,
+        "EndOffset": 8695,
+        "Text": "1 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "FORM",
+        "Id": 631,
+        "BeginOffset": 8696,
+        "EndOffset": 8702,
+        "Text": "Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "DOSAGE",
+        "Id": 632,
+        "BeginOffset": 8708,
+        "EndOffset": 8722,
+        "Text": "One (1) Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 633,
+        "BeginOffset": 8723,
+        "EndOffset": 8725,
+        "Text": "PO",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.90631103515625,
+        "RelationshipScore": 0.8970123529434204,
+        "RelationshipType": "FREQUENCY",
+        "Id": 634,
+        "BeginOffset": 8726,
+        "EndOffset": 8736,
+        "Text": "once a day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 636,
+    "BeginOffset": 8774,
+    "EndOffset": 8784,
+    "Score": 0.90631103515625,
+    "Text": "Loratadine",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "STRENGTH",
+        "Id": 637,
+        "BeginOffset": 8785,
+        "EndOffset": 8790,
+        "Text": "10 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.90631103515625,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "FORM",
+        "Id": 638,
+        "BeginOffset": 8791,
+        "EndOffset": 8797,
+        "Text": "Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.7950295805931091,
+        "RelationshipScore": 0.7814922332763672,
+        "RelationshipType": "DOSAGE",
+        "Id": 639,
+        "BeginOffset": 8803,
+        "EndOffset": 8817,
+        "Text": "One (1) Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 640,
+        "BeginOffset": 8818,
+        "EndOffset": 8820,
+        "Text": "PO",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.90631103515625,
+        "RelationshipScore": 0.8813977241516113,
+        "RelationshipType": "FREQUENCY",
+        "Id": 641,
+        "BeginOffset": 8821,
+        "EndOffset": 8831,
+        "Text": "once a day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 643,
+    "BeginOffset": 8869,
+    "EndOffset": 8875,
+    "Score": 0.7950295805931091,
+    "Text": "Tricor",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "STRENGTH",
+        "Id": 644,
+        "BeginOffset": 8876,
+        "EndOffset": 8882,
+        "Text": "145 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "FORM",
+        "Id": 645,
+        "BeginOffset": 8883,
+        "EndOffset": 8889,
+        "Text": "Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "DOSAGE",
+        "Id": 646,
+        "BeginOffset": 8895,
+        "EndOffset": 8909,
+        "Text": "One (1) Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 647,
+        "BeginOffset": 8910,
+        "EndOffset": 8912,
+        "Text": "PO",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.90631103515625,
+        "RelationshipScore": 0.8970123529434204,
+        "RelationshipType": "FREQUENCY",
+        "Id": 648,
+        "BeginOffset": 8913,
+        "EndOffset": 8923,
+        "Text": "once a day",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 650,
+    "BeginOffset": 8961,
+    "EndOffset": 8970,
+    "Score": 0.7172441482543945,
+    "Text": "Compazine",
+    "Category": "MEDICATION",
+    "Type": "BRAND_NAME",
+    "Traits": [],
+    "Attributes": [
+      {
+        "Type": "STRENGTH",
+        "Score": 0.8435389995574951,
+        "RelationshipScore": 0.8534350991249084,
+        "RelationshipType": "STRENGTH",
+        "Id": 651,
+        "BeginOffset": 8971,
+        "EndOffset": 8976,
+        "Text": "10 mg",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FORM",
+        "Score": 0.877546489238739,
+        "RelationshipScore": 0.8813977241516113,
+        "RelationshipType": "FORM",
+        "Id": 652,
+        "BeginOffset": 8977,
+        "EndOffset": 8983,
+        "Text": "Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "DOSAGE",
+        "Score": 0.821601390838623,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "DOSAGE",
+        "Id": 653,
+        "BeginOffset": 8989,
+        "EndOffset": 9003,
+        "Text": "One (1) Tablet",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "ROUTE_OR_MODE",
+        "Score": 0.877546489238739,
+        "RelationshipScore": 0.8970123529434204,
+        "RelationshipType": "ROUTE_OR_MODE",
+        "Id": 654,
+        "BeginOffset": 9004,
+        "EndOffset": 9006,
+        "Text": "PO",
+        "Category": "MEDICATION",
+        "Traits": []
+      },
+      {
+        "Type": "FREQUENCY",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.6795811653137207,
+        "RelationshipType": "FREQUENCY",
+        "Id": 655,
+        "BeginOffset": 9007,
+        "EndOffset": 9028,
+        "Text": "every eight\n(8) hours",
+        "Category": "MEDICATION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 657,
+    "BeginOffset": 9043,
+    "EndOffset": 9049,
+    "Score": 0.9584784507751465,
+    "Text": "nausea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 660,
+    "BeginOffset": 9169,
+    "EndOffset": 9173,
+    "Score": 0.9350614547729492,
+    "Text": "SIRS",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.9013108015060425
+      }
+    ]
+  },
+  {
+    "Id": 661,
+    "BeginOffset": 9179,
+    "EndOffset": 9202,
+    "Score": 0.8617406487464905,
+    "Text": "amoxicillin anaphylaxis",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "LOW_CONFIDENCE",
+        "Score": 0.5752319693565369
+      },
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.6248409748077393
+      }
+    ]
+  },
+  {
+    "Id": 662,
+    "BeginOffset": 9227,
+    "EndOffset": 9230,
+    "Score": 0.9350614547729492,
+    "Text": "HIV",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.8787732124328613
+      }
+    ]
+  },
+  {
+    "Id": 664,
+    "BeginOffset": 9234,
+    "EndOffset": 9257,
+    "Score": 0.9584784507751465,
+    "Text": "Coronary Artery Disease",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.9214484095573425
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.877546489238739,
+        "RelationshipScore": 0.8672217726707458,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 663,
+        "BeginOffset": 9234,
+        "EndOffset": 9249,
+        "Text": "Coronary Artery",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 665,
+    "BeginOffset": 9261,
+    "EndOffset": 9273,
+    "Score": 0.9584784507751465,
+    "Text": "Hypertension",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.9596198797225952
+      }
+    ]
+  },
+  {
+    "Id": 666,
+    "BeginOffset": 9277,
+    "EndOffset": 9297,
+    "Score": 0.9201511740684509,
+    "Text": "Hypercholesterolemia",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.8530592322349548
+      }
+    ]
+  },
+  {
+    "Id": 667,
+    "BeginOffset": 9321,
+    "EndOffset": 9327,
+    "Score": 0.7613970637321472,
+    "Text": "Stable",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.779019296169281
+      }
+    ]
+  },
+  {
+    "Id": 673,
+    "BeginOffset": 9549,
+    "EndOffset": 9557,
+    "Score": 0.821601390838623,
+    "Text": "headache",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "HYPOTHETICAL",
+        "Score": 0.5752319693565369
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.8787732124328613
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "QUALITY",
+        "Score": 0.5330596566200256,
+        "RelationshipScore": 0.5068173408508301,
+        "RelationshipType": "QUALITY",
+        "Id": 674,
+        "BeginOffset": 9563,
+        "EndOffset": 9577,
+        "Text": "becoming worse",
+        "Category": "MEDICAL_CONDITION",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 675,
+    "BeginOffset": 9623,
+    "EndOffset": 9629,
+    "Score": 0.8921527862548828,
+    "Text": "fevers",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "HYPOTHETICAL",
+        "Score": 0.779019296169281
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9405226111412048
+      }
+    ]
+  },
+  {
+    "Id": 676,
+    "BeginOffset": 9631,
+    "EndOffset": 9637,
+    "Score": 0.9584784507751465,
+    "Text": "chills",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "HYPOTHETICAL",
+        "Score": 0.9596198797225952
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 677,
+    "BeginOffset": 9639,
+    "EndOffset": 9645,
+    "Score": 0.9584784507751465,
+    "Text": "nausea",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "HYPOTHETICAL",
+        "Score": 0.9596198797225952
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 678,
+    "BeginOffset": 9647,
+    "EndOffset": 9655,
+    "Score": 0.9584784507751465,
+    "Text": "vomiting",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "HYPOTHETICAL",
+        "Score": 0.9596198797225952
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 679,
+    "BeginOffset": 9657,
+    "EndOffset": 9676,
+    "Score": 0.9584784507751465,
+    "Text": "shortness of breath",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "HYPOTHETICAL",
+        "Score": 0.9405226111412048
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 680,
+    "BeginOffset": 9678,
+    "EndOffset": 9690,
+    "Score": 0.9584784507751465,
+    "Text": "palpitations",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "HYPOTHETICAL",
+        "Score": 0.9214484095573425
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ]
+  },
+  {
+    "Id": 682,
+    "BeginOffset": 9692,
+    "EndOffset": 9707,
+    "Score": 0.9584784507751465,
+    "Text": "throat\nswelling",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "HYPOTHETICAL",
+        "Score": 0.9405226111412048
+      },
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.9817302823066711
+      }
+    ],
+    "Attributes": [
+      {
+        "Type": "SYSTEM_ORGAN_SITE",
+        "Score": 0.8617406487464905,
+        "RelationshipScore": 0.8219892978668213,
+        "RelationshipType": "SYSTEM_ORGAN_SITE",
+        "Id": 681,
+        "BeginOffset": 9692,
+        "EndOffset": 9698,
+        "Text": "throat",
+        "Category": "ANATOMY",
+        "Traits": []
+      }
+    ]
+  },
+  {
+    "Id": 688,
+    "BeginOffset": 10154,
+    "EndOffset": 10162,
+    "Score": 0.6603351831436157,
+    "Text": "atenolol",
+    "Category": "MEDICATION",
+    "Type": "GENERIC_NAME",
+    "Traits": []
+  },
+  {
+    "Id": 689,
+    "BeginOffset": 10172,
+    "EndOffset": 10186,
+    "Score": 0.90631103515625,
+    "Text": "blood pressure",
+    "Category": "MEDICAL_CONDITION",
+    "Type": "DX_NAME",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.6248409748077393
+      }
+    ]
+  },
+  {
+    "Type": "DOSAGE",
+    "Score": 0.821601390838623,
+    "RelationshipScore": 0.7814922332763672,
+    "RelationshipType": "DOSAGE",
+    "Id": 70,
+    "BeginOffset": 1092,
+    "EndOffset": 1096,
+    "Text": "2 gm",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "RATE",
+    "Score": 0.6603351831436157,
+    "RelationshipScore": 0.6270833611488342,
+    "RelationshipType": "RATE",
+    "Id": 94,
+    "BeginOffset": 1444,
+    "EndOffset": 1459,
+    "Text": "0.05 mcg/kg/min",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "ROUTE_OR_MODE",
+    "Score": 0.7950295805931091,
+    "RelationshipScore": 0.7814922332763672,
+    "RelationshipType": "ROUTE_OR_MODE",
+    "Id": 107,
+    "BeginOffset": 1668,
+    "EndOffset": 1670,
+    "Text": "IV",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "DX_NAME",
+    "Score": 0.8617406487464905,
+    "RelationshipScore": 0.6270833611488342,
+    "RelationshipType": "OVERLAP",
+    "Id": 110,
+    "BeginOffset": 1702,
+    "EndOffset": 1710,
+    "Text": "afebrile",
+    "Category": "MEDICAL_CONDITION",
+    "Traits": [
+      {
+        "Name": "SIGN",
+        "Score": 0.8203471899032593
+      }
+    ]
+  },
+  {
+    "Type": "ROUTE_OR_MODE",
+    "Score": 0.7950295805931091,
+    "RelationshipScore": 0.8031880259513855,
+    "RelationshipType": "ROUTE_OR_MODE",
+    "Id": 114,
+    "BeginOffset": 1733,
+    "EndOffset": 1735,
+    "Text": "po",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "DX_NAME",
+    "Score": 0.8617406487464905,
+    "RelationshipScore": 0.6270833611488342,
+    "RelationshipType": "OVERLAP",
+    "Id": 136,
+    "BeginOffset": 2084,
+    "EndOffset": 2099,
+    "Text": "ST elevation MI",
+    "Category": "MEDICAL_CONDITION",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.7299559712409973
+      }
+    ]
+  },
+  {
+    "Type": "DX_NAME",
+    "Score": 0.8617406487464905,
+    "RelationshipScore": 0.6270833611488342,
+    "RelationshipType": "OVERLAP",
+    "Id": 136,
+    "BeginOffset": 2084,
+    "EndOffset": 2099,
+    "Text": "ST elevation MI",
+    "Category": "MEDICAL_CONDITION",
+    "Traits": [
+      {
+        "Name": "DIAGNOSIS",
+        "Score": 0.7299559712409973
+      }
+    ]
+  },
+  {
+    "Type": "FREQUENCY",
+    "Score": 0.8921527862548828,
+    "RelationshipScore": 0.8219892978668213,
+    "RelationshipType": "FREQUENCY",
+    "Id": 226,
+    "BeginOffset": 3541,
+    "EndOffset": 3553,
+    "Text": "occasionally",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "ROUTE_OR_MODE",
+    "Score": 0.821601390838623,
+    "RelationshipScore": 0.8219892978668213,
+    "RelationshipType": "ROUTE_OR_MODE",
+    "Id": 390,
+    "BeginOffset": 5008,
+    "EndOffset": 5010,
+    "Text": "IV",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "DX_NAME",
+    "Score": 0.5971075296401978,
+    "RelationshipScore": 0.6270833611488342,
+    "RelationshipType": "OVERLAP",
+    "Id": 414,
+    "BeginOffset": 5519,
+    "EndOffset": 5551,
+    "Text": "anaphylactic exposure to\nbactrim",
+    "Category": "MEDICAL_CONDITION",
+    "Traits": [
+      {
+        "Name": "SYMPTOM",
+        "Score": 0.5752319693565369
+      }
+    ]
+  },
+  {
+    "Type": "DURATION",
+    "Score": 0.7613970637321472,
+    "RelationshipScore": 0.6795811653137207,
+    "RelationshipType": "DURATION",
+    "Id": 423,
+    "BeginOffset": 5743,
+    "EndOffset": 5752,
+    "Text": "seven day",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "GENERIC_NAME",
+    "Score": 0.8435389995574951,
+    "RelationshipScore": 0.6270833611488342,
+    "RelationshipType": "OVERLAP",
+    "Id": 422,
+    "BeginOffset": 5691,
+    "EndOffset": 5703,
+    "Text": "levofloxacin",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "FREQUENCY",
+    "Score": 0.821601390838623,
+    "RelationshipScore": 0.7814922332763672,
+    "RelationshipType": "FREQUENCY",
+    "Id": 437,
+    "BeginOffset": 6096,
+    "EndOffset": 6105,
+    "Text": "as needed",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "DOSAGE",
+    "Score": 0.8435389995574951,
+    "RelationshipScore": 0.8386837244033813,
+    "RelationshipType": "DOSAGE",
+    "Id": 447,
+    "BeginOffset": 6409,
+    "EndOffset": 6414,
+    "Text": "25 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "DOSAGE",
+    "Score": 0.8435389995574951,
+    "RelationshipScore": 0.8386837244033813,
+    "RelationshipType": "DOSAGE",
+    "Id": 455,
+    "BeginOffset": 6625,
+    "EndOffset": 6630,
+    "Text": "50 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "DOSAGE",
+    "Score": 0.8617406487464905,
+    "RelationshipScore": 0.8534350991249084,
+    "RelationshipType": "DOSAGE",
+    "Id": 457,
+    "BeginOffset": 6646,
+    "EndOffset": 6650,
+    "Text": "5 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.821601390838623,
+    "RelationshipScore": 0.8219892978668213,
+    "RelationshipType": "STRENGTH",
+    "Id": 463,
+    "BeginOffset": 6793,
+    "EndOffset": 6795,
+    "Text": "1%",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.7613970637321472,
+    "RelationshipScore": 0.7552722692489624,
+    "RelationshipType": "STRENGTH",
+    "Id": 469,
+    "BeginOffset": 6854,
+    "EndOffset": 6860,
+    "Text": "325 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.7950295805931091,
+    "RelationshipScore": 0.8031880259513855,
+    "RelationshipType": "STRENGTH",
+    "Id": 476,
+    "BeginOffset": 6902,
+    "EndOffset": 6905,
+    "Text": "1MG",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.821601390838623,
+    "RelationshipScore": 0.8219892978668213,
+    "RelationshipType": "STRENGTH",
+    "Id": 480,
+    "BeginOffset": 6938,
+    "EndOffset": 6943,
+    "Text": "700MG",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.6603351831436157,
+    "RelationshipScore": 0.6795811653137207,
+    "RelationshipType": "STRENGTH",
+    "Id": 485,
+    "BeginOffset": 6990,
+    "EndOffset": 7000,
+    "Text": "33.3-133.3",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.7613970637321472,
+    "RelationshipScore": 0.7552722692489624,
+    "RelationshipType": "STRENGTH",
+    "Id": 490,
+    "BeginOffset": 7046,
+    "EndOffset": 7049,
+    "Text": "5MG",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.821601390838623,
+    "RelationshipScore": 0.8386837244033813,
+    "RelationshipType": "STRENGTH",
+    "Id": 494,
+    "BeginOffset": 7077,
+    "EndOffset": 7082,
+    "Text": "10 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "DOSAGE",
+    "Score": 0.5971075296401978,
+    "RelationshipScore": 0.6270833611488342,
+    "RelationshipType": "DOSAGE",
+    "Id": 501,
+    "BeginOffset": 7126,
+    "EndOffset": 7129,
+    "Text": "1MG",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "GENERIC_NAME",
+    "Score": 0.8617406487464905,
+    "RelationshipScore": 0.5692254304885864,
+    "RelationshipType": "OVERLAP",
+    "Id": 500,
+    "BeginOffset": 7116,
+    "EndOffset": 7125,
+    "Text": "LORAZEPAM",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.821601390838623,
+    "RelationshipScore": 0.8219892978668213,
+    "RelationshipType": "STRENGTH",
+    "Id": 507,
+    "BeginOffset": 7195,
+    "EndOffset": 7199,
+    "Text": "50MG",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.8435389995574951,
+    "RelationshipScore": 0.8534350991249084,
+    "RelationshipType": "STRENGTH",
+    "Id": 511,
+    "BeginOffset": 7225,
+    "EndOffset": 7230,
+    "Text": "0.1 %",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.8435389995574951,
+    "RelationshipScore": 0.8386837244033813,
+    "RelationshipType": "STRENGTH",
+    "Id": 518,
+    "BeginOffset": 7285,
+    "EndOffset": 7289,
+    "Text": "20MG",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.6603351831436157,
+    "RelationshipScore": 0.6270833611488342,
+    "RelationshipType": "STRENGTH",
+    "Id": 523,
+    "BeginOffset": 7329,
+    "EndOffset": 7331,
+    "Text": "32",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "FORM",
+    "Score": 0.5971075296401978,
+    "RelationshipScore": 0.5692254304885864,
+    "RelationshipType": "FORM",
+    "Id": 526,
+    "BeginOffset": 7345,
+    "EndOffset": 7351,
+    "Text": "sprays",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "BRAND_NAME",
+    "Score": 0.5971075296401978,
+    "RelationshipScore": 0.5692254304885864,
+    "RelationshipType": "OVERLAP",
+    "Id": 524,
+    "BeginOffset": 7314,
+    "EndOffset": 7331,
+    "Text": "RHINOCORT AQUA 32",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.8435389995574951,
+    "RelationshipScore": 0.8386837244033813,
+    "RelationshipType": "STRENGTH",
+    "Id": 531,
+    "BeginOffset": 7389,
+    "EndOffset": 7395,
+    "Text": "300 MG",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.8435389995574951,
+    "RelationshipScore": 0.8386837244033813,
+    "RelationshipType": "STRENGTH",
+    "Id": 536,
+    "BeginOffset": 7434,
+    "EndOffset": 7439,
+    "Text": "145MG",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.8617406487464905,
+    "RelationshipScore": 0.8534350991249084,
+    "RelationshipType": "STRENGTH",
+    "Id": 543,
+    "BeginOffset": 7478,
+    "EndOffset": 7483,
+    "Text": "300MG",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.8617406487464905,
+    "RelationshipScore": 0.8672217726707458,
+    "RelationshipType": "STRENGTH",
+    "Id": 549,
+    "BeginOffset": 7542,
+    "EndOffset": 7548,
+    "Text": "325 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.8435389995574951,
+    "RelationshipScore": 0.8386837244033813,
+    "RelationshipType": "STRENGTH",
+    "Id": 557,
+    "BeginOffset": 7643,
+    "EndOffset": 7649,
+    "Text": "700 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.821601390838623,
+    "RelationshipScore": 0.8386837244033813,
+    "RelationshipType": "STRENGTH",
+    "Id": 565,
+    "BeginOffset": 7759,
+    "EndOffset": 7772,
+    "Text": "133.3-33.3 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.8435389995574951,
+    "RelationshipScore": 0.8386837244033813,
+    "RelationshipType": "STRENGTH",
+    "Id": 573,
+    "BeginOffset": 7886,
+    "EndOffset": 7892,
+    "Text": "300 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.877546489238739,
+    "RelationshipScore": 0.8813977241516113,
+    "RelationshipType": "STRENGTH",
+    "Id": 581,
+    "BeginOffset": 7986,
+    "EndOffset": 7992,
+    "Text": "500 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.821601390838623,
+    "RelationshipScore": 0.8219892978668213,
+    "RelationshipType": "STRENGTH",
+    "Id": 590,
+    "BeginOffset": 8115,
+    "EndOffset": 8123,
+    "Text": "5-325 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.8617406487464905,
+    "RelationshipScore": 0.8672217726707458,
+    "RelationshipType": "STRENGTH",
+    "Id": 599,
+    "BeginOffset": 8260,
+    "EndOffset": 8265,
+    "Text": "20 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.8435389995574951,
+    "RelationshipScore": 0.8534350991249084,
+    "RelationshipType": "STRENGTH",
+    "Id": 606,
+    "BeginOffset": 8351,
+    "EndOffset": 8356,
+    "Text": "0.1 %",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.821601390838623,
+    "RelationshipScore": 0.8386837244033813,
+    "RelationshipType": "STRENGTH",
+    "Id": 615,
+    "BeginOffset": 8483,
+    "EndOffset": 8488,
+    "Text": "25 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.7950295805931091,
+    "RelationshipScore": 0.8031880259513855,
+    "RelationshipType": "STRENGTH",
+    "Id": 622,
+    "BeginOffset": 8576,
+    "EndOffset": 8579,
+    "Text": "1 %",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.821601390838623,
+    "RelationshipScore": 0.8386837244033813,
+    "RelationshipType": "STRENGTH",
+    "Id": 630,
+    "BeginOffset": 8691,
+    "EndOffset": 8695,
+    "Text": "1 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.8617406487464905,
+    "RelationshipScore": 0.8534350991249084,
+    "RelationshipType": "STRENGTH",
+    "Id": 637,
+    "BeginOffset": 8785,
+    "EndOffset": 8790,
+    "Text": "10 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.8435389995574951,
+    "RelationshipScore": 0.8534350991249084,
+    "RelationshipType": "STRENGTH",
+    "Id": 644,
+    "BeginOffset": 8876,
+    "EndOffset": 8882,
+    "Text": "145 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  },
+  {
+    "Type": "STRENGTH",
+    "Score": 0.8435389995574951,
+    "RelationshipScore": 0.8534350991249084,
+    "RelationshipType": "STRENGTH",
+    "Id": 651,
+    "BeginOffset": 8971,
+    "EndOffset": 8976,
+    "Text": "10 mg",
+    "Category": "MEDICATION",
+    "Traits": []
+  }
+]

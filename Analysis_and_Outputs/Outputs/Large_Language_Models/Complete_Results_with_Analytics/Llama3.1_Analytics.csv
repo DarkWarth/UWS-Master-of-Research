@@ -1,0 +1,25 @@
+Run,Category,Evaluation Type,Mean,Variance
+Llama3.1,All,Recall,0.44,0.58
+Llama3.1,All,Precision,63.40,45.00
+Llama3.1,All,F1 Score,0.61,0.61
+Llama3.1,drug,Recall,0.76,1.04
+Llama3.1,drug,Precision,64.52,43.71
+Llama3.1,drug,F1 Score,1.04,1.13
+Llama3.1,route,Recall,0.55,0.82
+Llama3.1,route,Precision,75.44,37.88
+Llama3.1,route,F1 Score,0.66,0.76
+Llama3.1,strength,Recall,0.31,0.30
+Llama3.1,strength,Precision,62.84,45.66
+Llama3.1,strength,F1 Score,0.47,0.30
+Llama3.1,dosage,Recall,0.05,0.11
+Llama3.1,dosage,Precision,0.06,0.12
+Llama3.1,dosage,F1 Score,0.06,0.11
+Llama3.1,reason,Recall,0.02,0.04
+Llama3.1,reason,Precision,0.08,0.16
+Llama3.1,reason,F1 Score,0.03,0.06
+Llama3.1,form,Recall,0.45,0.55
+Llama3.1,form,Precision,63.50,44.91
+Llama3.1,form,F1 Score,0.61,0.54
+Llama3.1,frequency,Recall,0.31,0.38
+Llama3.1,frequency,Precision,62.03,46.56
+Llama3.1,frequency,F1 Score,0.43,0.38

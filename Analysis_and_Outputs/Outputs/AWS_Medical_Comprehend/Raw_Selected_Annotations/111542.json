@@ -1,0 +1,947 @@
+[
+  {
+    "id": 3,
+    "tag": "GENERIC_NAME",
+    "text": "Cefepime",
+    "start_offset": 274,
+    "end_offset": 282
+  },
+  {
+    "id": 6,
+    "tag": "GENERIC_NAME",
+    "text": "Folic Acid",
+    "start_offset": 392,
+    "end_offset": 402
+  },
+  {
+    "id": 7,
+    "tag": "GENERIC_NAME",
+    "text": "Docusate Sodium",
+    "start_offset": 488,
+    "end_offset": 503
+  },
+  {
+    "id": 8,
+    "tag": "GENERIC_NAME",
+    "text": "Bisacodyl",
+    "start_offset": 600,
+    "end_offset": 609
+  },
+  {
+    "id": 9,
+    "tag": "GENERIC_NAME",
+    "text": "Pantoprazole",
+    "start_offset": 777,
+    "end_offset": 789
+  },
+  {
+    "id": 10,
+    "tag": "GENERIC_NAME",
+    "text": "Metoclopramide",
+    "start_offset": 956,
+    "end_offset": 970
+  },
+  {
+    "id": 11,
+    "tag": "GENERIC_NAME",
+    "text": "Lorazepam",
+    "start_offset": 1098,
+    "end_offset": 1107
+  },
+  {
+    "id": 12,
+    "tag": "DX_NAME",
+    "text": "Nausea",
+    "start_offset": 1174,
+    "end_offset": 1180
+  },
+  {
+    "id": 13,
+    "tag": "DX_NAME",
+    "text": "anxiety",
+    "start_offset": 1184,
+    "end_offset": 1191
+  },
+  {
+    "id": 14,
+    "tag": "GENERIC_NAME",
+    "text": "Losartan",
+    "start_offset": 1228,
+    "end_offset": 1236
+  },
+  {
+    "id": 15,
+    "tag": "GENERIC_NAME",
+    "text": "Demeclocycline",
+    "start_offset": 1320,
+    "end_offset": 1334
+  },
+  {
+    "id": 22,
+    "tag": "GENERIC_NAME",
+    "text": "Albuterol Sulfate",
+    "start_offset": 1552,
+    "end_offset": 1569
+  },
+  {
+    "id": 23,
+    "tag": "GENERIC_NAME",
+    "text": "Acyclovir",
+    "start_offset": 1647,
+    "end_offset": 1656
+  },
+  {
+    "id": 24,
+    "tag": "GENERIC_NAME",
+    "text": "Guaifenesin",
+    "start_offset": 1721,
+    "end_offset": 1732
+  },
+  {
+    "id": 25,
+    "tag": "GENERIC_NAME",
+    "text": "Metoprolol Tartrate",
+    "start_offset": 1803,
+    "end_offset": 1822
+  },
+  {
+    "id": 26,
+    "tag": "GENERIC_NAME",
+    "text": "Nystatin",
+    "start_offset": 1884,
+    "end_offset": 1892
+  },
+  {
+    "id": 27,
+    "tag": "GENERIC_NAME",
+    "text": "Prednisone",
+    "start_offset": 1975,
+    "end_offset": 1985
+  },
+  {
+    "id": 28,
+    "tag": "GENERIC_NAME",
+    "text": "Insulin",
+    "start_offset": 2052,
+    "end_offset": 2059
+  },
+  {
+    "id": 29,
+    "tag": "GENERIC_NAME",
+    "text": "NPH insulin",
+    "start_offset": 2074,
+    "end_offset": 2085
+  },
+  {
+    "id": 31,
+    "tag": "BRAND_NAME",
+    "text": "humalog",
+    "start_offset": 2141,
+    "end_offset": 2148
+  },
+  {
+    "id": 32,
+    "tag": "GENERIC_NAME",
+    "text": "insulin",
+    "start_offset": 2160,
+    "end_offset": 2167
+  },
+  {
+    "id": 33,
+    "tag": "GENERIC_NAME",
+    "text": "Senna",
+    "start_offset": 2187,
+    "end_offset": 2192
+  },
+  {
+    "id": 34,
+    "tag": "DX_NAME",
+    "text": "constipation",
+    "start_offset": 2264,
+    "end_offset": 2276
+  },
+  {
+    "id": 35,
+    "tag": "GENERIC_NAME",
+    "text": "Acetaminophen",
+    "start_offset": 2282,
+    "end_offset": 2295
+  },
+  {
+    "id": 37,
+    "tag": "DX_NAME",
+    "text": "pain",
+    "start_offset": 2381,
+    "end_offset": 2385
+  },
+  {
+    "id": 38,
+    "tag": "GENERIC_NAME",
+    "text": "Folic Acid",
+    "start_offset": 2391,
+    "end_offset": 2401
+  },
+  {
+    "id": 39,
+    "tag": "GENERIC_NAME",
+    "text": "Furosemide",
+    "start_offset": 2457,
+    "end_offset": 2467
+  },
+  {
+    "id": 42,
+    "tag": "STRENGTH",
+    "text": "1 mg",
+    "start_offset": 403,
+    "end_offset": 407
+  },
+  {
+    "id": 43,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 408,
+    "end_offset": 414
+  },
+  {
+    "id": 44,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 420,
+    "end_offset": 434
+  },
+  {
+    "id": 45,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 435,
+    "end_offset": 437
+  },
+  {
+    "id": 46,
+    "tag": "FREQUENCY",
+    "text": "DAILY",
+    "start_offset": 438,
+    "end_offset": 443
+  },
+  {
+    "id": 47,
+    "tag": "FREQUENCY",
+    "text": "Daily",
+    "start_offset": 445,
+    "end_offset": 450
+  },
+  {
+    "id": 48,
+    "tag": "STRENGTH",
+    "text": "100 mg",
+    "start_offset": 504,
+    "end_offset": 510
+  },
+  {
+    "id": 49,
+    "tag": "FORM",
+    "text": "Capsule",
+    "start_offset": 511,
+    "end_offset": 518
+  },
+  {
+    "id": 50,
+    "tag": "DOSAGE",
+    "text": "One (1) Capsule",
+    "start_offset": 524,
+    "end_offset": 539
+  },
+  {
+    "id": 51,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 540,
+    "end_offset": 542
+  },
+  {
+    "id": 52,
+    "tag": "FREQUENCY",
+    "text": "BID",
+    "start_offset": 543,
+    "end_offset": 546
+  },
+  {
+    "id": 53,
+    "tag": "FREQUENCY",
+    "text": "2\ntimes a day",
+    "start_offset": 548,
+    "end_offset": 561
+  },
+  {
+    "id": 54,
+    "tag": "STRENGTH",
+    "text": "5 mg",
+    "start_offset": 610,
+    "end_offset": 614
+  },
+  {
+    "id": 55,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 615,
+    "end_offset": 621
+  },
+  {
+    "id": 56,
+    "tag": "FORM",
+    "text": "Delayed Release (E.C.)",
+    "start_offset": 623,
+    "end_offset": 645
+  },
+  {
+    "id": 57,
+    "tag": "DOSAGE",
+    "text": "Two (2)\nTablet",
+    "start_offset": 651,
+    "end_offset": 665
+  },
+  {
+    "id": 58,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 690,
+    "end_offset": 692
+  },
+  {
+    "id": 59,
+    "tag": "FREQUENCY",
+    "text": "DAILY (Daily) as needed",
+    "start_offset": 693,
+    "end_offset": 716
+  },
+  {
+    "id": 60,
+    "tag": "STRENGTH",
+    "text": "40 mg",
+    "start_offset": 790,
+    "end_offset": 795
+  },
+  {
+    "id": 61,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 796,
+    "end_offset": 802
+  },
+  {
+    "id": 62,
+    "tag": "FORM",
+    "text": "Delayed Release (E.C.)",
+    "start_offset": 804,
+    "end_offset": 826
+  },
+  {
+    "id": 63,
+    "tag": "DOSAGE",
+    "text": "One\n(1) Tablet",
+    "start_offset": 832,
+    "end_offset": 846
+  },
+  {
+    "id": 64,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 871,
+    "end_offset": 873
+  },
+  {
+    "id": 65,
+    "tag": "FREQUENCY",
+    "text": "Q12H",
+    "start_offset": 874,
+    "end_offset": 878
+  },
+  {
+    "id": 66,
+    "tag": "FREQUENCY",
+    "text": "every 12 hours",
+    "start_offset": 880,
+    "end_offset": 894
+  },
+  {
+    "id": 67,
+    "tag": "STRENGTH",
+    "text": "10 mg",
+    "start_offset": 971,
+    "end_offset": 976
+  },
+  {
+    "id": 68,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 977,
+    "end_offset": 983
+  },
+  {
+    "id": 69,
+    "tag": "DOSAGE",
+    "text": "Two (2) Tablet",
+    "start_offset": 989,
+    "end_offset": 1003
+  },
+  {
+    "id": 70,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 1004,
+    "end_offset": 1006
+  },
+  {
+    "id": 71,
+    "tag": "FREQUENCY",
+    "text": "QIDACHS",
+    "start_offset": 1007,
+    "end_offset": 1014
+  },
+  {
+    "id": 72,
+    "tag": "FREQUENCY",
+    "text": "4\ntimes a day",
+    "start_offset": 1016,
+    "end_offset": 1029
+  },
+  {
+    "id": 73,
+    "tag": "FREQUENCY",
+    "text": "before meals and at bedtime",
+    "start_offset": 1031,
+    "end_offset": 1058
+  },
+  {
+    "id": 74,
+    "tag": "STRENGTH",
+    "text": "0.5 mg",
+    "start_offset": 1108,
+    "end_offset": 1114
+  },
+  {
+    "id": 75,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 1115,
+    "end_offset": 1121
+  },
+  {
+    "id": 76,
+    "tag": "DOSAGE",
+    "text": "1-2 Tablets",
+    "start_offset": 1127,
+    "end_offset": 1138
+  },
+  {
+    "id": 77,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 1139,
+    "end_offset": 1141
+  },
+  {
+    "id": 78,
+    "tag": "FREQUENCY",
+    "text": "three times a day\nas needed",
+    "start_offset": 1142,
+    "end_offset": 1169
+  },
+  {
+    "id": 79,
+    "tag": "STRENGTH",
+    "text": "25 mg",
+    "start_offset": 1237,
+    "end_offset": 1242
+  },
+  {
+    "id": 80,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 1243,
+    "end_offset": 1249
+  },
+  {
+    "id": 81,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 1255,
+    "end_offset": 1269
+  },
+  {
+    "id": 82,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 1270,
+    "end_offset": 1272
+  },
+  {
+    "id": 83,
+    "tag": "FREQUENCY",
+    "text": "once a day",
+    "start_offset": 1273,
+    "end_offset": 1283
+  },
+  {
+    "id": 84,
+    "tag": "STRENGTH",
+    "text": "150 mg",
+    "start_offset": 1335,
+    "end_offset": 1341
+  },
+  {
+    "id": 85,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 1342,
+    "end_offset": 1348
+  },
+  {
+    "id": 86,
+    "tag": "DOSAGE",
+    "text": "Two (2) Tablet",
+    "start_offset": 1354,
+    "end_offset": 1368
+  },
+  {
+    "id": 87,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 1369,
+    "end_offset": 1371
+  },
+  {
+    "id": 88,
+    "tag": "FREQUENCY",
+    "text": "BID",
+    "start_offset": 1372,
+    "end_offset": 1375
+  },
+  {
+    "id": 89,
+    "tag": "FREQUENCY",
+    "text": "2\ntimes a day",
+    "start_offset": 1377,
+    "end_offset": 1390
+  },
+  {
+    "id": 90,
+    "tag": "STRENGTH",
+    "text": "0.083",
+    "start_offset": 1570,
+    "end_offset": 1575
+  },
+  {
+    "id": 91,
+    "tag": "STRENGTH",
+    "text": "0.083 %",
+    "start_offset": 1570,
+    "end_offset": 1577
+  },
+  {
+    "id": 92,
+    "tag": "FORM",
+    "text": "Solution",
+    "start_offset": 1578,
+    "end_offset": 1586
+  },
+  {
+    "id": 93,
+    "tag": "DOSAGE",
+    "text": "One (1)",
+    "start_offset": 1592,
+    "end_offset": 1599
+  },
+  {
+    "id": 94,
+    "tag": "ROUTE_OR_MODE",
+    "text": "Inhalation",
+    "start_offset": 1601,
+    "end_offset": 1611
+  },
+  {
+    "id": 95,
+    "tag": "FREQUENCY",
+    "text": "Q6H (every 6 hours) as needed",
+    "start_offset": 1612,
+    "end_offset": 1641
+  },
+  {
+    "id": 96,
+    "tag": "STRENGTH",
+    "text": "200 mg",
+    "start_offset": 1657,
+    "end_offset": 1663
+  },
+  {
+    "id": 97,
+    "tag": "FORM",
+    "text": "Capsule",
+    "start_offset": 1664,
+    "end_offset": 1671
+  },
+  {
+    "id": 98,
+    "tag": "DOSAGE",
+    "text": "One (1) Capsule",
+    "start_offset": 1677,
+    "end_offset": 1692
+  },
+  {
+    "id": 99,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 1693,
+    "end_offset": 1695
+  },
+  {
+    "id": 100,
+    "tag": "FREQUENCY",
+    "text": "Q8H",
+    "start_offset": 1696,
+    "end_offset": 1699
+  },
+  {
+    "id": 101,
+    "tag": "FREQUENCY",
+    "text": "every\n8 hours",
+    "start_offset": 1701,
+    "end_offset": 1714
+  },
+  {
+    "id": 102,
+    "tag": "STRENGTH",
+    "text": "100 mg/5 mL",
+    "start_offset": 1733,
+    "end_offset": 1744
+  },
+  {
+    "id": 103,
+    "tag": "FORM",
+    "text": "Syrup",
+    "start_offset": 1745,
+    "end_offset": 1750
+  },
+  {
+    "id": 104,
+    "tag": "DOSAGE",
+    "text": "5-10 MLs",
+    "start_offset": 1756,
+    "end_offset": 1764
+  },
+  {
+    "id": 105,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 1765,
+    "end_offset": 1767
+  },
+  {
+    "id": 106,
+    "tag": "FREQUENCY",
+    "text": "Q6H (every 6\nhours) as needed",
+    "start_offset": 1768,
+    "end_offset": 1797
+  },
+  {
+    "id": 107,
+    "tag": "STRENGTH",
+    "text": "25 mg",
+    "start_offset": 1823,
+    "end_offset": 1828
+  },
+  {
+    "id": 108,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 1829,
+    "end_offset": 1835
+  },
+  {
+    "id": 109,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 1841,
+    "end_offset": 1855
+  },
+  {
+    "id": 110,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 1856,
+    "end_offset": 1858
+  },
+  {
+    "id": 111,
+    "tag": "FREQUENCY",
+    "text": "TID",
+    "start_offset": 1859,
+    "end_offset": 1862
+  },
+  {
+    "id": 112,
+    "tag": "FREQUENCY",
+    "text": "3 times a day",
+    "start_offset": 1864,
+    "end_offset": 1877
+  },
+  {
+    "id": 113,
+    "tag": "STRENGTH",
+    "text": "100,000 unit/mL",
+    "start_offset": 1893,
+    "end_offset": 1908
+  },
+  {
+    "id": 114,
+    "tag": "FORM",
+    "text": "Suspension",
+    "start_offset": 1909,
+    "end_offset": 1919
+  },
+  {
+    "id": 115,
+    "tag": "DOSAGE",
+    "text": "Five (5) ML",
+    "start_offset": 1925,
+    "end_offset": 1936
+  },
+  {
+    "id": 116,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 1937,
+    "end_offset": 1939
+  },
+  {
+    "id": 117,
+    "tag": "FREQUENCY",
+    "text": "QID\n(4 times a day) as needed",
+    "start_offset": 1940,
+    "end_offset": 1969
+  },
+  {
+    "id": 118,
+    "tag": "STRENGTH",
+    "text": "10 mg",
+    "start_offset": 1986,
+    "end_offset": 1991
+  },
+  {
+    "id": 119,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 1992,
+    "end_offset": 1998
+  },
+  {
+    "id": 120,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 2004,
+    "end_offset": 2018
+  },
+  {
+    "id": 121,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 2019,
+    "end_offset": 2021
+  },
+  {
+    "id": 122,
+    "tag": "FREQUENCY",
+    "text": "DAILY",
+    "start_offset": 2022,
+    "end_offset": 2027
+  },
+  {
+    "id": 123,
+    "tag": "FREQUENCY",
+    "text": "Daily",
+    "start_offset": 2029,
+    "end_offset": 2034
+  },
+  {
+    "id": 124,
+    "tag": "DURATION",
+    "text": "3 days",
+    "start_offset": 2040,
+    "end_offset": 2046
+  },
+  {
+    "id": 125,
+    "tag": "DOSAGE",
+    "text": "25U",
+    "start_offset": 2087,
+    "end_offset": 2090
+  },
+  {
+    "id": 126,
+    "tag": "FREQUENCY",
+    "text": "QAM",
+    "start_offset": 2091,
+    "end_offset": 2094
+  },
+  {
+    "id": 127,
+    "tag": "DOSAGE",
+    "text": "18U",
+    "start_offset": 2096,
+    "end_offset": 2099
+  },
+  {
+    "id": 128,
+    "tag": "FREQUENCY",
+    "text": "QPM",
+    "start_offset": 2100,
+    "end_offset": 2103
+  },
+  {
+    "id": 129,
+    "tag": "STRENGTH",
+    "text": "8.6 mg",
+    "start_offset": 2193,
+    "end_offset": 2199
+  },
+  {
+    "id": 130,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 2200,
+    "end_offset": 2206
+  },
+  {
+    "id": 131,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 2212,
+    "end_offset": 2226
+  },
+  {
+    "id": 132,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 2227,
+    "end_offset": 2229
+  },
+  {
+    "id": 133,
+    "tag": "FREQUENCY",
+    "text": "BID (2 times a\nday) as needed",
+    "start_offset": 2230,
+    "end_offset": 2259
+  },
+  {
+    "id": 134,
+    "tag": "STRENGTH",
+    "text": "325 mg",
+    "start_offset": 2296,
+    "end_offset": 2302
+  },
+  {
+    "id": 135,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 2303,
+    "end_offset": 2309
+  },
+  {
+    "id": 136,
+    "tag": "DOSAGE",
+    "text": "1-2 Tablets",
+    "start_offset": 2315,
+    "end_offset": 2326
+  },
+  {
+    "id": 137,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 2327,
+    "end_offset": 2329
+  },
+  {
+    "id": 138,
+    "tag": "FREQUENCY",
+    "text": "Q4-6H (every\n4 to 6 hours) as needed",
+    "start_offset": 2330,
+    "end_offset": 2366
+  },
+  {
+    "id": 139,
+    "tag": "STRENGTH",
+    "text": "1 mg",
+    "start_offset": 2402,
+    "end_offset": 2406
+  },
+  {
+    "id": 140,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 2407,
+    "end_offset": 2413
+  },
+  {
+    "id": 141,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 2419,
+    "end_offset": 2433
+  },
+  {
+    "id": 142,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 2434,
+    "end_offset": 2436
+  },
+  {
+    "id": 143,
+    "tag": "FREQUENCY",
+    "text": "DAILY",
+    "start_offset": 2437,
+    "end_offset": 2442
+  },
+  {
+    "id": 144,
+    "tag": "FREQUENCY",
+    "text": "Daily",
+    "start_offset": 2444,
+    "end_offset": 2449
+  },
+  {
+    "id": 145,
+    "tag": "STRENGTH",
+    "text": "20 mg",
+    "start_offset": 2468,
+    "end_offset": 2473
+  },
+  {
+    "id": 146,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 2474,
+    "end_offset": 2480
+  },
+  {
+    "id": 147,
+    "tag": "DOSAGE",
+    "text": "Two (2) Tablet",
+    "start_offset": 2486,
+    "end_offset": 2500
+  },
+  {
+    "id": 148,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 2501,
+    "end_offset": 2503
+  },
+  {
+    "id": 149,
+    "tag": "FREQUENCY",
+    "text": "once a day",
+    "start_offset": 2504,
+    "end_offset": 2514
+  }
+]

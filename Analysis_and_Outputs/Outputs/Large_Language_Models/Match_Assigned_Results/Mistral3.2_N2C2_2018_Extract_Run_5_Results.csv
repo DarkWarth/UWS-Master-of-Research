@@ -1,0 +1,139 @@
+Text_Document,Category,Entity,Start Character,Stop Character,Run,Match Type
+100187.txt,drug,demerol,173.0,180.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+100187.txt,drug,coumadin,11680.0,11688.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+100187.txt,drug,clonazepam,14578.0,14588.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+100187.txt,strength,1mg,14589.0,14592.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+100187.txt,form,tablet,16218.0,16224.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+100187.txt,form,tablet,17195.0,17201.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+100759.txt,route,po,8642.0,8644.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+100759.txt,form,tablet,8615.0,8621.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+100759.txt,form,tablet,8635.0,8641.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+100759.txt,frequency,once a day,8645.0,8655.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+100922.txt,drug,meropenem,4185.0,4194.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+101276.txt,drug,dolasetron,9204.0,9214.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+101276.txt,frequency,q6h,9170.0,9173.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+101779.txt,strength,20mg/m2,5343.0,5350.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+101779.txt,frequency,hs,11036.0,11038.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+102365.txt,drug,prednisone,14247.0,14258.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+102365.txt,drug,dofetilide,15029.0,15040.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+102365.txt,drug,ferrous sulfate,17126.0,17141.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+103142.txt,drug,mesalamine,10203.0,10213.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+103142.txt,drug,mesalamine,11427.0,11437.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+103142.txt,drug,ipratropium bromide,11872.0,11891.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+103142.txt,route,po,11130.0,11132.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+103142.txt,strength,325 mg,11316.0,11322.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+103142.txt,frequency,tid,11864.0,11867.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+103722.txt,drug,atrovent,12478.0,12486.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+103930.txt,drug,pramipexole dihydrochloride,5711.0,5738.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+103930.txt,form,tablet,5926.0,5932.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+104107.txt,route,po,5575.0,5577.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+104107.txt,strength,325 mg,5163.0,5169.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+104107.txt,frequency,daily,5578.0,5583.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+104948.txt,drug,levoflox,5867.0,5875.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+105027.txt,drug,vancomycin,1947.0,1958.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+105446.txt,drug,digoxin,455.0,462.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+106015.txt,drug,albuterol sulfate,17556.0,17574.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107421.txt,route,po,15158.0,15160.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107421.txt,dosage,one (1),15143.0,15150.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107421.txt,form,tablet,15131.0,15137.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107421.txt,form,tablet,15151.0,15157.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107421.txt,frequency,qday,15161.0,15165.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107872.txt,drug,hydralazine,16546.0,16557.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107872.txt,route,po,16564.0,16566.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107872.txt,route,po,16623.0,16625.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107872.txt,route,po,16879.0,16881.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107872.txt,strength,50 mg,16558.0,16563.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107872.txt,strength,120 mg,16812.0,16818.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107872.txt,strength,100 mg,17453.0,17460.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107872.txt,frequency,q8h,16567.0,16570.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107872.txt,frequency,daily,16626.0,16631.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+107872.txt,frequency,q8h,16882.0,16885.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+108343.txt,drug,senna,9857.0,9862.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+108754.txt,route,po,7078.0,7080.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+108754.txt,strength,10mg,6535.0,6539.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+108754.txt,frequency,daily,6540.0,6545.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+108754.txt,frequency,once a day,7081.0,7091.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+108889.txt,drug,potassium chloride,5477.0,5495.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+108889.txt,route,po,5403.0,5405.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+108889.txt,strength,40 mg,5370.0,5375.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+108889.txt,dosage,one (1),4881.0,4888.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+108889.txt,dosage,one (1),5388.0,5395.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+108889.txt,form,tablet,5376.0,5382.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+109566.txt,drug,metoprolol succinate,7891.0,7911.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+109566.txt,drug,insulin nph & regular human,9255.0,9282.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+109627.txt,strength,5-500,8502.0,8507.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+109697.txt,drug,vancomycin,12982.0,12992.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+109697.txt,drug,vit b6,18095.0,18101.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+109697.txt,route,po,19634.0,19637.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+109697.txt,route,ih,19745.0,19748.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+109724.txt,drug,vancomycin,5435.0,5445.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+109724.txt,route,po,10287.0,10289.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+109724.txt,form,capsule,12577.0,12584.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+110335.txt,drug,dipyridamole-aspirin,16214.0,16234.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+110727.txt,drug,dilaudid,1309.0,1317.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+110727.txt,drug,vitamin d2,14377.0,14387.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+110727.txt,drug,levemir,15694.0,15701.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+111160.txt,drug,pravastain,14925.0,14936.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+111160.txt,drug,galantamine,15387.0,15399.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+111160.txt,strength,100 mg,14889.0,14896.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+111160.txt,frequency,daily,14919.0,14925.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+111341.txt,route,po,12813.0,12815.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+112445.txt,drug,vancomycin,14806.0,14816.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+112747.txt,strength,200 mg,7227.0,7233.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+112747.txt,form,tablet,7234.0,7240.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+112747.txt,frequency,daily (daily),7264.0,7277.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+115021.txt,drug,acetaminophen,7085.0,7099.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+115191.txt,drug,abuterol,1091.0,1099.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+115191.txt,drug,bactrim,8753.0,8760.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+115191.txt,drug,insulin,10337.0,10345.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+115667.txt,drug,tamsulosin,7684.0,7695.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+115667.txt,strength,0.4 mg,7695.0,7702.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+115667.txt,strength,5 mg,7832.0,7837.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+116451.txt,drug,pantoprazole,7785.0,7797.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+117745.txt,drug,folic acid,31320.0,31330.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+118694.txt,drug,metoprolol,5509.0,5520.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+118694.txt,drug,methylprednisolone,7057.0,7076.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+118694.txt,strength,15mg,5241.0,5246.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+118694.txt,strength,250-50,5413.0,5420.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+118694.txt,strength,250 mg,7009.0,7016.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+118694.txt,frequency,daily,5189.0,5195.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+121467.txt,strength,0.5 mg,8299.0,8305.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+121467.txt,form,tablet,8306.0,8312.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+121467.txt,form,suspension,9121.0,9131.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+123807.txt,frequency,once a day,13847.0,13857.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+127263.txt,drug,levophed,7683.0,7691.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+127263.txt,drug,hydromorphone,14305.0,14318.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+127263.txt,route,po,14592.0,14594.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+127263.txt,frequency,bid (2 times a day),14595.0,14614.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+147292.txt,drug,zofran,9069.0,9075.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+147292.txt,drug,albuterol,9962.0,9971.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+147292.txt,strength,90 mcg/actuation,9972.0,9988.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+149614.txt,drug,azithromycin,1378.0,1390.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+149614.txt,strength,75 mg,11161.0,11167.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+149614.txt,strength,50 mg,11302.0,11308.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+150097.txt,drug,simvastatin,17878.0,17889.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+150097.txt,form,tablet,20221.0,20227.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+150990.txt,drug,codeine,167.0,174.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+150990.txt,route,po,14724.0,14726.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+150990.txt,strength,75 mg,14718.0,14723.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+150990.txt,frequency,bid,12406.0,12409.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+150990.txt,frequency,daily,14727.0,14732.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+154496.txt,drug,nifedipine,4642.0,4652.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+154496.txt,drug,doxepin,4696.0,4703.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+155980.txt,drug,cephalexin,174.0,184.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+155980.txt,drug,dopamine,1603.0,1611.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+155980.txt,drug,nitroglycerin,14740.0,14754.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+157284.txt,strength,10 mg,9991.0,9996.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+157284.txt,frequency,at bedtime,10661.0,10671.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+164366.txt,drug,kaletra,6924.0,6932.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+179525.txt,drug,warfarin,7037.0,7045.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+179525.txt,drug,furosemide,8370.0,8380.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+179525.txt,route,po,7356.0,7358.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+179525.txt,strength,40 mg,8381.0,8386.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+179525.txt,frequency,qam,7359.0,7362.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+187736.txt,drug,tylenol,1076.0,1083.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+187736.txt,drug,senna,8681.0,8686.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+187736.txt,strength,650 mg,7092.0,7098.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+196798.txt,drug,calcium gluconate,1541.0,1558.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+196798.txt,drug,lansoprazole,24489.0,24501.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive
+196798.txt,route,inhalation,26195.0,26205.0,Mistral3.2_N2C2_2018_Extract_Run_5.csv,True Positive

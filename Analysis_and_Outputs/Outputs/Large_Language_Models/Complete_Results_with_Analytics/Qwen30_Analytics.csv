@@ -1,0 +1,25 @@
+Run,Category,Evaluation Type,Mean,Variance
+Qwen30,All,Recall,0.01,0.00
+Qwen30,All,Precision,0.12,0.08
+Qwen30,All,F1 Score,0.03,0.01
+Qwen30,drug,Recall,0.04,0.02
+Qwen30,drug,Precision,1.12,1.18
+Qwen30,drug,F1 Score,0.07,0.04
+Qwen30,route,Recall,0.00,0.00
+Qwen30,route,Precision,0.00,0.00
+Qwen30,route,F1 Score,0.00,0.00
+Qwen30,strength,Recall,0.00,0.00
+Qwen30,strength,Precision,0.00,0.00
+Qwen30,strength,F1 Score,0.00,0.00
+Qwen30,dosage,Recall,0.00,0.00
+Qwen30,dosage,Precision,0.00,0.00
+Qwen30,dosage,F1 Score,0.00,0.00
+Qwen30,reason,Recall,0.00,0.00
+Qwen30,reason,Precision,0.00,0.00
+Qwen30,reason,F1 Score,0.00,0.00
+Qwen30,form,Recall,0.00,0.00
+Qwen30,form,Precision,0.00,0.00
+Qwen30,form,F1 Score,0.00,0.00
+Qwen30,frequency,Recall,0.00,0.00
+Qwen30,frequency,Precision,0.00,0.00
+Qwen30,frequency,F1 Score,0.00,0.00

@@ -1,0 +1,2788 @@
+[
+  {
+    "id": 3,
+    "tag": "GENERIC_NAME",
+    "text": "Vancomycin",
+    "start_offset": 164,
+    "end_offset": 174
+  },
+  {
+    "id": 4,
+    "tag": "DX_NAME",
+    "text": "infected PPM",
+    "start_offset": 230,
+    "end_offset": 242
+  },
+  {
+    "id": 11,
+    "tag": "DX_NAME",
+    "text": "complete heart block",
+    "start_offset": 431,
+    "end_offset": 451
+  },
+  {
+    "id": 22,
+    "tag": "DX_NAME",
+    "text": "device infection",
+    "start_offset": 555,
+    "end_offset": 571
+  },
+  {
+    "id": 25,
+    "tag": "DX_NAME",
+    "text": "hypertension",
+    "start_offset": 590,
+    "end_offset": 602
+  },
+  {
+    "id": 26,
+    "tag": "DX_NAME",
+    "text": "dyslipidemia",
+    "start_offset": 604,
+    "end_offset": 616
+  },
+  {
+    "id": 27,
+    "tag": "DX_NAME",
+    "text": "GERD",
+    "start_offset": 618,
+    "end_offset": 622
+  },
+  {
+    "id": 28,
+    "tag": "DX_NAME",
+    "text": "BPH",
+    "start_offset": 628,
+    "end_offset": 631
+  },
+  {
+    "id": 30,
+    "tag": "DX_NAME",
+    "text": "device infection",
+    "start_offset": 668,
+    "end_offset": 684
+  },
+  {
+    "id": 33,
+    "tag": "DX_NAME",
+    "text": "fibrosis of the pacer leads",
+    "start_offset": 764,
+    "end_offset": 791
+  },
+  {
+    "id": 34,
+    "tag": "DX_NAME",
+    "text": "purulent material",
+    "start_offset": 818,
+    "end_offset": 835
+  },
+  {
+    "id": 37,
+    "tag": "DX_NAME",
+    "text": "complete heart block",
+    "start_offset": 923,
+    "end_offset": 943
+  },
+  {
+    "id": 39,
+    "tag": "DX_NAME",
+    "text": "hypotension",
+    "start_offset": 948,
+    "end_offset": 959
+  },
+  {
+    "id": 41,
+    "tag": "DX_NAME",
+    "text": "ventricular\nescape rhythm",
+    "start_offset": 969,
+    "end_offset": 994
+  },
+  {
+    "id": 46,
+    "tag": "BRAND_NAME",
+    "text": "Neosynephrine",
+    "start_offset": 1121,
+    "end_offset": 1134
+  },
+  {
+    "id": 47,
+    "tag": "DX_NAME",
+    "text": "hypotension",
+    "start_offset": 1149,
+    "end_offset": 1160
+  },
+  {
+    "id": 49,
+    "tag": "DX_NAME",
+    "text": "infection",
+    "start_offset": 1239,
+    "end_offset": 1248
+  },
+  {
+    "id": 54,
+    "tag": "DX_NAME",
+    "text": "device infection",
+    "start_offset": 1431,
+    "end_offset": 1447
+  },
+  {
+    "id": 56,
+    "tag": "GENERIC_NAME",
+    "text": "vancomycin",
+    "start_offset": 1503,
+    "end_offset": 1513
+  },
+  {
+    "id": 57,
+    "tag": "DX_NAME",
+    "text": "fever",
+    "start_offset": 1563,
+    "end_offset": 1568
+  },
+  {
+    "id": 58,
+    "tag": "DX_NAME",
+    "text": "rash",
+    "start_offset": 1573,
+    "end_offset": 1577
+  },
+  {
+    "id": 59,
+    "tag": "GENERIC_NAME",
+    "text": "linezolid",
+    "start_offset": 1627,
+    "end_offset": 1636
+  },
+  {
+    "id": 60,
+    "tag": "DX_NAME",
+    "text": "improved",
+    "start_offset": 1679,
+    "end_offset": 1687
+  },
+  {
+    "id": 62,
+    "tag": "DX_NAME",
+    "text": "healed",
+    "start_offset": 1813,
+    "end_offset": 1819
+  },
+  {
+    "id": 64,
+    "tag": "DX_NAME",
+    "text": "site was stable",
+    "start_offset": 1842,
+    "end_offset": 1857
+  },
+  {
+    "id": 66,
+    "tag": "DX_NAME",
+    "text": "erythema",
+    "start_offset": 1913,
+    "end_offset": 1921
+  },
+  {
+    "id": 68,
+    "tag": "DX_NAME",
+    "text": "blistering",
+    "start_offset": 1971,
+    "end_offset": 1981
+  },
+  {
+    "id": 69,
+    "tag": "DX_NAME",
+    "text": "fevers",
+    "start_offset": 2073,
+    "end_offset": 2079
+  },
+  {
+    "id": 70,
+    "tag": "DX_NAME",
+    "text": "chills",
+    "start_offset": 2083,
+    "end_offset": 2089
+  },
+  {
+    "id": 71,
+    "tag": "DX_NAME",
+    "text": "pain",
+    "start_offset": 2116,
+    "end_offset": 2120
+  },
+  {
+    "id": 76,
+    "tag": "DX_NAME",
+    "text": "infection",
+    "start_offset": 2302,
+    "end_offset": 2311
+  },
+  {
+    "id": 78,
+    "tag": "DX_NAME",
+    "text": "pocket site infection",
+    "start_offset": 2323,
+    "end_offset": 2344
+  },
+  {
+    "id": 79,
+    "tag": "DX_NAME",
+    "text": "hypotensive",
+    "start_offset": 2387,
+    "end_offset": 2398
+  },
+  {
+    "id": 81,
+    "tag": "GENERIC_NAME",
+    "text": "NS",
+    "start_offset": 2440,
+    "end_offset": 2442
+  },
+  {
+    "id": 83,
+    "tag": "DX_NAME",
+    "text": "left-sided chest pain",
+    "start_offset": 2498,
+    "end_offset": 2519
+  },
+  {
+    "id": 84,
+    "tag": "DX_NAME",
+    "text": "pain",
+    "start_offset": 2531,
+    "end_offset": 2535
+  },
+  {
+    "id": 85,
+    "tag": "DX_NAME",
+    "text": "tingling",
+    "start_offset": 2540,
+    "end_offset": 2548
+  },
+  {
+    "id": 87,
+    "tag": "DX_NAME",
+    "text": "weakness",
+    "start_offset": 2612,
+    "end_offset": 2620
+  },
+  {
+    "id": 88,
+    "tag": "DX_NAME",
+    "text": "numbness",
+    "start_offset": 2624,
+    "end_offset": 2632
+  },
+  {
+    "id": 90,
+    "tag": "DX_NAME",
+    "text": "pains",
+    "start_offset": 2651,
+    "end_offset": 2656
+  },
+  {
+    "id": 92,
+    "tag": "DX_NAME",
+    "text": "V-pacing",
+    "start_offset": 2686,
+    "end_offset": 2694
+  },
+  {
+    "id": 94,
+    "tag": "DX_NAME",
+    "text": "effusion",
+    "start_offset": 2733,
+    "end_offset": 2741
+  },
+  {
+    "id": 95,
+    "tag": "DX_NAME",
+    "text": "depressed ventricular function",
+    "start_offset": 2745,
+    "end_offset": 2775
+  },
+  {
+    "id": 99,
+    "tag": "DX_NAME",
+    "text": "unremarkable",
+    "start_offset": 2799,
+    "end_offset": 2811
+  },
+  {
+    "id": 101,
+    "tag": "GENERIC_NAME",
+    "text": "Linezolid",
+    "start_offset": 2877,
+    "end_offset": 2886
+  },
+  {
+    "id": 102,
+    "tag": "DX_NAME",
+    "text": "septicemia",
+    "start_offset": 2912,
+    "end_offset": 2922
+  },
+  {
+    "id": 105,
+    "tag": "DX_NAME",
+    "text": "stroke",
+    "start_offset": 3038,
+    "end_offset": 3044
+  },
+  {
+    "id": 106,
+    "tag": "DX_NAME",
+    "text": "TIA",
+    "start_offset": 3046,
+    "end_offset": 3049
+  },
+  {
+    "id": 108,
+    "tag": "DX_NAME",
+    "text": "deep venous thrombosis",
+    "start_offset": 3051,
+    "end_offset": 3073
+  },
+  {
+    "id": 110,
+    "tag": "DX_NAME",
+    "text": "pulmonary embolism",
+    "start_offset": 3075,
+    "end_offset": 3093
+  },
+  {
+    "id": 111,
+    "tag": "DX_NAME",
+    "text": "bleeding",
+    "start_offset": 3095,
+    "end_offset": 3103
+  },
+  {
+    "id": 113,
+    "tag": "DX_NAME",
+    "text": "myalgias",
+    "start_offset": 3128,
+    "end_offset": 3136
+  },
+  {
+    "id": 115,
+    "tag": "DX_NAME",
+    "text": "joint pains",
+    "start_offset": 3138,
+    "end_offset": 3149
+  },
+  {
+    "id": 116,
+    "tag": "DX_NAME",
+    "text": "cough",
+    "start_offset": 3151,
+    "end_offset": 3156
+  },
+  {
+    "id": 117,
+    "tag": "DX_NAME",
+    "text": "hemoptysis",
+    "start_offset": 3158,
+    "end_offset": 3168
+  },
+  {
+    "id": 118,
+    "tag": "DX_NAME",
+    "text": "black\nstools",
+    "start_offset": 3170,
+    "end_offset": 3182
+  },
+  {
+    "id": 119,
+    "tag": "DX_NAME",
+    "text": "red stools",
+    "start_offset": 3186,
+    "end_offset": 3196
+  },
+  {
+    "id": 121,
+    "tag": "DX_NAME",
+    "text": "dyspnea",
+    "start_offset": 3302,
+    "end_offset": 3309
+  },
+  {
+    "id": 122,
+    "tag": "DX_NAME",
+    "text": "paroxysmal nocturnal dyspnea",
+    "start_offset": 3323,
+    "end_offset": 3351
+  },
+  {
+    "id": 123,
+    "tag": "DX_NAME",
+    "text": "orthopnea",
+    "start_offset": 3353,
+    "end_offset": 3362
+  },
+  {
+    "id": 125,
+    "tag": "DX_NAME",
+    "text": "ankle edema",
+    "start_offset": 3364,
+    "end_offset": 3375
+  },
+  {
+    "id": 126,
+    "tag": "DX_NAME",
+    "text": "palpitations",
+    "start_offset": 3377,
+    "end_offset": 3389
+  },
+  {
+    "id": 127,
+    "tag": "DX_NAME",
+    "text": "syncope",
+    "start_offset": 3391,
+    "end_offset": 3398
+  },
+  {
+    "id": 128,
+    "tag": "DX_NAME",
+    "text": "presyncope",
+    "start_offset": 3402,
+    "end_offset": 3412
+  },
+  {
+    "id": 130,
+    "tag": "DX_NAME",
+    "text": "Diabetes",
+    "start_offset": 3464,
+    "end_offset": 3472
+  },
+  {
+    "id": 131,
+    "tag": "DX_NAME",
+    "text": "Dyslipidemia",
+    "start_offset": 3475,
+    "end_offset": 3487
+  },
+  {
+    "id": 132,
+    "tag": "DX_NAME",
+    "text": "Hypertension",
+    "start_offset": 3490,
+    "end_offset": 3502
+  },
+  {
+    "id": 140,
+    "tag": "DX_NAME",
+    "text": "Complete heart block",
+    "start_offset": 3672,
+    "end_offset": 3692
+  },
+  {
+    "id": 151,
+    "tag": "DX_NAME",
+    "text": "Device infection",
+    "start_offset": 3884,
+    "end_offset": 3900
+  },
+  {
+    "id": 153,
+    "tag": "GENERIC_NAME",
+    "text": "vancomycin",
+    "start_offset": 3947,
+    "end_offset": 3957
+  },
+  {
+    "id": 154,
+    "tag": "DX_NAME",
+    "text": "fever",
+    "start_offset": 4004,
+    "end_offset": 4009
+  },
+  {
+    "id": 155,
+    "tag": "DX_NAME",
+    "text": "rash",
+    "start_offset": 4014,
+    "end_offset": 4018
+  },
+  {
+    "id": 156,
+    "tag": "GENERIC_NAME",
+    "text": "linezolid",
+    "start_offset": 4056,
+    "end_offset": 4065
+  },
+  {
+    "id": 157,
+    "tag": "DX_NAME",
+    "text": "Hypertension",
+    "start_offset": 4069,
+    "end_offset": 4081
+  },
+  {
+    "id": 158,
+    "tag": "DX_NAME",
+    "text": "Hyperlipidemia",
+    "start_offset": 4085,
+    "end_offset": 4099
+  },
+  {
+    "id": 159,
+    "tag": "DX_NAME",
+    "text": "GERD",
+    "start_offset": 4103,
+    "end_offset": 4107
+  },
+  {
+    "id": 160,
+    "tag": "DX_NAME",
+    "text": "BPH",
+    "start_offset": 4111,
+    "end_offset": 4114
+  },
+  {
+    "id": 164,
+    "tag": "DX_NAME",
+    "text": "illicit drug use",
+    "start_offset": 4224,
+    "end_offset": 4240
+  },
+  {
+    "id": 165,
+    "tag": "DX_NAME",
+    "text": "died",
+    "start_offset": 4298,
+    "end_offset": 4302
+  },
+  {
+    "id": 166,
+    "tag": "DX_NAME",
+    "text": "emphysema",
+    "start_offset": 4306,
+    "end_offset": 4315
+  },
+  {
+    "id": 167,
+    "tag": "DX_NAME",
+    "text": "diabetes",
+    "start_offset": 4336,
+    "end_offset": 4344
+  },
+  {
+    "id": 168,
+    "tag": "DX_NAME",
+    "text": "well",
+    "start_offset": 4374,
+    "end_offset": 4378
+  },
+  {
+    "id": 169,
+    "tag": "DX_NAME",
+    "text": "healthy",
+    "start_offset": 4383,
+    "end_offset": 4390
+  },
+  {
+    "id": 170,
+    "tag": "DX_NAME",
+    "text": "MI",
+    "start_offset": 4419,
+    "end_offset": 4421
+  },
+  {
+    "id": 171,
+    "tag": "DX_NAME",
+    "text": "arrhythmia",
+    "start_offset": 4423,
+    "end_offset": 4433
+  },
+  {
+    "id": 172,
+    "tag": "DX_NAME",
+    "text": "cardiomyopathies",
+    "start_offset": 4435,
+    "end_offset": 4451
+  },
+  {
+    "id": 173,
+    "tag": "DX_NAME",
+    "text": "sudden cardiac death",
+    "start_offset": 4456,
+    "end_offset": 4476
+  },
+  {
+    "id": 182,
+    "tag": "DX_NAME",
+    "text": "WD/WN",
+    "start_offset": 4592,
+    "end_offset": 4597
+  },
+  {
+    "id": 184,
+    "tag": "DX_NAME",
+    "text": "NAD",
+    "start_offset": 4613,
+    "end_offset": 4616
+  },
+  {
+    "id": 185,
+    "tag": "DX_NAME",
+    "text": "Oriented",
+    "start_offset": 4618,
+    "end_offset": 4626
+  },
+  {
+    "id": 186,
+    "tag": "DX_NAME",
+    "text": "Mood, affect\nappropriate",
+    "start_offset": 4631,
+    "end_offset": 4655
+  },
+  {
+    "id": 188,
+    "tag": "DX_NAME",
+    "text": "NC/AT",
+    "start_offset": 4664,
+    "end_offset": 4669
+  },
+  {
+    "id": 189,
+    "tag": "DX_NAME",
+    "text": "PERRL/EOMI",
+    "start_offset": 4671,
+    "end_offset": 4681
+  },
+  {
+    "id": 191,
+    "tag": "DX_NAME",
+    "text": "Sclera anicteric",
+    "start_offset": 4683,
+    "end_offset": 4699
+  },
+  {
+    "id": 193,
+    "tag": "DX_NAME",
+    "text": "Conjunctiva were\npink",
+    "start_offset": 4701,
+    "end_offset": 4722
+  },
+  {
+    "id": 194,
+    "tag": "DX_NAME",
+    "text": "pallor",
+    "start_offset": 4727,
+    "end_offset": 4733
+  },
+  {
+    "id": 195,
+    "tag": "DX_NAME",
+    "text": "cyanosis",
+    "start_offset": 4737,
+    "end_offset": 4745
+  },
+  {
+    "id": 197,
+    "tag": "DX_NAME",
+    "text": "MMM",
+    "start_offset": 4766,
+    "end_offset": 4769
+  },
+  {
+    "id": 199,
+    "tag": "DX_NAME",
+    "text": "OP clear",
+    "start_offset": 4771,
+    "end_offset": 4779
+  },
+  {
+    "id": 201,
+    "tag": "DX_NAME",
+    "text": "Supple",
+    "start_offset": 4787,
+    "end_offset": 4793
+  },
+  {
+    "id": 202,
+    "tag": "DX_NAME",
+    "text": "JVP",
+    "start_offset": 4795,
+    "end_offset": 4798
+  },
+  {
+    "id": 208,
+    "tag": "DX_NAME",
+    "text": "PMI",
+    "start_offset": 4855,
+    "end_offset": 4858
+  },
+  {
+    "id": 211,
+    "tag": "DX_NAME",
+    "text": "RRR",
+    "start_offset": 4913,
+    "end_offset": 4916
+  },
+  {
+    "id": 212,
+    "tag": "DX_NAME",
+    "text": "normal S1-S2",
+    "start_offset": 4918,
+    "end_offset": 4930
+  },
+  {
+    "id": 213,
+    "tag": "DX_NAME",
+    "text": "muffled heart sounds",
+    "start_offset": 4936,
+    "end_offset": 4956
+  },
+  {
+    "id": 215,
+    "tag": "DX_NAME",
+    "text": "m",
+    "start_offset": 4961,
+    "end_offset": 4962
+  },
+  {
+    "id": 216,
+    "tag": "DX_NAME",
+    "text": "r",
+    "start_offset": 4963,
+    "end_offset": 4964
+  },
+  {
+    "id": 217,
+    "tag": "DX_NAME",
+    "text": "g",
+    "start_offset": 4965,
+    "end_offset": 4966
+  },
+  {
+    "id": 220,
+    "tag": "DX_NAME",
+    "text": "chest wall deformities",
+    "start_offset": 4978,
+    "end_offset": 5000
+  },
+  {
+    "id": 221,
+    "tag": "DX_NAME",
+    "text": "scoliosis",
+    "start_offset": 5002,
+    "end_offset": 5011
+  },
+  {
+    "id": 222,
+    "tag": "DX_NAME",
+    "text": "kyphosis",
+    "start_offset": 5015,
+    "end_offset": 5023
+  },
+  {
+    "id": 224,
+    "tag": "DX_NAME",
+    "text": "Resp\nwere unlabored",
+    "start_offset": 5025,
+    "end_offset": 5044
+  },
+  {
+    "id": 226,
+    "tag": "DX_NAME",
+    "text": "accessory muscle use",
+    "start_offset": 5049,
+    "end_offset": 5069
+  },
+  {
+    "id": 227,
+    "tag": "DX_NAME",
+    "text": "CTAB",
+    "start_offset": 5071,
+    "end_offset": 5075
+  },
+  {
+    "id": 228,
+    "tag": "DX_NAME",
+    "text": "crackles",
+    "start_offset": 5080,
+    "end_offset": 5088
+  },
+  {
+    "id": 229,
+    "tag": "DX_NAME",
+    "text": "wheezes",
+    "start_offset": 5090,
+    "end_offset": 5097
+  },
+  {
+    "id": 230,
+    "tag": "DX_NAME",
+    "text": "rhonchi",
+    "start_offset": 5101,
+    "end_offset": 5108
+  },
+  {
+    "id": 232,
+    "tag": "DX_NAME",
+    "text": "Soft",
+    "start_offset": 5119,
+    "end_offset": 5123
+  },
+  {
+    "id": 233,
+    "tag": "DX_NAME",
+    "text": "NT/ND",
+    "start_offset": 5125,
+    "end_offset": 5130
+  },
+  {
+    "id": 234,
+    "tag": "DX_NAME",
+    "text": "HSM",
+    "start_offset": 5135,
+    "end_offset": 5138
+  },
+  {
+    "id": 235,
+    "tag": "DX_NAME",
+    "text": "tenderness",
+    "start_offset": 5142,
+    "end_offset": 5152
+  },
+  {
+    "id": 237,
+    "tag": "DX_NAME",
+    "text": "abdominial\nbruits",
+    "start_offset": 5157,
+    "end_offset": 5174
+  },
+  {
+    "id": 239,
+    "tag": "DX_NAME",
+    "text": "WWP",
+    "start_offset": 5189,
+    "end_offset": 5192
+  },
+  {
+    "id": 240,
+    "tag": "DX_NAME",
+    "text": "c",
+    "start_offset": 5197,
+    "end_offset": 5198
+  },
+  {
+    "id": 241,
+    "tag": "DX_NAME",
+    "text": "c",
+    "start_offset": 5199,
+    "end_offset": 5200
+  },
+  {
+    "id": 242,
+    "tag": "DX_NAME",
+    "text": "e",
+    "start_offset": 5201,
+    "end_offset": 5202
+  },
+  {
+    "id": 244,
+    "tag": "DX_NAME",
+    "text": "femoral bruits",
+    "start_offset": 5207,
+    "end_offset": 5221
+  },
+  {
+    "id": 246,
+    "tag": "DX_NAME",
+    "text": "rashes",
+    "start_offset": 5232,
+    "end_offset": 5238
+  },
+  {
+    "id": 247,
+    "tag": "DX_NAME",
+    "text": "lesions",
+    "start_offset": 5242,
+    "end_offset": 5249
+  },
+  {
+    "id": 249,
+    "tag": "DX_NAME",
+    "text": "Awake",
+    "start_offset": 5258,
+    "end_offset": 5263
+  },
+  {
+    "id": 250,
+    "tag": "DX_NAME",
+    "text": "A",
+    "start_offset": 5265,
+    "end_offset": 5266
+  },
+  {
+    "id": 251,
+    "tag": "DX_NAME",
+    "text": "Ox3",
+    "start_offset": 5267,
+    "end_offset": 5270
+  },
+  {
+    "id": 252,
+    "tag": "DX_NAME",
+    "text": "moving all extremities appropriately",
+    "start_offset": 5272,
+    "end_offset": 5308
+  },
+  {
+    "id": 254,
+    "tag": "DX_NAME",
+    "text": "PULSES",
+    "start_offset": 5310,
+    "end_offset": 5316
+  },
+  {
+    "id": 356,
+    "tag": "DX_NAME",
+    "text": "POLYMORPHONUCLEAR\nLEUKOCYTES",
+    "start_offset": 6200,
+    "end_offset": 6228
+  },
+  {
+    "id": 357,
+    "tag": "DX_NAME",
+    "text": "MICROORGANISMS",
+    "start_offset": 6239,
+    "end_offset": 6253
+  },
+  {
+    "id": 359,
+    "tag": "DX_NAME",
+    "text": "STAPHYLOCOCCUS",
+    "start_offset": 6367,
+    "end_offset": 6381
+  },
+  {
+    "id": 361,
+    "tag": "DX_NAME",
+    "text": "RARE GROWTH",
+    "start_offset": 6406,
+    "end_offset": 6417
+  },
+  {
+    "id": 364,
+    "tag": "DX_NAME",
+    "text": "ANAEROBES ISOLATED",
+    "start_offset": 6471,
+    "end_offset": 6489
+  },
+  {
+    "id": 371,
+    "tag": "DX_NAME",
+    "text": "dilated",
+    "start_offset": 6578,
+    "end_offset": 6585
+  },
+  {
+    "id": 373,
+    "tag": "DX_NAME",
+    "text": "left atrium is\nelongated",
+    "start_offset": 6591,
+    "end_offset": 6615
+  },
+  {
+    "id": 374,
+    "tag": "DX_NAME",
+    "text": "spontaneous echo contrast",
+    "start_offset": 6620,
+    "end_offset": 6645
+  },
+  {
+    "id": 375,
+    "tag": "DX_NAME",
+    "text": "thrombus",
+    "start_offset": 6649,
+    "end_offset": 6657
+  },
+  {
+    "id": 379,
+    "tag": "DX_NAME",
+    "text": "atrial\nseptal defect",
+    "start_offset": 6726,
+    "end_offset": 6746
+  },
+  {
+    "id": 382,
+    "tag": "DX_NAME",
+    "text": "Left ventricular\nwall thicknesses and cavity size are normal",
+    "start_offset": 6779,
+    "end_offset": 6839
+  },
+  {
+    "id": 384,
+    "tag": "DX_NAME",
+    "text": "global left ventricular hypokinesis",
+    "start_offset": 6859,
+    "end_offset": 6894
+  },
+  {
+    "id": 388,
+    "tag": "DX_NAME",
+    "text": "global free wall\nhypokinesis",
+    "start_offset": 6962,
+    "end_offset": 6990
+  },
+  {
+    "id": 390,
+    "tag": "DX_NAME",
+    "text": "atheroma",
+    "start_offset": 7017,
+    "end_offset": 7025
+  },
+  {
+    "id": 392,
+    "tag": "DX_NAME",
+    "text": "atheroma",
+    "start_offset": 7071,
+    "end_offset": 7079
+  },
+  {
+    "id": 395,
+    "tag": "DX_NAME",
+    "text": "thickened",
+    "start_offset": 7155,
+    "end_offset": 7164
+  },
+  {
+    "id": 397,
+    "tag": "DX_NAME",
+    "text": "aortic stenosis",
+    "start_offset": 7169,
+    "end_offset": 7184
+  },
+  {
+    "id": 399,
+    "tag": "DX_NAME",
+    "text": "aortic\nregurgitation",
+    "start_offset": 7204,
+    "end_offset": 7224
+  },
+  {
+    "id": 401,
+    "tag": "DX_NAME",
+    "text": "thickened",
+    "start_offset": 7271,
+    "end_offset": 7280
+  },
+  {
+    "id": 403,
+    "tag": "DX_NAME",
+    "text": "mitral regurgitation",
+    "start_offset": 7290,
+    "end_offset": 7310
+  },
+  {
+    "id": 406,
+    "tag": "DX_NAME",
+    "text": "not well seen",
+    "start_offset": 7369,
+    "end_offset": 7382
+  },
+  {
+    "id": 408,
+    "tag": "DX_NAME",
+    "text": "pericardial effusion",
+    "start_offset": 7415,
+    "end_offset": 7435
+  },
+  {
+    "id": 411,
+    "tag": "DX_NAME",
+    "text": "significant changes",
+    "start_offset": 7591,
+    "end_offset": 7610
+  },
+  {
+    "id": 412,
+    "tag": "DX_NAME",
+    "text": "enlarging pericardial effusion",
+    "start_offset": 7630,
+    "end_offset": 7660
+  },
+  {
+    "id": 417,
+    "tag": "DX_NAME",
+    "text": "left ventricular hypertrophy",
+    "start_offset": 7698,
+    "end_offset": 7726
+  },
+  {
+    "id": 419,
+    "tag": "DX_NAME",
+    "text": "left\nventricular cavity is very small",
+    "start_offset": 7732,
+    "end_offset": 7769
+  },
+  {
+    "id": 421,
+    "tag": "DX_NAME",
+    "text": "Left ventricular systolic\nfunction is hyperdynamic",
+    "start_offset": 7771,
+    "end_offset": 7821
+  },
+  {
+    "id": 424,
+    "tag": "DX_NAME",
+    "text": "pericardial\neffusion",
+    "start_offset": 7844,
+    "end_offset": 7864
+  },
+  {
+    "id": 429,
+    "tag": "DX_NAME",
+    "text": "right-sided dual-chamber pacemaker still ends\nin expected\nposition",
+    "start_offset": 7905,
+    "end_offset": 7971
+  },
+  {
+    "id": 430,
+    "tag": "DX_NAME",
+    "text": "pneumothorax",
+    "start_offset": 7985,
+    "end_offset": 7997
+  },
+  {
+    "id": 432,
+    "tag": "DX_NAME",
+    "text": "bilateral pleural\neffusion",
+    "start_offset": 8005,
+    "end_offset": 8031
+  },
+  {
+    "id": 433,
+    "tag": "DX_NAME",
+    "text": "Hyperinflation",
+    "start_offset": 8055,
+    "end_offset": 8069
+  },
+  {
+    "id": 435,
+    "tag": "DX_NAME",
+    "text": "cardiomediastinal\nsilhouette is stable",
+    "start_offset": 8088,
+    "end_offset": 8126
+  },
+  {
+    "id": 436,
+    "tag": "DX_NAME",
+    "text": "other change",
+    "start_offset": 8140,
+    "end_offset": 8152
+  },
+  {
+    "id": 438,
+    "tag": "DX_NAME",
+    "text": "Baseline artifact",
+    "start_offset": 8160,
+    "end_offset": 8177
+  },
+  {
+    "id": 439,
+    "tag": "DX_NAME",
+    "text": "Sinus or atrial paced or ventricular paced\nrhythm",
+    "start_offset": 8179,
+    "end_offset": 8228
+  },
+  {
+    "id": 445,
+    "tag": "DX_NAME",
+    "text": "atrial pacing",
+    "start_offset": 8276,
+    "end_offset": 8289
+  },
+  {
+    "id": 448,
+    "tag": "DX_NAME",
+    "text": "complete heart block",
+    "start_offset": 8364,
+    "end_offset": 8384
+  },
+  {
+    "id": 455,
+    "tag": "DX_NAME",
+    "text": "device infection",
+    "start_offset": 8445,
+    "end_offset": 8461
+  },
+  {
+    "id": 456,
+    "tag": "DX_NAME",
+    "text": "device infection",
+    "start_offset": 8491,
+    "end_offset": 8507
+  },
+  {
+    "id": 458,
+    "tag": "DX_NAME",
+    "text": "infection of the pacer pocket",
+    "start_offset": 8566,
+    "end_offset": 8595
+  },
+  {
+    "id": 459,
+    "tag": "DX_NAME",
+    "text": "lead\nfibrosis",
+    "start_offset": 8600,
+    "end_offset": 8613
+  },
+  {
+    "id": 465,
+    "tag": "DX_NAME",
+    "text": "Infected pacemaker",
+    "start_offset": 8758,
+    "end_offset": 8776
+  },
+  {
+    "id": 466,
+    "tag": "DX_NAME",
+    "text": "fevers",
+    "start_offset": 8869,
+    "end_offset": 8875
+  },
+  {
+    "id": 467,
+    "tag": "DX_NAME",
+    "text": "chills",
+    "start_offset": 8879,
+    "end_offset": 8885
+  },
+  {
+    "id": 468,
+    "tag": "DX_NAME",
+    "text": "pain",
+    "start_offset": 8912,
+    "end_offset": 8916
+  },
+  {
+    "id": 476,
+    "tag": "DX_NAME",
+    "text": "hypotensive",
+    "start_offset": 9132,
+    "end_offset": 9143
+  },
+  {
+    "id": 478,
+    "tag": "GENERIC_NAME",
+    "text": "NS",
+    "start_offset": 9185,
+    "end_offset": 9187
+  },
+  {
+    "id": 480,
+    "tag": "DX_NAME",
+    "text": "left-sided chest pain",
+    "start_offset": 9244,
+    "end_offset": 9265
+  },
+  {
+    "id": 481,
+    "tag": "DX_NAME",
+    "text": "pain",
+    "start_offset": 9277,
+    "end_offset": 9281
+  },
+  {
+    "id": 482,
+    "tag": "DX_NAME",
+    "text": "tingling",
+    "start_offset": 9286,
+    "end_offset": 9294
+  },
+  {
+    "id": 484,
+    "tag": "DX_NAME",
+    "text": "weakness",
+    "start_offset": 9358,
+    "end_offset": 9366
+  },
+  {
+    "id": 485,
+    "tag": "DX_NAME",
+    "text": "numbness",
+    "start_offset": 9370,
+    "end_offset": 9378
+  },
+  {
+    "id": 487,
+    "tag": "DX_NAME",
+    "text": "pains",
+    "start_offset": 9397,
+    "end_offset": 9402
+  },
+  {
+    "id": 489,
+    "tag": "DX_NAME",
+    "text": "V-pacing",
+    "start_offset": 9432,
+    "end_offset": 9440
+  },
+  {
+    "id": 491,
+    "tag": "DX_NAME",
+    "text": "effusion",
+    "start_offset": 9479,
+    "end_offset": 9487
+  },
+  {
+    "id": 492,
+    "tag": "DX_NAME",
+    "text": "depressed ventricular function",
+    "start_offset": 9491,
+    "end_offset": 9521
+  },
+  {
+    "id": 495,
+    "tag": "DX_NAME",
+    "text": "unremarkable",
+    "start_offset": 9536,
+    "end_offset": 9548
+  },
+  {
+    "id": 497,
+    "tag": "GENERIC_NAME",
+    "text": "Linezolid",
+    "start_offset": 9632,
+    "end_offset": 9641
+  },
+  {
+    "id": 502,
+    "tag": "DX_NAME",
+    "text": "complication",
+    "start_offset": 9778,
+    "end_offset": 9790
+  },
+  {
+    "id": 505,
+    "tag": "GENERIC_NAME",
+    "text": "linezolid",
+    "start_offset": 9940,
+    "end_offset": 9949
+  },
+  {
+    "id": 510,
+    "tag": "DX_NAME",
+    "text": "complication",
+    "start_offset": 10055,
+    "end_offset": 10067
+  },
+  {
+    "id": 512,
+    "tag": "DX_NAME",
+    "text": "PTX",
+    "start_offset": 10084,
+    "end_offset": 10087
+  },
+  {
+    "id": 513,
+    "tag": "DX_NAME",
+    "text": "leads in proper position",
+    "start_offset": 10092,
+    "end_offset": 10116
+  },
+  {
+    "id": 515,
+    "tag": "DX_NAME",
+    "text": "coag-neg staph",
+    "start_offset": 10152,
+    "end_offset": 10166
+  },
+  {
+    "id": 517,
+    "tag": "DX_NAME",
+    "text": "afebrile",
+    "start_offset": 10257,
+    "end_offset": 10265
+  },
+  {
+    "id": 518,
+    "tag": "DX_NAME",
+    "text": "pacemaker was working properly",
+    "start_offset": 10270,
+    "end_offset": 10300
+  },
+  {
+    "id": 519,
+    "tag": "DX_NAME",
+    "text": "complete heart block",
+    "start_offset": 10305,
+    "end_offset": 10325
+  },
+  {
+    "id": 521,
+    "tag": "DX_NAME",
+    "text": "rhythm",
+    "start_offset": 10327,
+    "end_offset": 10333
+  },
+  {
+    "id": 530,
+    "tag": "DX_NAME",
+    "text": "complication",
+    "start_offset": 10576,
+    "end_offset": 10588
+  },
+  {
+    "id": 532,
+    "tag": "DX_NAME",
+    "text": "CAD",
+    "start_offset": 10631,
+    "end_offset": 10634
+  },
+  {
+    "id": 533,
+    "tag": "DX_NAME",
+    "text": "CAD",
+    "start_offset": 10650,
+    "end_offset": 10653
+  },
+  {
+    "id": 536,
+    "tag": "DX_NAME",
+    "text": "chest pain",
+    "start_offset": 10675,
+    "end_offset": 10685
+  },
+  {
+    "id": 537,
+    "tag": "GENERIC_NAME",
+    "text": "ASA",
+    "start_offset": 10717,
+    "end_offset": 10720
+  },
+  {
+    "id": 541,
+    "tag": "DX_NAME",
+    "text": "global LV hypokinesis",
+    "start_offset": 10785,
+    "end_offset": 10806
+  },
+  {
+    "id": 543,
+    "tag": "DX_NAME",
+    "text": "euvolemic",
+    "start_offset": 10831,
+    "end_offset": 10840
+  },
+  {
+    "id": 544,
+    "tag": "DX_NAME",
+    "text": "hypertension",
+    "start_offset": 10845,
+    "end_offset": 10857
+  },
+  {
+    "id": 546,
+    "tag": "DX_NAME",
+    "text": "hypotension",
+    "start_offset": 10929,
+    "end_offset": 10940
+  },
+  {
+    "id": 547,
+    "tag": "DX_NAME",
+    "text": "pressures had\nstabilzed",
+    "start_offset": 10952,
+    "end_offset": 10975
+  },
+  {
+    "id": 548,
+    "tag": "GENERIC_NAME",
+    "text": "lisinopril",
+    "start_offset": 10996,
+    "end_offset": 11006
+  },
+  {
+    "id": 549,
+    "tag": "GENERIC_NAME",
+    "text": "metoprolol succinate",
+    "start_offset": 11021,
+    "end_offset": 11041
+  },
+  {
+    "id": 551,
+    "tag": "DX_NAME",
+    "text": "dyslipidemia",
+    "start_offset": 11078,
+    "end_offset": 11090
+  },
+  {
+    "id": 553,
+    "tag": "DX_NAME",
+    "text": "diabetes",
+    "start_offset": 11127,
+    "end_offset": 11135
+  },
+  {
+    "id": 554,
+    "tag": "BRAND_NAME",
+    "text": "Actos",
+    "start_offset": 11161,
+    "end_offset": 11166
+  },
+  {
+    "id": 557,
+    "tag": "DX_NAME",
+    "text": "GERD",
+    "start_offset": 11221,
+    "end_offset": 11225
+  },
+  {
+    "id": 559,
+    "tag": "DX_NAME",
+    "text": "BPH",
+    "start_offset": 11258,
+    "end_offset": 11261
+  },
+  {
+    "id": 560,
+    "tag": "BRAND_NAME",
+    "text": "flomax",
+    "start_offset": 11268,
+    "end_offset": 11274
+  },
+  {
+    "id": 561,
+    "tag": "DX_NAME",
+    "text": "hypotension",
+    "start_offset": 11306,
+    "end_offset": 11317
+  },
+  {
+    "id": 563,
+    "tag": "GENERIC_NAME",
+    "text": "Lisinopril",
+    "start_offset": 11373,
+    "end_offset": 11383
+  },
+  {
+    "id": 564,
+    "tag": "GENERIC_NAME",
+    "text": "Lovastatin",
+    "start_offset": 11395,
+    "end_offset": 11405
+  },
+  {
+    "id": 565,
+    "tag": "GENERIC_NAME",
+    "text": "Metoprolol succinate",
+    "start_offset": 11417,
+    "end_offset": 11437
+  },
+  {
+    "id": 566,
+    "tag": "BRAND_NAME",
+    "text": "Actos",
+    "start_offset": 11451,
+    "end_offset": 11456
+  },
+  {
+    "id": 567,
+    "tag": "BRAND_NAME",
+    "text": "Zantac",
+    "start_offset": 11468,
+    "end_offset": 11474
+  },
+  {
+    "id": 568,
+    "tag": "BRAND_NAME",
+    "text": "Flomax",
+    "start_offset": 11491,
+    "end_offset": 11497
+  },
+  {
+    "id": 569,
+    "tag": "GENERIC_NAME",
+    "text": "Aspirin",
+    "start_offset": 11510,
+    "end_offset": 11517
+  },
+  {
+    "id": 570,
+    "tag": "GENERIC_NAME",
+    "text": "Vitamin C",
+    "start_offset": 11531,
+    "end_offset": 11540
+  },
+  {
+    "id": 571,
+    "tag": "GENERIC_NAME",
+    "text": "Vitamin B12",
+    "start_offset": 11553,
+    "end_offset": 11564
+  },
+  {
+    "id": 572,
+    "tag": "GENERIC_NAME",
+    "text": "Glucosamine-Chondroitin",
+    "start_offset": 11578,
+    "end_offset": 11601
+  },
+  {
+    "id": 573,
+    "tag": "GENERIC_NAME",
+    "text": "Loratadine",
+    "start_offset": 11620,
+    "end_offset": 11630
+  },
+  {
+    "id": 574,
+    "tag": "GENERIC_NAME",
+    "text": "Multivitamin",
+    "start_offset": 11640,
+    "end_offset": 11652
+  },
+  {
+    "id": 575,
+    "tag": "BRAND_NAME",
+    "text": "Aleve",
+    "start_offset": 11659,
+    "end_offset": 11664
+  },
+  {
+    "id": 576,
+    "tag": "GENERIC_NAME",
+    "text": "Vitamin E",
+    "start_offset": 11681,
+    "end_offset": 11690
+  },
+  {
+    "id": 578,
+    "tag": "GENERIC_NAME",
+    "text": "Aspirin",
+    "start_offset": 11733,
+    "end_offset": 11740
+  },
+  {
+    "id": 579,
+    "tag": "BRAND_NAME",
+    "text": "Tylenol",
+    "start_offset": 11796,
+    "end_offset": 11803
+  },
+  {
+    "id": 580,
+    "tag": "DX_NAME",
+    "text": "pain",
+    "start_offset": 11869,
+    "end_offset": 11873
+  },
+  {
+    "id": 581,
+    "tag": "GENERIC_NAME",
+    "text": "Lovastatin",
+    "start_offset": 11878,
+    "end_offset": 11888
+  },
+  {
+    "id": 582,
+    "tag": "GENERIC_NAME",
+    "text": "Pioglitazone",
+    "start_offset": 11938,
+    "end_offset": 11950
+  },
+  {
+    "id": 583,
+    "tag": "GENERIC_NAME",
+    "text": "Ranitidine HCl",
+    "start_offset": 12005,
+    "end_offset": 12019
+  },
+  {
+    "id": 584,
+    "tag": "DX_NAME",
+    "text": "indigestion",
+    "start_offset": 12085,
+    "end_offset": 12096
+  },
+  {
+    "id": 585,
+    "tag": "GENERIC_NAME",
+    "text": "Metoprolol Succinate",
+    "start_offset": 12101,
+    "end_offset": 12121
+  },
+  {
+    "id": 586,
+    "tag": "GENERIC_NAME",
+    "text": "Ascorbic Acid",
+    "start_offset": 12217,
+    "end_offset": 12230
+  },
+  {
+    "id": 587,
+    "tag": "GENERIC_NAME",
+    "text": "Vitamin E",
+    "start_offset": 12286,
+    "end_offset": 12295
+  },
+  {
+    "id": 588,
+    "tag": "GENERIC_NAME",
+    "text": "Cyanocobalamin",
+    "start_offset": 12351,
+    "end_offset": 12365
+  },
+  {
+    "id": 589,
+    "tag": "GENERIC_NAME",
+    "text": "Loratadine",
+    "start_offset": 12423,
+    "end_offset": 12433
+  },
+  {
+    "id": 590,
+    "tag": "GENERIC_NAME",
+    "text": "Multivitamin",
+    "start_offset": 12486,
+    "end_offset": 12498
+  },
+  {
+    "id": 591,
+    "tag": "GENERIC_NAME",
+    "text": "Tamsulosin",
+    "start_offset": 12552,
+    "end_offset": 12562
+  },
+  {
+    "id": 592,
+    "tag": "GENERIC_NAME",
+    "text": "Lisinopril",
+    "start_offset": 12665,
+    "end_offset": 12675
+  },
+  {
+    "id": 600,
+    "tag": "GENERIC_NAME",
+    "text": "Linezolid",
+    "start_offset": 13114,
+    "end_offset": 13123
+  },
+  {
+    "id": 601,
+    "tag": "DX_NAME",
+    "text": "Complete Heart Block",
+    "start_offset": 13369,
+    "end_offset": 13389
+  },
+  {
+    "id": 604,
+    "tag": "DX_NAME",
+    "text": "Pacemaker site infection",
+    "start_offset": 13390,
+    "end_offset": 13414
+  },
+  {
+    "id": 606,
+    "tag": "DX_NAME",
+    "text": "pacemaker pocket infection",
+    "start_offset": 13482,
+    "end_offset": 13508
+  },
+  {
+    "id": 611,
+    "tag": "GENERIC_NAME",
+    "text": "Linezolid",
+    "start_offset": 13632,
+    "end_offset": 13641
+  },
+  {
+    "id": 613,
+    "tag": "DX_NAME",
+    "text": "infection",
+    "start_offset": 13667,
+    "end_offset": 13676
+  },
+  {
+    "id": 614,
+    "tag": "DX_NAME",
+    "text": "new pacemaker",
+    "start_offset": 13753,
+    "end_offset": 13766
+  },
+  {
+    "id": 615,
+    "tag": "DX_NAME",
+    "text": "old pacemaker site",
+    "start_offset": 13775,
+    "end_offset": 13793
+  },
+  {
+    "id": 620,
+    "tag": "DX_NAME",
+    "text": "left chest wound",
+    "start_offset": 13928,
+    "end_offset": 13944
+  },
+  {
+    "id": 622,
+    "tag": "GENERIC_NAME",
+    "text": "Linezolid",
+    "start_offset": 14049,
+    "end_offset": 14058
+  },
+  {
+    "id": 624,
+    "tag": "DX_NAME",
+    "text": "pocket infection",
+    "start_offset": 14087,
+    "end_offset": 14103
+  },
+  {
+    "id": 626,
+    "tag": "GENERIC_NAME",
+    "text": "Lisinopril",
+    "start_offset": 14215,
+    "end_offset": 14225
+  },
+  {
+    "id": 630,
+    "tag": "DX_NAME",
+    "text": "dressings fall",
+    "start_offset": 14475,
+    "end_offset": 14489
+  },
+  {
+    "id": 631,
+    "tag": "DX_NAME",
+    "text": "dressings fall off",
+    "start_offset": 14475,
+    "end_offset": 14493
+  },
+  {
+    "id": 638,
+    "tag": "DX_NAME",
+    "text": "fevers",
+    "start_offset": 14681,
+    "end_offset": 14687
+  },
+  {
+    "id": 639,
+    "tag": "DX_NAME",
+    "text": "chills",
+    "start_offset": 14689,
+    "end_offset": 14695
+  },
+  {
+    "id": 640,
+    "tag": "DX_NAME",
+    "text": "sweating",
+    "start_offset": 14697,
+    "end_offset": 14705
+  },
+  {
+    "id": 641,
+    "tag": "DX_NAME",
+    "text": "redness",
+    "start_offset": 14718,
+    "end_offset": 14725
+  },
+  {
+    "id": 642,
+    "tag": "DX_NAME",
+    "text": "pain",
+    "start_offset": 14729,
+    "end_offset": 14733
+  },
+  {
+    "id": 644,
+    "tag": "DX_NAME",
+    "text": "light\nheadedness",
+    "start_offset": 14756,
+    "end_offset": 14772
+  },
+  {
+    "id": 646,
+    "tag": "DX_NAME",
+    "text": "chest pain",
+    "start_offset": 14774,
+    "end_offset": 14784
+  },
+  {
+    "id": 647,
+    "tag": "DX_NAME",
+    "text": "symptoms",
+    "start_offset": 14807,
+    "end_offset": 14815
+  },
+  {
+    "id": 652,
+    "tag": "ROUTE_OR_MODE",
+    "text": "IV",
+    "start_offset": 1500,
+    "end_offset": 1502
+  },
+  {
+    "id": 654,
+    "tag": "ROUTE_OR_MODE",
+    "text": "IV",
+    "start_offset": 1624,
+    "end_offset": 1626
+  },
+  {
+    "id": 665,
+    "tag": "DOSAGE",
+    "text": "200cc",
+    "start_offset": 2434,
+    "end_offset": 2439
+  },
+  {
+    "id": 666,
+    "tag": "ROUTE_OR_MODE",
+    "text": "IVF",
+    "start_offset": 2443,
+    "end_offset": 2446
+  },
+  {
+    "id": 667,
+    "tag": "FORM",
+    "text": "bolus",
+    "start_offset": 2447,
+    "end_offset": 2452
+  },
+  {
+    "id": 676,
+    "tag": "ROUTE_OR_MODE",
+    "text": "IV",
+    "start_offset": 2874,
+    "end_offset": 2876
+  },
+  {
+    "id": 678,
+    "tag": "ROUTE_OR_MODE",
+    "text": "IV",
+    "start_offset": 3944,
+    "end_offset": 3946
+  },
+  {
+    "id": 680,
+    "tag": "ROUTE_OR_MODE",
+    "text": "IV",
+    "start_offset": 4053,
+    "end_offset": 4055
+  },
+  {
+    "id": 681,
+    "tag": "FREQUENCY",
+    "text": "occasion",
+    "start_offset": 4211,
+    "end_offset": 4219
+  },
+  {
+    "id": 779,
+    "tag": "DOSAGE",
+    "text": "200cc",
+    "start_offset": 9179,
+    "end_offset": 9184
+  },
+  {
+    "id": 780,
+    "tag": "ROUTE_OR_MODE",
+    "text": "IVF",
+    "start_offset": 9188,
+    "end_offset": 9191
+  },
+  {
+    "id": 781,
+    "tag": "FORM",
+    "text": "bolus",
+    "start_offset": 9192,
+    "end_offset": 9197
+  },
+  {
+    "id": 792,
+    "tag": "ROUTE_OR_MODE",
+    "text": "IV",
+    "start_offset": 9629,
+    "end_offset": 9631
+  },
+  {
+    "id": 794,
+    "tag": "DURATION",
+    "text": "2 weeks",
+    "start_offset": 9929,
+    "end_offset": 9936
+  },
+  {
+    "id": 799,
+    "tag": "DOSAGE",
+    "text": "10mg",
+    "start_offset": 11007,
+    "end_offset": 11011
+  },
+  {
+    "id": 800,
+    "tag": "DOSAGE",
+    "text": "12.5mg",
+    "start_offset": 11042,
+    "end_offset": 11048
+  },
+  {
+    "id": 801,
+    "tag": "DOSAGE",
+    "text": "20mg",
+    "start_offset": 11384,
+    "end_offset": 11388
+  },
+  {
+    "id": 802,
+    "tag": "FREQUENCY",
+    "text": "daily",
+    "start_offset": 11389,
+    "end_offset": 11394
+  },
+  {
+    "id": 803,
+    "tag": "DOSAGE",
+    "text": "20mg",
+    "start_offset": 11406,
+    "end_offset": 11410
+  },
+  {
+    "id": 804,
+    "tag": "FREQUENCY",
+    "text": "daily",
+    "start_offset": 11411,
+    "end_offset": 11416
+  },
+  {
+    "id": 805,
+    "tag": "DOSAGE",
+    "text": "12.5mg",
+    "start_offset": 11438,
+    "end_offset": 11444
+  },
+  {
+    "id": 806,
+    "tag": "FREQUENCY",
+    "text": "daily",
+    "start_offset": 11445,
+    "end_offset": 11450
+  },
+  {
+    "id": 807,
+    "tag": "DOSAGE",
+    "text": "15mg",
+    "start_offset": 11457,
+    "end_offset": 11461
+  },
+  {
+    "id": 808,
+    "tag": "FREQUENCY",
+    "text": "daily",
+    "start_offset": 11462,
+    "end_offset": 11467
+  },
+  {
+    "id": 809,
+    "tag": "DOSAGE",
+    "text": "150mg",
+    "start_offset": 11475,
+    "end_offset": 11480
+  },
+  {
+    "id": 810,
+    "tag": "FREQUENCY",
+    "text": "daily PRN",
+    "start_offset": 11481,
+    "end_offset": 11490
+  },
+  {
+    "id": 811,
+    "tag": "DOSAGE",
+    "text": "0.4mg",
+    "start_offset": 11498,
+    "end_offset": 11503
+  },
+  {
+    "id": 812,
+    "tag": "FREQUENCY",
+    "text": "daily",
+    "start_offset": 11504,
+    "end_offset": 11509
+  },
+  {
+    "id": 813,
+    "tag": "DOSAGE",
+    "text": "325 mg",
+    "start_offset": 11518,
+    "end_offset": 11524
+  },
+  {
+    "id": 814,
+    "tag": "FREQUENCY",
+    "text": "daily",
+    "start_offset": 11525,
+    "end_offset": 11530
+  },
+  {
+    "id": 815,
+    "tag": "DOSAGE",
+    "text": "500mg",
+    "start_offset": 11541,
+    "end_offset": 11546
+  },
+  {
+    "id": 816,
+    "tag": "FREQUENCY",
+    "text": "daily",
+    "start_offset": 11547,
+    "end_offset": 11552
+  },
+  {
+    "id": 817,
+    "tag": "DOSAGE",
+    "text": "500mcg",
+    "start_offset": 11565,
+    "end_offset": 11571
+  },
+  {
+    "id": 818,
+    "tag": "FREQUENCY",
+    "text": "daily",
+    "start_offset": 11572,
+    "end_offset": 11577
+  },
+  {
+    "id": 819,
+    "tag": "DOSAGE",
+    "text": "500mg-400mg",
+    "start_offset": 11602,
+    "end_offset": 11613
+  },
+  {
+    "id": 820,
+    "tag": "FREQUENCY",
+    "text": "daily",
+    "start_offset": 11614,
+    "end_offset": 11619
+  },
+  {
+    "id": 821,
+    "tag": "DOSAGE",
+    "text": "10mg",
+    "start_offset": 11631,
+    "end_offset": 11635
+  },
+  {
+    "id": 822,
+    "tag": "FREQUENCY",
+    "text": "QHS",
+    "start_offset": 11636,
+    "end_offset": 11639
+  },
+  {
+    "id": 823,
+    "tag": "FREQUENCY",
+    "text": "daily",
+    "start_offset": 11653,
+    "end_offset": 11658
+  },
+  {
+    "id": 824,
+    "tag": "DOSAGE",
+    "text": "220mg",
+    "start_offset": 11665,
+    "end_offset": 11670
+  },
+  {
+    "id": 825,
+    "tag": "FREQUENCY",
+    "text": "daily PRN",
+    "start_offset": 11671,
+    "end_offset": 11680
+  },
+  {
+    "id": 826,
+    "tag": "DOSAGE",
+    "text": "400unit",
+    "start_offset": 11691,
+    "end_offset": 11698
+  },
+  {
+    "id": 827,
+    "tag": "FREQUENCY",
+    "text": "daily",
+    "start_offset": 11699,
+    "end_offset": 11704
+  },
+  {
+    "id": 828,
+    "tag": "STRENGTH",
+    "text": "325 mg",
+    "start_offset": 11741,
+    "end_offset": 11747
+  },
+  {
+    "id": 829,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 11748,
+    "end_offset": 11754
+  },
+  {
+    "id": 830,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 11760,
+    "end_offset": 11774
+  },
+  {
+    "id": 831,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 11775,
+    "end_offset": 11777
+  },
+  {
+    "id": 832,
+    "tag": "FREQUENCY",
+    "text": "DAILY",
+    "start_offset": 11778,
+    "end_offset": 11783
+  },
+  {
+    "id": 833,
+    "tag": "FREQUENCY",
+    "text": "Daily",
+    "start_offset": 11785,
+    "end_offset": 11790
+  },
+  {
+    "id": 834,
+    "tag": "STRENGTH",
+    "text": "325 mg",
+    "start_offset": 11804,
+    "end_offset": 11810
+  },
+  {
+    "id": 835,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 11811,
+    "end_offset": 11817
+  },
+  {
+    "id": 836,
+    "tag": "DOSAGE",
+    "text": "1-2 Tablets",
+    "start_offset": 11823,
+    "end_offset": 11834
+  },
+  {
+    "id": 837,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 11835,
+    "end_offset": 11837
+  },
+  {
+    "id": 838,
+    "tag": "FREQUENCY",
+    "text": "four times a day as\nneeded",
+    "start_offset": 11838,
+    "end_offset": 11864
+  },
+  {
+    "id": 839,
+    "tag": "STRENGTH",
+    "text": "20 mg",
+    "start_offset": 11889,
+    "end_offset": 11894
+  },
+  {
+    "id": 840,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 11895,
+    "end_offset": 11901
+  },
+  {
+    "id": 841,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 11907,
+    "end_offset": 11921
+  },
+  {
+    "id": 842,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 11922,
+    "end_offset": 11924
+  },
+  {
+    "id": 843,
+    "tag": "FREQUENCY",
+    "text": "daily",
+    "start_offset": 11925,
+    "end_offset": 11930
+  },
+  {
+    "id": 844,
+    "tag": "STRENGTH",
+    "text": "15 mg",
+    "start_offset": 11951,
+    "end_offset": 11956
+  },
+  {
+    "id": 845,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 11957,
+    "end_offset": 11963
+  },
+  {
+    "id": 846,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 11969,
+    "end_offset": 11983
+  },
+  {
+    "id": 847,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 11984,
+    "end_offset": 11986
+  },
+  {
+    "id": 848,
+    "tag": "FREQUENCY",
+    "text": "DAILY",
+    "start_offset": 11987,
+    "end_offset": 11992
+  },
+  {
+    "id": 849,
+    "tag": "FREQUENCY",
+    "text": "Daily",
+    "start_offset": 11994,
+    "end_offset": 11999
+  },
+  {
+    "id": 850,
+    "tag": "STRENGTH",
+    "text": "150 mg",
+    "start_offset": 12020,
+    "end_offset": 12026
+  },
+  {
+    "id": 851,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 12027,
+    "end_offset": 12033
+  },
+  {
+    "id": 852,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 12039,
+    "end_offset": 12053
+  },
+  {
+    "id": 853,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 12054,
+    "end_offset": 12056
+  },
+  {
+    "id": 854,
+    "tag": "FREQUENCY",
+    "text": "DAILY\n(Daily) as needed",
+    "start_offset": 12057,
+    "end_offset": 12080
+  },
+  {
+    "id": 855,
+    "tag": "STRENGTH",
+    "text": "25 mg",
+    "start_offset": 12122,
+    "end_offset": 12127
+  },
+  {
+    "id": 856,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 12128,
+    "end_offset": 12134
+  },
+  {
+    "id": 857,
+    "tag": "FORM",
+    "text": "Sustained Release 24 hr",
+    "start_offset": 12135,
+    "end_offset": 12158
+  },
+  {
+    "id": 858,
+    "tag": "DOSAGE",
+    "text": "0.5 Tablet",
+    "start_offset": 12164,
+    "end_offset": 12174
+  },
+  {
+    "id": 859,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 12199,
+    "end_offset": 12201
+  },
+  {
+    "id": 860,
+    "tag": "FREQUENCY",
+    "text": "once a day",
+    "start_offset": 12202,
+    "end_offset": 12212
+  },
+  {
+    "id": 861,
+    "tag": "STRENGTH",
+    "text": "500 mg",
+    "start_offset": 12231,
+    "end_offset": 12237
+  },
+  {
+    "id": 862,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 12238,
+    "end_offset": 12244
+  },
+  {
+    "id": 863,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 12250,
+    "end_offset": 12264
+  },
+  {
+    "id": 864,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 12265,
+    "end_offset": 12267
+  },
+  {
+    "id": 865,
+    "tag": "FREQUENCY",
+    "text": "DAILY",
+    "start_offset": 12268,
+    "end_offset": 12273
+  },
+  {
+    "id": 866,
+    "tag": "FREQUENCY",
+    "text": "Daily",
+    "start_offset": 12275,
+    "end_offset": 12280
+  },
+  {
+    "id": 867,
+    "tag": "STRENGTH",
+    "text": "400 unit",
+    "start_offset": 12296,
+    "end_offset": 12304
+  },
+  {
+    "id": 868,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 12305,
+    "end_offset": 12311
+  },
+  {
+    "id": 869,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 12317,
+    "end_offset": 12331
+  },
+  {
+    "id": 870,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 12332,
+    "end_offset": 12334
+  },
+  {
+    "id": 871,
+    "tag": "FREQUENCY",
+    "text": "once a day",
+    "start_offset": 12335,
+    "end_offset": 12345
+  },
+  {
+    "id": 872,
+    "tag": "STRENGTH",
+    "text": "500 mcg",
+    "start_offset": 12366,
+    "end_offset": 12373
+  },
+  {
+    "id": 873,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 12374,
+    "end_offset": 12380
+  },
+  {
+    "id": 874,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 12386,
+    "end_offset": 12400
+  },
+  {
+    "id": 875,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 12401,
+    "end_offset": 12403
+  },
+  {
+    "id": 876,
+    "tag": "FREQUENCY",
+    "text": "DAILY",
+    "start_offset": 12404,
+    "end_offset": 12409
+  },
+  {
+    "id": 877,
+    "tag": "FREQUENCY",
+    "text": "Daily",
+    "start_offset": 12411,
+    "end_offset": 12416
+  },
+  {
+    "id": 878,
+    "tag": "STRENGTH",
+    "text": "10 mg",
+    "start_offset": 12434,
+    "end_offset": 12439
+  },
+  {
+    "id": 879,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 12440,
+    "end_offset": 12446
+  },
+  {
+    "id": 880,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 12452,
+    "end_offset": 12466
+  },
+  {
+    "id": 881,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 12467,
+    "end_offset": 12469
+  },
+  {
+    "id": 882,
+    "tag": "FREQUENCY",
+    "text": "at bedtime",
+    "start_offset": 12470,
+    "end_offset": 12480
+  },
+  {
+    "id": 883,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 12503,
+    "end_offset": 12509
+  },
+  {
+    "id": 884,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 12515,
+    "end_offset": 12529
+  },
+  {
+    "id": 885,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 12530,
+    "end_offset": 12532
+  },
+  {
+    "id": 886,
+    "tag": "FREQUENCY",
+    "text": "DAILY",
+    "start_offset": 12533,
+    "end_offset": 12538
+  },
+  {
+    "id": 887,
+    "tag": "FREQUENCY",
+    "text": "Daily",
+    "start_offset": 12540,
+    "end_offset": 12545
+  },
+  {
+    "id": 888,
+    "tag": "STRENGTH",
+    "text": "0.4 mg",
+    "start_offset": 12563,
+    "end_offset": 12569
+  },
+  {
+    "id": 889,
+    "tag": "FORM",
+    "text": "Capsule",
+    "start_offset": 12570,
+    "end_offset": 12577
+  },
+  {
+    "id": 890,
+    "tag": "FORM",
+    "text": "Sust. Release 24 hr",
+    "start_offset": 12579,
+    "end_offset": 12598
+  },
+  {
+    "id": 891,
+    "tag": "DOSAGE",
+    "text": "One (1)\nCapsule",
+    "start_offset": 12604,
+    "end_offset": 12619
+  },
+  {
+    "id": 892,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 12641,
+    "end_offset": 12643
+  },
+  {
+    "id": 893,
+    "tag": "FREQUENCY",
+    "text": "HS",
+    "start_offset": 12644,
+    "end_offset": 12646
+  },
+  {
+    "id": 894,
+    "tag": "FREQUENCY",
+    "text": "at bedtime",
+    "start_offset": 12648,
+    "end_offset": 12658
+  },
+  {
+    "id": 895,
+    "tag": "STRENGTH",
+    "text": "10 mg",
+    "start_offset": 12676,
+    "end_offset": 12681
+  },
+  {
+    "id": 896,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 12682,
+    "end_offset": 12688
+  },
+  {
+    "id": 897,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 12694,
+    "end_offset": 12708
+  },
+  {
+    "id": 898,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 12709,
+    "end_offset": 12711
+  },
+  {
+    "id": 899,
+    "tag": "FREQUENCY",
+    "text": "DAILY",
+    "start_offset": 12712,
+    "end_offset": 12717
+  },
+  {
+    "id": 900,
+    "tag": "FREQUENCY",
+    "text": "Daily",
+    "start_offset": 12719,
+    "end_offset": 12724
+  },
+  {
+    "id": 901,
+    "tag": "STRENGTH",
+    "text": "600 mg",
+    "start_offset": 13124,
+    "end_offset": 13130
+  },
+  {
+    "id": 902,
+    "tag": "FORM",
+    "text": "Tablet",
+    "start_offset": 13131,
+    "end_offset": 13137
+  },
+  {
+    "id": 903,
+    "tag": "DOSAGE",
+    "text": "One (1) Tablet",
+    "start_offset": 13143,
+    "end_offset": 13157
+  },
+  {
+    "id": 904,
+    "tag": "ROUTE_OR_MODE",
+    "text": "PO",
+    "start_offset": 13158,
+    "end_offset": 13160
+  },
+  {
+    "id": 905,
+    "tag": "FREQUENCY",
+    "text": "Q12H",
+    "start_offset": 13161,
+    "end_offset": 13165
+  },
+  {
+    "id": 906,
+    "tag": "FREQUENCY",
+    "text": "every\n12 hours",
+    "start_offset": 13167,
+    "end_offset": 13181
+  },
+  {
+    "id": 907,
+    "tag": "DURATION",
+    "text": "9 days",
+    "start_offset": 13187,
+    "end_offset": 13193
+  },
+  {
+    "id": 909,
+    "tag": "DOSAGE",
+    "text": "10 mg",
+    "start_offset": 14229,
+    "end_offset": 14234
+  },
+  {
+    "id": 910,
+    "tag": "FREQUENCY",
+    "text": "at night",
+    "start_offset": 14235,
+    "end_offset": 14243
+  }
+]
