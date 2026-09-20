@@ -4,7 +4,7 @@
 cd ../..
 
 # Moves Text file to the required location.
-cp -r N2C2_Files/Text_Files/ Docker_Virtual_Machines_and_Apptainer/Qwen30_Docker/
+cp -r N2C2_2018_Track_2_Data/Selected_2018_Track_2_Raw_Medical_Discharge_Summaires/ Docker_Virtual_Machines_and_Apptainer/Qwen30_Docker/
 
 # Move back to original directory.
 cd -
@@ -13,4 +13,4 @@ cd -
 docker build -t qwen30_container .
 
 # Removing Text files once container is established.
-rm -r Text_Files
+rm -r Selected_2018_Track_2_Raw_Medical_Discharge_Summaires

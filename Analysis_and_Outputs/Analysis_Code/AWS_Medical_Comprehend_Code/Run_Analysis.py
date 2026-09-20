@@ -11,7 +11,7 @@ import pandas as pd
 
 Parent_Directory = os.getcwd()
 Parent_Directory = Parent_Directory.rsplit("\\", 2)[0]
-Work_Directory = Parent_Directory + r"\All_Outputs\AWS_Outputs\Matrix_Result"
+Work_Directory = Parent_Directory + r"\Outputs\AWS_Medical_Comprehend\Matrix_Result"
 os.chdir(Work_Directory)
 dfs = []
 
@@ -79,7 +79,7 @@ for roots,dirs,files in os.walk(Work_Directory):
             
         dfs.append(Matrix)
 
-os.chdir(Parent_Directory + r"\All_Outputs\AWS_Outputs\Complete_Results")
+os.chdir(Parent_Directory + r"\Outputs\AWS_Medical_Comprehend\Matrix_Result")
 for file in range(0, len(files)):
     name = files[file].rsplit('_', 1)[0] + "_Average.csv"
     dfs[file].to_csv(name, index=False)

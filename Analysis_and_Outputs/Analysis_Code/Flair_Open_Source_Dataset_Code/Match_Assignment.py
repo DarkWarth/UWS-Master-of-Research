@@ -32,7 +32,7 @@ for i in range(len(unique_category)):
 
 # Load all records from Flair open source models.
 work_list = []
-work_path = [x[0] for x in os.walk(Work_Directory + r"\All_Outputs\Flair_Open_Source\Corrected_Label_Run")]
+work_path = [x[0] for x in os.walk(Work_Directory + r"\Outputs\Flair_Open_Source_Dataset_Models\Match_Assigned_Results")]
 for path in work_path:
     if r"Corrected_Label_Run" in path:
         if path.endswith("Label_Run"):
@@ -116,7 +116,7 @@ for Key in Keys:
     total_Detections = pd.concat([total_Detections, False_Positive])
 
 # Change location to save results.
-os.chdir(Work_Directory + r"\All_Outputs\Flair_Open_Source\Results")
+os.chdir(Work_Directory + r"\Outputs\Flair_Open_Source_Dataset_Models\Match_Assigned_Results")
 for Key in Keys:
     Run = total_Detections[total_Detections["Run"] == Key]
     Run.to_csv(Key.rsplit(".", 1)[0] + "_Results.csv", index=False)

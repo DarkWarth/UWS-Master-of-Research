@@ -11,7 +11,7 @@ import numpy as np
 
 Parent_Directory = os.getcwd()
 Parent_Directory = Parent_Directory.rsplit("\\", 3)[0]
-Work_Directory = Parent_Directory + r"\Model_Results_Outputs\All_Outputs\Flair_Open_Source\Complete_Results"
+Work_Directory = Parent_Directory + r"\Outputs\Flair_Open_Source_Dataset_Models\Individual_Complete_Results"
 
 # Changes to directory containing results in matrix format and pulls the CSV for analysis.
 os.chdir(Work_Directory)
@@ -54,30 +54,26 @@ for docs in unique_docs:
             
         Recall_Mean = np.mean(Result_Set["Recall"])
         Recall_STD = np.std(Result_Set["Recall"])
-        Recall_RSD = (Recall_STD/Recall_Mean)*100
             
         Precision_Mean = np.mean(Result_Set["Precision"])
         Precision_STD = np.std(Result_Set["Precision"])
-        Precision_RSD = (Precision_STD/Precision_Mean)*100
             
         F1_Score_Mean = np.mean(Result_Set["F1_Score"])
         F1_Score_STD = np.std(Result_Set["F1_Score"])
-        F1_Score_RSD = (Recall_STD/Recall_Mean)*100
         
-        stats_list = [Recall_Mean, Recall_STD, Recall_RSD,
-                      Precision_Mean, Precision_STD, Precision_RSD,
-                      F1_Score_Mean, F1_Score_STD, F1_Score_RSD]
+        stats_list = [Recall_Mean, Recall_STD,
+                      Precision_Mean, Precision_STD,
+                      F1_Score_Mean, F1_Score_STD]
         
         for i in range(0,3):
             Average_Stats = pd.DataFrame({'Run': [file["Run"][0].rsplit("_", 3)[0]], 'Category': [Category],
             "Evaluation Type": [stats_list_name[i]], "Mean":[stats_list[(3*i)]],
-            "Standard Deviation": [stats_list[(3*i)+1]],
-            "Relative Standard Deviation": [stats_list[(3*i)+2]]})
+            "Standard Deviation": [stats_list[(3*i)+1]]})
             
             Average_Results = pd.concat([Average_Results, Average_Stats], ignore_index=True)
 
 os.chdir("..")
-os.chdir("Result_Analytics")
+os.chdir("Complete_Result_with_Analytics")
 for docs in unique_docs:
     Result = Average_Results[Average_Results['Run'] == docs]
     Result.to_csv(docs + "_Analytics.csv", index=False)

@@ -12,7 +12,7 @@ import pandas as pd
 
 Parent_Directory = os.getcwd()
 Parent_Directory = Parent_Directory.rsplit("\\", 3)[0]
-Working_Directory = Parent_Directory + r"\Model_Results_Outputs"
+Working_Directory = Parent_Directory + r"\Analysis_Code"
 
 # Changes to directory containing Gold standard and pulls the CSV for analysis.
 os.chdir(Working_Directory)
@@ -36,7 +36,7 @@ Data_Frames = {}
 
 # Get all paths that end with Output so we can get out results.
 for path in parent_path:
-    if r"All_Outputs\AWS_Outputs" in path:
+    if r"\Outputs\AWS_Medical_Comprehend" in path:
         if path.endswith("Formatted_Annotations"):
             path_list.append(path)
 
@@ -113,5 +113,5 @@ False_Positive["Match Type"] = "False Positive"
 total_Detections = pd.concat([total_Detections, False_Positive])
 
 # Change location to save results.
-os.chdir(Working_Directory + r"\All_Outputs\AWS_Outputs\Results")
+os.chdir(Working_Directory + r"\Outputs\AWS_Medical_Comprehend\Match_Assigned_Results")
 total_Detections.to_csv("AWS_Matched_Results.csv", index=False)

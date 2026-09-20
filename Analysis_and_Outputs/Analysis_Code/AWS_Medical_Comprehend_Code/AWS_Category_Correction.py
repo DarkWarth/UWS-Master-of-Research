@@ -12,7 +12,7 @@ import pandas as pd
 # Changing to working directory and set global parent directory
 os.chdir("../../")
 Parent_Directory = os.getcwd()
-Work_Directory = Parent_Directory + r"\All_Outputs\AWS_Outputs\Selected_Annotations"
+Work_Directory = Parent_Directory + r"\Outputs\AWS_Medical_Comprehend\Raw_Selected_Annotations"
 os.chdir(Work_Directory)
 
 # Load all records from AWS Medical Comphrend.
@@ -62,6 +62,6 @@ Result["Category"] = Result["Category"].replace({"DOSAGE": "dosage"})
 Result["Category"] = Result["Category"].replace({"BRAND_NAME": "drug"})
 
 # CHanges location and saves the file.
-os.chdir(Parent_Directory + r"\All_Outputs\AWS_Outputs\Formatted_Annotations")
+os.chdir(Parent_Directory + r"\Outputs\AWS_Medical_Comprehend\Formatted_Annotations")
 name = "AWS_Corrected_Format.csv"
 Result.to_csv(name, index=False)

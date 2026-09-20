@@ -33,7 +33,7 @@ for i in range(len(unique_category)):
 
 # Load all records from Flair open source models.
 work_list = []
-work_path = [x[0] for x in os.walk(Work_Directory + r"\All_Outputs\Flair_Open_Source\Results")]
+work_path = [x[0] for x in os.walk(Work_Directory + r"\Outputs\Flair_Open_Source_Dataset_Models\Match_Assigned_Results")]
 for path in work_path:
     if path.endswith("Results"):
         continue
@@ -105,6 +105,6 @@ for path in work_list:
                 dfs.append(total_Detections)
 
                 # Change location to save results.
-                os.chdir(Work_Directory + r"\All_Outputs\Flair_Open_Source\Matrix_Results")
+                os.chdir(Work_Directory + r"\Outputs\Flair_Open_Source_Dataset_Models\Individual_Complete_Results")
                 name = Runs + "_Matrix.csv"
                 dfs[0].to_csv(name, index=False)

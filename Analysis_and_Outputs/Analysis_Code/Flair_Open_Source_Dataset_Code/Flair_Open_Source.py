@@ -16,7 +16,7 @@ import pandas as pd
 # Changes to correct working directory.
 Parent_Directory = os.getcwd()
 Work_Directory = Parent_Directory.rsplit("\\", 2)[0]
-os.chdir(Work_Directory + r"\All_Outputs\Flair_Open_Source")
+os.chdir(Work_Directory + r"\Outputs\Flair_Open_Source_Dataset_Models")
 
 # File for tag correction
 Correction = pd.read_excel('Label_Correction.xlsx')
@@ -26,12 +26,8 @@ Removal_List = pd.read_excel('Label_Removal.xlsx')
 work_list = []
 work_path = [x[0] for x in os.walk(Work_Directory)]
 for path in work_path:
-    if r"Flair_Open_Source\Uncorrected_Label_Run" in path:
-        if path.endswith("Label_Run"):
-            continue
-        else:
+    if r"\Flair_Open_Source_Dataset_Models\Uncorrected_Label_Results" in path:
             work_list.append(path)
-del work_path
 
 # Loads all csv for each run
 for path in work_list:
@@ -62,7 +58,7 @@ for path in work_list:
             
             # Sets save location
             Run_Location = root.rsplit("\\", 1)[1]
-            os.chdir(Work_Directory + r"\All_Outputs\Flair_Open_Source\Corrected_Label_Run\\" + Run_Location)
+            os.chdir(Work_Directory + r"\Outputs\Flair_Open_Source_Dataset_Models\Match_Assigned_Results\\" + Run_Location)
             
             # Saves files with correct name.
             for i, Document in enumerate(Doc_List):

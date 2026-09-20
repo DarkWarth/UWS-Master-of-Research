@@ -23,7 +23,7 @@ import pandas as pd
 
 Parent_Directory = os.getcwd()
 Parent_Directory = Parent_Directory.rsplit("\\", 3)[0]
-Work_Directory = Parent_Directory + r"\Model_Results_Outputs"
+Work_Directory = Parent_Directory + r"\Analysis_Code"
 
 # Changes to directory containing Gold standard and pulls the CSV for analysis.
 os.chdir(Work_Directory)
@@ -42,7 +42,7 @@ for i in range(len(unique_category)):
     unique_category[i] = unique_category[i].lower()
     
 # Gets previously assigned TP and FP.
-os.chdir(Work_Directory + r"\All_Outputs\AWS_Outputs\Results")
+os.chdir(Work_Directory + r"\Outputs\AWS_Medical_Comprehend\Match_Assigned_Results")
 path = os.getcwd()
 for roots,dirs,files in os.walk(path):
     for file in files:
@@ -101,7 +101,7 @@ for roots,dirs,files in os.walk(path):
         dfs.append(total_Detections)
 
     # Change location to save results.
-    os.chdir(Work_Directory + r"\All_Outputs\AWS_Outputs\Matrix_Result")
+    os.chdir(Work_Directory + r"\Outputs\AWS_Medical_Comprehend\Matrix_Result")
     for file in range(0, len(files)):
         name = files[file].rsplit('_', 2)[0] + "_Matrix.csv"
         dfs[0].to_csv(name, index=False)

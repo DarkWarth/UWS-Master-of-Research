@@ -11,7 +11,7 @@ import pandas as pd
 # Changes to correct working directory.
 Parent_Directory = os.getcwd()
 Work_Directory = Parent_Directory.rsplit("\\", 2)[0]
-os.chdir(Work_Directory + r"\All_Outputs\Flair_Open_Source\Matrix_Results")
+os.chdir(Work_Directory + r"\Outputs\Flair_Open_Source_Dataset_Models\Individual_Complete_Results")
 
 dfs = []
 
@@ -79,7 +79,7 @@ for root, dirs, files in os.walk(os.getcwd()):
             
         dfs.append(Matrix)
         
-os.chdir(Work_Directory + r"\All_Outputs\Flair_Open_Source\Complete_Results")
+os.chdir(Work_Directory + r"\Outputs\Flair_Open_Source_Dataset_Models\Individual_Complete_Results")
 for file in range(0, len(files)):
     name = files[file].rsplit('_', 1)[0] + "_Average.csv"
     dfs[file].to_csv(name, index=False)

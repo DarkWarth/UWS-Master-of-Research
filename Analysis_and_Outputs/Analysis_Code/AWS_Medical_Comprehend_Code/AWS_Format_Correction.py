@@ -9,9 +9,9 @@ Created on 29/07/2026
 import json, os
 
 # Changing to working directory and set global parent directory
-os.chdir("../../../")
+os.chdir("../../")
 Parent_Directory = os.getcwd()
-Work_Directory = Parent_Directory + r"\Paid_Analysis\Outputs\Combine_Output"
+Work_Directory = Parent_Directory + r"\Outputs\AWS_Medical_Comprehend\Raw_Selected_Annotations"
 os.chdir(Work_Directory)
 
 # Load all records from AWS Medical Comphrend.
@@ -70,7 +70,7 @@ for Record, Annotations in zip(work_list, Annotations_List):
     Selected_Annotations = [Result_Entities[i] for i in Annotations]
     Select_Work_List.append(Selected_Annotations)
 
-Work_Directory = Parent_Directory + r"\Model_Results_Outputs\All_Outputs\AWS_Outputs\Selected_Annotations"
+Work_Directory = Parent_Directory + r"\Outputs\AWS_Medical_Comprehend\Raw_Selected_Annotations"
 os.chdir(Work_Directory)
 
 # Saves each record individually.
