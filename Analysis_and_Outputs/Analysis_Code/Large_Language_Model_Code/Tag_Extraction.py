@@ -25,7 +25,7 @@ import pandas as pd
 # Switches to this location and get all result files.
 Parent_Directory = os.getcwd()
 Parent_Directory = Parent_Directory.rsplit("\\", 3)[0]
-Work_Directory = Parent_Directory + r"\Docker_Virtual_Machines_and_Apptainer"
+Work_Directory = Parent_Directory + r"\Annotation\Large_Language_Model_Annotation"
 
 parent_path = [x[0] for x in os.walk(Work_Directory)]
 path_list = []
@@ -33,7 +33,7 @@ children_path = []
 
 # Get all paths that end with XML_Extraction so we can get out results.
 for path in parent_path:
-    if path.endswith("XML_Extraction"):
+    if path.endswith("Annotation"):
         path_list.append(path)
 
 # Gets each run from these paths and stores it in a list
@@ -179,5 +179,5 @@ for child_path in children_path:
         
         # Changes file location and save results their.
         docker_path = File_name.split("_")[0]
-        os.chdir(Parent_Directory + r"\Model_Results_Outputs\All_Outputs\AI_Outputs\\" + docker_path)
+        os.chdir(Parent_Directory + r"\Analysis_and_Outputs\Outputs\Large_Language_Models" + docker_path)
         Captured_Results.to_csv("N2C2_2018_" + Run_Name +".csv", index=False)

@@ -15,13 +15,13 @@ AI_Minor_Correction = pd.read_excel('AI_Text_Correction.xlsx')
 # Switches to this location and get all result files.
 Parent_Directory = os.getcwd()
 Parent_Directory = Parent_Directory.rsplit("\\", 3)[0]
-Working_Directory = Parent_Directory + r"\Docker_Virtual_Machines_and_Apptainer"
+Working_Directory = Parent_Directory + r"\Annotation\Large_Language_Model_Annotation"
 os.chdir(Working_Directory)
 path_list = []
 
 Work_Path = [x[0] for x in os.walk(Working_Directory)]
 for path in Work_Path:
-    if "XML_Extraction\\" in path:
+    if "Annotation\\" in path:
         if path.endswith("Results"):
             continue
         else:
