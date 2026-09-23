@@ -1,0 +1,1 @@
+In this folder we have all the code required to run the annotation on the N2C2 data via the flair models, with these model's being trained within the Flair_Model_Training folder. You will first need to run the shell script in the Flair model training folder in order to train the four model's, from there you can go and run the anotation's via the Flair_Annotation.sh script.
